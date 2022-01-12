@@ -39,5 +39,6 @@ Ceci va demander de l'apprentissage de notre part. J'attends la livraison d'un k
 - reconnaissance d'un trajet
 - reconnaissance de panneaux
 
-https://docs.openvino.ai/latest/index.html
-https://docs.rs-online.com/aa5a/A700000007838951.pdf
+références
+- https://docs.openvino.ai/latest/index.html
+- https://docs.rs-online.com/aa5a/A700000007838951.pdf
