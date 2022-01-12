@@ -1,7 +1,7 @@
 Welcome to the developpement-voiture wiki!
 
 
-development autour d'une voiture multicapteur
+developpement autour d'une voiture évoluée
 
 # le socle
 
@@ -25,5 +25,11 @@ Développement de Michel : En le bougeant j'animais des leds, je crois me souven
 ## caméléon
 
 Le capteur de couleurs peut être amélioré en utilisant le gamma, la couleur de température ou un algorithme de plus proche voisin pour afficher de meilleures couleurs 
+
+## proximètre
+
+## GPS
+
+## capteurs solaires
 
 # utilisation de l'intelligence artificielle (IA) 
