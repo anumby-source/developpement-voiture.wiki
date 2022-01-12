@@ -33,3 +33,11 @@ Le capteur de couleurs peut être amélioré en utilisant le gamma, la couleur d
 ## capteurs solaires
 
 # utilisation de l'intelligence artificielle (IA) 
+
+Ceci va demander de l'apprentissage de notre part. J'attends la livraison d'un kit Réseau de Neurones associé au kit logiciel OpenVino et une caméra + PI pou me former à cet outillage:
+- conduite automatique
+- reconnaissance d'un trajet
+- reconnaissance de panneaux
+
+https://docs.openvino.ai/latest/index.html
+https://docs.rs-online.com/aa5a/A700000007838951.pdf
