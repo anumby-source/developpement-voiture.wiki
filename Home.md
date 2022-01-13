@@ -23,7 +23,7 @@ Nous pouvons réaliser un socle en carton solide avec plusieurs épaisseurs de c
 
 ce sont des composants très répandus, économiques et efficaces 
 
-https://github.com/arnaudrco/exemples/tree/main/de-accelerometre:  les 6 DOF ( 3 degrés de liberté en position x y z + 3 angles ), 9 DOF ( avec magnétisme ), 10 DOF pour les drones avec la pression : 
+[utiliser un accéléromètre](https://github.com/arnaudrco/exemples/tree/main/de-accelerometre) :  les 6 DOF ( 3 degrés de liberté en position x y z + 3 angles ), 9 DOF ( avec magnétisme ), 10 DOF pour les drones avec la pression : 
 
 Développement de Michel : En le bougeant j'animais des leds, je crois me souvenir que la couleur dépendait de la direction, et l'intensité de l'accélération.
 
