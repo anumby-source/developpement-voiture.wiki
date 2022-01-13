@@ -9,11 +9,11 @@ Le codage du logiciel n'a pas intéressé les nouveaux arrivants parce que l'int
 
 nous utilisons le socle en plexiglas des voitures jouets avec une électronique du commerce calculateur esp8266 et une électronique de commande de puissance L293D ; des variantes sont possibles en utilisant du bois ou du carton plutôt que du plastique
 
-Le socle en bois est réalisé avec fixant les 2 moteurs avec des chevilles à bois
+Le socle en bois est réalisé avec fixant les 2 moteurs avec des vis à bois
 
 ![affiche](https://github.com/anumby-source/developpement-voiture/blob/main/bois.JPG)
 
-Nous pouvons réaliser un socle en carton solide avec plusieurs épaisseurs de cartons collés ensemble comme le propose Marianne du Repair Café d'Orsay
+Nous pouvons réaliser un socle en carton solide avec plusieurs épaisseurs de cartons collées ensemble comme le propose Marianne du Repair Café d'Orsay
 
 ![affiche](https://github.com/anumby-source/developpement-voiture/blob/main/carton.JPG)
 
