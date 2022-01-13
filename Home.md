@@ -38,6 +38,8 @@ Le capteur de couleurs peut être amélioré en utilisant le gamma, la couleur d
 
 ## GPS
 
+![affiche](https://github.com/anumby-source/developpement-voiture/blob/main/gps.png)
+
 ## capteurs solaires
 
 [une voiture pour suivre une ligne blanche](https://github.com/anumby-source/jouets/tree/main/voiture-eclairee)
