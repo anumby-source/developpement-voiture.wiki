@@ -1,22 +1,27 @@
 Welcome to the developpement-voiture wiki!
 
 
-developpement autour d'une voiture évoluée
+développement autour d'une voiture évoluée : Les ateliers de robotique ont beaucoup de succès et ANUMBY a utilisé un kit de montage et un logiciel maison pour réaliser soi-même une voiture commandée par WIFI 
+
+Le codage du logiciel n'a pas intéressé les nouveaux arrivants parce que l'intérêt était de repartir après une journée d'initiation avec chacun sa voiture ; nous regardons ensemble les évolutions possibles du modèle en partant de cette base simple à fabriquer : construire soi-même le support (socle), ajouter des capteurs, préparer un habitacle avec des éclairages, installer une caméra pour faire de l'IA..
 
 # le socle
 
-nous utilisons le socle des voitures jouets ANUMBY avec une électronique du commerce calculateur esp8266 + électronique de commande de puissance L293D 
+nous utilisons le socle en plexiglas des voitures jouets avec une électronique du commerce calculateur esp8266 et une électronique de commande de puissance L293D ; des variantes sont possibles en utilisant du bois ou du carton plutôt que du plastique
 
-variantes 
+Le socle en bois est réalisé avec fixant les 2 moteurs avec des chevilles à bois
 
-socle en bois
-socle en carton
+![affiche](https://github.com/anumby-source/developpement-voiture/blob/main/bois.JPG)
+
+Nous pouvons réaliser un socle en carton solide avec plusieurs épaisseurs de cartons collés ensemble comme le propose Marianne du Repair Café d'Orsay
+
+![affiche](https://github.com/anumby-source/developpement-voiture/blob/main/carton.JPG)
 
 # les capteurs
 
 ## utilisation d'accéléromètres 
 
-ce sont des composants très repandus, économiques et efficaces 
+ce sont des composants très répandus, économiques et efficaces 
 
 https://github.com/arnaudrco/exemples/tree/main/de-accelerometre:  les 6 DOF ( 3 degrés de liberté en position x y z + 3 angles ), 9 DOF ( avec magnétisme ), 10 DOF pour les drones avec la pression : 
 
@@ -26,15 +31,20 @@ Développement de Michel : En le bougeant j'animais des leds, je crois me souven
 
 Le capteur de couleurs peut être amélioré en utilisant le gamma, la couleur de température ou un algorithme de plus proche voisin pour afficher de meilleures couleurs 
 
+[un caméleon avec 3 méthodes de colorimétrie](https://github.com/arnaudrco/exemples/blob/main/cameleon/read-me-cameleon.pdf)
+
+
 ## proximètre
 
 ## GPS
 
 ## capteurs solaires
 
+[une voiture pour suivre une ligne blanche](https://github.com/anumby-source/jouets/tree/main/voiture-eclairee)
+
 # utilisation de l'intelligence artificielle (IA) 
 
-Ceci va demander de l'apprentissage de notre part. J'attends la livraison d'un kit Réseau de Neurones associé au kit logiciel OpenVino et une caméra + PI pou me former à cet outillage:
+Ceci va demander de l'apprentissage de notre part. J'attends la livraison d'un kit Réseau de Neurones associé au kit logiciel OpenVino et une caméra + PI pour me former à cet outillage:
 - conduite automatique
 - reconnaissance d'un trajet
 - reconnaissance de panneaux
