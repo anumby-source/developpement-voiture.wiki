@@ -36,6 +36,8 @@ Le capteur de couleurs peut être amélioré en utilisant le gamma, la couleur d
 
 ## proximètre
 
+Détection à ultrasons pour voiture 
+
 ## GPS
 
 ![affiche](https://github.com/anumby-source/developpement-voiture/blob/main/gps.png)
