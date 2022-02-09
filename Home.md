@@ -6,7 +6,7 @@ developpement autour d'une voiture multicapteur : nous regardons ensemble les é
 # le kit anumby voiture-robot
 Anumby propose aux nouveaux adhérents de monter soi-même sa voiture-robot. 10 nouveaux kits seront disponibles en avril 2022 gratuitement pour les nouveaux membres ou avec une participation de 10 € avec un atelier ouvert à tous d'une journée. La voiture-robot obeit à des ordres simples pour avancer, reculer ou tourner
 
-# Robot multi fonctionnel
+# robot multi fonctionnel
 De nouveaux capteurs pour la voiture-multicapteur ! Toutes les idées sont bonnes ! Vous pouvez ajouter à la voiture-robot de nouveaux capteurs, un capot lumineux ou refaire le socle. Nous vous aidons à réaliser vos projets
 
 derniers ajouts :
