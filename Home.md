@@ -62,6 +62,12 @@ Le capteur de couleurs peut être amélioré en utilisant le gamma, la couleur d
 
 [une voiture pour suivre une ligne blanche](https://github.com/anumby-source/jouets/tree/main/voiture-eclairee)
 
+![affiche](https://github.com/anumby-source/developpement-voiture/blob/main/gps.png)
+
+## WebCam
+
+![affiche](https://github.com/anumby-source/developpement-voiture/blob/main/webcam.jpg)
+
 # utilisation de l'intelligence artificielle (IA) 
 
 Ceci va demander de l'apprentissage de notre part. J'attends la livraison d'un kit Réseau de Neurones associé au kit logiciel OpenVino et une caméra + PI pour me former à cet outillage:
