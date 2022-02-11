@@ -5,8 +5,11 @@ Nous avons regardé différents modeles d'électronique pour la voiture-robot
 Nous utilisons le support "shield L293D" avec un esp 8266
 ce modèle sert pour la voiture avec ultrason 
 
-![support pour l'électronique des moteurs L293 ](https://github.com/anumby-source/developpement-voiture/blob/main/support-L293D.png)
+![support pour l'électronique des moteurs L293 ](https://github.com/anumby-source/developpement-voiture/blob/main/kit.png)
 
+![support pour l'électronique des moteurs L293 ](https://github.com/anumby-source/developpement-voiture/blob/main/kit-32.png)
+
+![camera ](https://github.com/anumby-source/developpement-voiture/blob/main/kit-cam.png)
 
 # kit avec esp 32 munie d'une caméra  
 
