@@ -22,3 +22,4 @@ il permet de faire de l'identification + reconnaissance IA
 
  ( shield L293D + esp8266 + esp 32 et/ou raspberry PI  ) : le plus puissant
 
+![pan-tilt](https://github.com/anumby-source/developpement-voiture/blob/main/pan-tilt.png)
