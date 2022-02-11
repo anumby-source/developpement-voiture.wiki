@@ -1,0 +1,19 @@
+Nous avons regardé différents modeles d'électronique pour la voiture-robot
+
+# kit de base 
+
+Nous utilisons le support "shield L293D" avec un esp 8266
+ce modèle sert pour la voiture avec ultrason 
+
+
+
+# kit avec esp 32 munie d'une caméra  
+
+certains modèles esp32 intégrent directement une caméra ( modèle esp32 cam ) 
+shield L293D + esp 32 : nous devons adapter le support pour le support
+il permet de faire de l'identification + reconnaissance IA
+
+# kit mixte avec des calculateurs plus puissants
+
+ ( shield L293D + esp8266 + esp 32 et/ou raspberry PI  ) : le plus puissant
+
