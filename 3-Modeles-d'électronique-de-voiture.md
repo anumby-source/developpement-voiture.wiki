@@ -7,6 +7,10 @@ ce modèle sert pour la voiture avec ultrason
 
 ![support pour l'électronique des moteurs L293 ](https://github.com/anumby-source/developpement-voiture/blob/main/kit.png)
 
+Sur le support nous pouvons brancher des servo-moteurs pour commander le mouvement d'une caméra
+
+![pan-tilt](https://github.com/anumby-source/developpement-voiture/blob/main/pan-tilt.png)
+
 # kit avec esp 32 munie d'une caméra  
 
 certains modèles esp32 intégrent directement une caméra ( modèle esp32 cam ) 
@@ -21,5 +25,3 @@ il permet de faire de l'identification + reconnaissance IA
 # kit mixte avec des calculateurs plus puissants
 
  ( shield L293D + esp8266 + esp 32 et/ou raspberry PI  ) : le plus puissant
-
-![pan-tilt](https://github.com/anumby-source/developpement-voiture/blob/main/pan-tilt.png)
