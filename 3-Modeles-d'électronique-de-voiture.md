@@ -7,15 +7,15 @@ ce modèle sert pour la voiture avec ultrason
 
 ![support pour l'électronique des moteurs L293 ](https://github.com/anumby-source/developpement-voiture/blob/main/kit.png)
 
-![support pour l'électronique des moteurs L293 ](https://github.com/anumby-source/developpement-voiture/blob/main/kit-32.png)
-
-![camera ](https://github.com/anumby-source/developpement-voiture/blob/main/kit-cam.png)
-
 # kit avec esp 32 munie d'une caméra  
 
 certains modèles esp32 intégrent directement une caméra ( modèle esp32 cam ) 
 shield L293D + esp 32 : nous devons adapter le support pour le support
 il permet de faire de l'identification + reconnaissance IA
+
+![support pour l'électronique des moteurs L293 ](https://github.com/anumby-source/developpement-voiture/blob/main/kit-32.png)
+
+![camera ](https://github.com/anumby-source/developpement-voiture/blob/main/kit-cam.png)
 
 # kit mixte avec des calculateurs plus puissants
 
