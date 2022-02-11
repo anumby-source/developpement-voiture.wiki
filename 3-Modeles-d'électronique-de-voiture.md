@@ -10,8 +10,9 @@ ce modèle sert pour la voiture avec ultrason
 # kit avec esp 32 munie d'une caméra  
 
 certains modèles esp32 intégrent directement une caméra ( modèle esp32 cam ) 
-shield L293D + esp 32 : nous devons adapter le support pour le support
+shield L293D + esp 32 : nous devons adapter le support esp8266 pour le support esp32 (PCB à faire )
 il permet de faire de l'identification + reconnaissance IA
+(UI à faire )
 
 ![support pour l'électronique des moteurs L293 ](https://github.com/anumby-source/developpement-voiture/blob/main/kit-32.png)
 
