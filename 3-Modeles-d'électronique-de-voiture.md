@@ -9,6 +9,8 @@ ce modèle sert pour la voiture avec ultrason
 
 Sur le support nous pouvons brancher des servo-moteurs pour commander le mouvement d'une caméra
 
+https://github.com/anumby-source/developpement-voiture/blob/main/voiture-camera/servo.mp4
+
 ![pan-tilt](https://github.com/anumby-source/developpement-voiture/blob/main/pan-tilt.png)
 
 # kit avec esp 32 munie d'une caméra  
