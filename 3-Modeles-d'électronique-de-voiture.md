@@ -27,3 +27,5 @@ il permet de faire de l'identification + reconnaissance IA
 # kit mixte avec des calculateurs plus puissants
 
  ( shield L293D + esp8266 + esp 32 et/ou raspberry PI  ) : le plus puissant
+
+![multifonction ](https://github.com/anumby-source/developpement-voiture/blob/main/multifonction.png)
