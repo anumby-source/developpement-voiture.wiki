@@ -13,6 +13,8 @@ De nouveaux capteurs pour la voiture-multicapteur ! Toutes les idées sont bonne
 
 derniers ajouts :
 
+![Détection à ultrasons, webcam, reconnaissance d'objets pour voiture](https://github.com/arnaudrco/exemples/blob/main/decoupe.png)
+
 [Détection à ultrasons, webcam, reconnaissance d'objets pour voiture](https://github.com/anumby-source/developpement-voiture/blob/main/esp-ultrason/ultrason.mp4)
 
 
