@@ -5,6 +5,7 @@ anumby : [developpement-voiture](https://github.com/anumby-source/developpement-
 Sommaire:
 
 1. [Projet](#developpement-voiture)
+1. [Electronique du kit](https://github.com/anumby-source/developpement-voiture/wiki/3-Modeles-d'%C3%A9lectronique-de-voiture)
 1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 1. [Derniers projets](https://github.com/arnaudrco/exemples/wiki/Derniers-projets)
