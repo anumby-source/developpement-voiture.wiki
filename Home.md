@@ -15,8 +15,6 @@ derniers ajouts :
 
 ![Détection à ultrasons, webcam, reconnaissance d'objets pour voiture](https://github.com/arnaudrco/exemples/blob/main/decoupe.png)
 
-[Source](https://github.com/anumby-source/developpement-voiture/tree/main/esp-ultrason-simple) et vidéo [Capteur](https://github.com/anumby-source/developpement-voiture/blob/main/esp-ultrason/ultrason.mp4) pour une [Voiture-Détection-ultrasons ](https://github.com/arnaudrco/exemples/blob/main/ultrason.mp4)
-
 développement autour d'une voiture évoluée : Les ateliers de robotique ont beaucoup de succès et ANUMBY a utilisé un kit de montage et un logiciel maison pour réaliser soi-même une voiture commandée par WIFI 
 
 Le codage du logiciel n'a pas intéressé les nouveaux arrivants parce que l'intérêt immédiat était de repartir après une journée d'initiation avec chacun sa voiture ; nous regardons ensemble les évolutions possibles du modèle en partant de cette base simple à fabriquer : construire soi-même le support (socle), ajouter des capteurs, préparer un habitacle avec des éclairages, installer une caméra pour faire de l'IA..
@@ -34,6 +32,10 @@ Nous pouvons réaliser un socle en carton solide avec plusieurs épaisseurs de c
 ![affiche](https://github.com/anumby-source/developpement-voiture/blob/main/carton.JPG)
 
 # les capteurs
+
+## ultrason
+
+[Source](https://github.com/anumby-source/developpement-voiture/tree/main/esp-ultrason-simple) et vidéo [Capteur](https://github.com/anumby-source/developpement-voiture/blob/main/esp-ultrason/ultrason.mp4) pour une [Voiture-Détection-ultrasons ](https://github.com/arnaudrco/exemples/blob/main/ultrason.mp4)
 
 ## utilisation d'accéléromètres 
 
