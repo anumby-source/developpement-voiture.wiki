@@ -2,6 +2,16 @@ Welcome to the developpement-voiture wiki!
 
 anumby : [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [jouets](https://github.com/anumby-source/jouets/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) arnaudrco : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [visio](https://github.com/arnaudrco/visio/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) ateliers numériques [repair-café-d'orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/)
 
+Sommaire:
+
+1. [Projet](#developpement-voiture)
+1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
+1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+1. [Derniers projets](https://github.com/arnaudrco/exemples/wiki/Derniers-projets)
+1. [Archives](https://github.com/arnaudrco/exemples/wiki/Archives)
+
+***
+
 # developpement-voiture
 developpement autour d'une voiture multicapteur : nous regardons ensemble les évolutions possibles du modèle en partant de cette base simple à fabriquer : construire soi-même le support, ajouter des capteurs, préparer un habitacle avec des éclairages, installer une caméra pour faire de l'IA..
 
