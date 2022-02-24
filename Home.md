@@ -38,6 +38,9 @@ Nous pouvons réaliser un socle en carton solide avec plusieurs épaisseurs de c
 
 ![affiche](https://github.com/anumby-source/developpement-voiture/blob/main/carton.JPG)
 
+Nous pouvons aussi ajouter des capteurs avec un socle en bois avec un perçage de 16 mm sur un bout de lame de parquet
+
+![affiche](https://github.com/anumby-source/developpement-voiture/blob/main/esp-ultrason-simple/socle_bois.png)
 
 # utilisation de l'intelligence artificielle (IA) 
 
