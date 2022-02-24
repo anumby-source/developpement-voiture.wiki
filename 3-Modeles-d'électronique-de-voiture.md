@@ -7,6 +7,14 @@ ce modèle sert pour la voiture avec ultrason
 
 ![support pour l'électronique des moteurs L293 ](https://github.com/anumby-source/developpement-voiture/blob/main/kit.png)
 
+Le support est très pratique 
+
+* 2 prises d'alimentation en jaune ( camera + ultrason )
+* 8 données dont 4 en rouge servent pour commander le moteur ( D1 à D4 )
+* 2 entrées analogiques ( cellule solaire )
+
+![support pour l'électronique des moteurs L293 ](https://github.com/anumby-source/developpement-voiture/blob/main/voiture-camera/pinout.png)
+
 Sur le support nous pouvons brancher des servo-moteurs pour commander le mouvement d'une caméra
 
 https://github.com/anumby-source/developpement-voiture/blob/main/voiture-camera/servo.mp4
@@ -14,6 +22,8 @@ https://github.com/anumby-source/developpement-voiture/blob/main/voiture-camera/
 ![pan-tilt](https://github.com/anumby-source/developpement-voiture/blob/main/pan-tilt.png)
 
 # kit avec esp 32 munie d'une caméra  
+
+![pan-tilt](https://github.com/anumby-source/developpement-voiture/blob/main/voiture-camera/esp32.png)
 
 certains modèles esp32 intégrent directement une caméra ( modèle esp32 cam ) 
 shield L293D + esp 32 : nous devons adapter le support esp8266 pour le support esp32 (PCB à faire )
