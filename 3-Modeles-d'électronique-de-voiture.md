@@ -12,6 +12,7 @@ Le support est très pratique
 * 2 prises d'alimentation en jaune ( camera + ultrason )
 * 8 données dont 4 en rouge servent pour commander le moteur ( D1 à D4 )
 * 2 entrées analogiques ( cellule solaire )
+* 1 interrupteur POWER
 
 ![support pour l'électronique des moteurs L293 ](https://github.com/anumby-source/developpement-voiture/blob/main/voiture-camera/pinout.png)
 
