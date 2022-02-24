@@ -31,12 +31,9 @@ shield L293D + esp 32 : nous devons adapter le support esp8266 pour le support e
 il permet de faire de l'identification + reconnaissance IA
 (UI à faire )
 
-![support pour l'électronique des moteurs L293 ](https://github.com/anumby-source/developpement-voiture/blob/main/kit-32.png)
-
-![camera ](https://github.com/anumby-source/developpement-voiture/blob/main/kit-cam.png)
 
 # kit mixte avec des calculateurs plus puissants
 
- ( shield L293D + esp8266 + esp 32 et/ou raspberry PI  ) : le plus puissant
+shield L293D + esp8266 + esp 32 + K210 + raspberry PI  ...  : de plus en plus de puissance de calcul 
 
 ![multifonction ](https://github.com/anumby-source/developpement-voiture/blob/main/multifonction.png)
