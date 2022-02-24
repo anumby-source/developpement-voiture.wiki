@@ -4,7 +4,7 @@
 
 [yolo](https://github.com/anumby-source/developpement-voiture/blob/main/K210_python/yolo.py) “You Only Look Once” : reconnaissance automatique d’images en machine learning, avec Yolo, Python et Tensorflow
 
-référence :
+références :
 
 https://nxt-marketing.com/ia/reconnaissance-automatique-dimages-en-machine-learning-avec-yolo-python-et-tensorflow/
 
