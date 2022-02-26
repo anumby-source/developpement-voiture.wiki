@@ -9,7 +9,7 @@
 
 références :
 
-https://nxt-marketing.com/ia/reconnaissance-automatique-dimages-en-machine-learning-avec-yolo-python-et-tensorflow/
+[reconnaissance-automatique-dimages-en-machine-learning-avec-yolo-python-et-tensorflow](https://nxt-marketing.com/ia/reconnaissance-automatique-dimages-en-machine-learning-avec-yolo-python-et-tensorflow/)
 
-
+[Parking Space Detection in OpenCV](https://olgarose.github.io/ParkingLot/)
 
