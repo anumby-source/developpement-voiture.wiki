@@ -19,7 +19,7 @@ developpement autour d'une voiture multicapteur : nous regardons ensemble les é
 # le kit anumby voiture-robot
 Anumby propose aux nouveaux adhérents de monter soi-même sa voiture-robot. 10 nouveaux kits seront disponibles en avril 2022 pour les nouveaux membres. La voiture-robot obéit à des ordres simples pour avancer, reculer ou tourner
 
-[![capteur à ultrason](https://github.com/anumby-source/developpement-voiture/blob/main/esp-ultrason/ultrason.png)](https://user-images.githubusercontent.com/90700891/155990377-5c4f1362-04a4-40f6-9944-eb9b7a41df36.mp4 "capteur à ultrason")
+[![capteur à ultrason](https://github.com/anumby-source/developpement-voiture/blob/main/esp-ultrason/ultrason.png)](https://user-images.githubusercontent.com/90700891/155990377-5c4f1362-04a4-40f6-9944-eb9b7a41df36.mp4 "cliquez : capteur à ultrason")
 
 
 
