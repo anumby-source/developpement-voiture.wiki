@@ -22,6 +22,10 @@ https://github.com/anumby-source/developpement-voiture/blob/main/voiture-camera/
 
 ![pan-tilt](https://github.com/anumby-source/developpement-voiture/blob/main/pan-tilt.png)
 
+Sur les 8 données, 4 servent pour commander le moteur ( D1 à D4 ), et nous pouvons utiliser les autres pour commander d'autres modules : trnasistor de puissance (MOSFET), amplificateur pour 2 autres moteurs L298 pour actionner une grue de jouet, ou des entrées pour d'autres capteurs 
+
+![l298](https://user-images.githubusercontent.com/90700891/156392381-5b2c2a66-36c1-4359-bf46-7a4571b0a055.png)
+
 # kit avec esp 32 munie d'une caméra  
 
 ![pan-tilt](https://github.com/anumby-source/developpement-voiture/blob/main/voiture-camera/esp32.png)
