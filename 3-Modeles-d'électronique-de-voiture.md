@@ -22,9 +22,13 @@ https://github.com/anumby-source/developpement-voiture/blob/main/voiture-camera/
 
 ![pan-tilt](https://github.com/anumby-source/developpement-voiture/blob/main/pan-tilt.png)
 
-Sur les 8 données, 4 servent pour commander le moteur ( D1 à D4 ), et nous pouvons utiliser les autres pour commander d'autres modules : trnasistor de puissance (MOSFET), amplificateur pour 2 autres moteurs L298 pour actionner une grue de jouet, ou des entrées pour d'autres [capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+Sur les 8 données, 4 servent pour commander le moteur ( D1 à D4 ), et nous pouvons utiliser les autres pour commander d'autres modules :  amplificateur pour 2 autres moteurs L298 pour actionner une grue de jouet, ou des entrées pour d'autres [capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 
 ![l298](https://user-images.githubusercontent.com/90700891/156392381-5b2c2a66-36c1-4359-bf46-7a4571b0a055.png)
+
+Essayez les transistors de puissance (MOSFET) si vous voulez alimenter une lampe ou un mettre en route un moteur
+
+![IRFZ44](https://user-images.githubusercontent.com/90700891/156397244-41fe732b-15b9-498d-b7f8-b292f4cc4a9b.png)
 
 # kit avec esp 32 munie d'une caméra  
 
