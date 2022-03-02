@@ -20,7 +20,6 @@ Sur le support nous pouvons brancher des servo-moteurs pour commander le mouveme
 
 ![pan-tilt](https://github.com/anumby-source/developpement-voiture/blob/main/pan-tilt.png)
 
-![servo](https://user-images.githubusercontent.com/90700891/156402292-697312b3-5815-46db-a0f9-fc1f832c97cc.mp4)
 
 Sur les 8 données, 4 servent pour commander le moteur ( D1 à D4 ), et nous pouvons utiliser les autres pour commander d'autres modules :  amplificateur pour 2 autres moteurs L298 pour actionner une grue de jouet, ou des entrées pour d'autres [capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 
