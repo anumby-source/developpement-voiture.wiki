@@ -18,7 +18,7 @@ Le support est très pratique
 
 Sur le support nous pouvons brancher des servo-moteurs pour commander le mouvement d'une caméra
 
-https://github.com/anumby-source/developpement-voiture/blob/main/voiture-camera/servo.mp4
+https://user-images.githubusercontent.com/90700891/156402292-697312b3-5815-46db-a0f9-fc1f832c97cc.mp4
 
 ![pan-tilt](https://github.com/anumby-source/developpement-voiture/blob/main/pan-tilt.png)
 
