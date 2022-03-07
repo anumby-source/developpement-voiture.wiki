@@ -11,6 +11,7 @@ Sommaire:
 1. [Derniers projets](https://github.com/arnaudrco/exemples/wiki/Derniers-projets)
 1. [Archives](https://github.com/arnaudrco/exemples/wiki/Archives)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
+1. [Mode-d'emploi-pour-ajouter-des-animations](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-animations)
 ***
 
 # developpement-voiture
