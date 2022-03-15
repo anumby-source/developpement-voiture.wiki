@@ -2,7 +2,15 @@ Le développement sur le coeur faible consommation ULP d'un esp32
 
 ![ulp](https://github.com/anumby-source/developpement-voiture/blob/main/ulp.png)
 
-# utilisation pour un réveil par un message GSM
+# installation de l’environnement 
+
+ https://github.com/duff2013/ulptool
+
+# utiliser le convertisseur ADC avec ULP 
+
+https://github.com/SensorsIot/ESP32-ULP-Arduino-IDE/blob/master/ulp_adc/adc.s
+
+# utilisation pour un réveil par un message 
 
 SMS reçu par GSM
 
@@ -21,11 +29,6 @@ Dans mon cas l’ULP fait deux choses
 -          Surveiller le passage à l’état bas d’une pin (signalement par le modem GSM de l’arrivée d’un SMS)
 
 -          Signaler l’état bas d’une pin pendant N cycles (N défini par proc principal)(par ex 450 * 100 ms = 45 s)
-
- 
-
-Pour l’installation de l’environnement ad hoc , j’ai utilisé ce lien : https://github.com/duff2013/ulptool
-
  
 Pour les raisons suivantes :
 
@@ -38,3 +41,50 @@ Pour les raisons suivantes :
 -          Les fonctionnalités dispo pour la sortie du deepsleep sont : une pin parmi N à l’état haut ou,  N pins toutes à l’état bas : pas souple dans ce dernier cas imposé par le modem GSM 
 
  
+…/…
+
+pin1_check:
+
+  /* remplacer pin1_last par pin1_status */
+
+    move r0, pin1_status
+
+    ld r0, r0, 0
+
+    move r2, pin1_last
+
+    st r0, r2, 0
+
+  /*read input registor */
+
+    READ_RTC_REG(RTC_GPIO_IN_REG, RTC_GPIO_IN_NEXT_S, 16)
+
+    move r2, PIN_1_RTC_NUM
+
+    rsh r0, r0, r2
+
+    and r0, r0, 1 /* le bit significatifs est le poids le plus faible */
+
+    move r2, pin1_status
+
+    st r0, r2, 0   /* stocké dans status */
+
+    move r2, pin1_last
+
+    ld r2, r2, 0  /* pin_last dans r2 */
+
+    add r0, r0, r2
+
+    and r0, r0, 1
+
+    jump pin2_check, eq
+
+  /* traiter cas diff donc front */
+
+    move r0, 1
+
+    move r2, flag_isr
+
+    st r0, r2, 0    
+
+…/…
