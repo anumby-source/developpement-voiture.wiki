@@ -2,6 +2,10 @@ Le développement sur le coeur faible consommation ULP d'un esp32
 
 ![ulp](https://github.com/anumby-source/developpement-voiture/blob/main/ulp.png)
 
+# principe du réveil pour atteindre une faible consommation 
+
+https://randomnerdtutorials.com/esp32-deep-sleep-arduino-ide-wake-up-sources/
+
 # installation de l’environnement 
 
  https://github.com/duff2013/ulptool
