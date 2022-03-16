@@ -6,4 +6,4 @@ Le perçage se fait avec un foret de 16 mm sur un bout de lame de parquet
 
 ![affiche](https://github.com/anumby-source/developpement-voiture/blob/main/esp-ultrason/decoupe.png)
 
-puis découpe de chaque élément
+Voilà c'est fait ! Je préfére faire la découpe de chaque élément à la fin une fois le percage réalisé pour éviter de casser des éléments
