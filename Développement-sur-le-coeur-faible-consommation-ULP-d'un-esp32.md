@@ -92,3 +92,5 @@ pin1_check:
     st r0, r2, 0    
 
 …/…
+
+Merci à Patrick de Viroflay pour son code et ses explications
