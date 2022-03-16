@@ -7,6 +7,7 @@ Sommaire:
 1. [Projet](#developpement-voiture)
 1. [Electronique du kit](https://github.com/anumby-source/developpement-voiture/wiki/3-Modeles-d'%C3%A9lectronique-de-voiture)
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+1. [Atelier Bois](https://github.com/anumby-source/developpement-voiture/wiki/Atelier-Bois)
 1. [Développement Python sur K210](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
 1. [Derniers projets](https://github.com/arnaudrco/exemples/wiki/Derniers-projets)
 1. [Archives](https://github.com/arnaudrco/exemples/wiki/Archives)
@@ -38,7 +39,7 @@ Le codage du logiciel n'a pas intéressé les nouveaux arrivants parce que l'int
 
 nous utilisons le socle en plexiglas des voitures jouets avec une électronique du commerce calculateur esp8266 et une électronique de commande de puissance L293D ; des variantes sont possibles en utilisant du bois ou du carton plutôt que du plastique
 
-Le socle en bois est réalisé avec fixant les 2 moteurs avec des vis à bois
+Le socle en bois est réalisé avec fixant les 2 moteurs avec des vis à [bois](https://github.com/anumby-source/developpement-voiture/wiki/Atelier-Bois)
 
 ![affiche](https://github.com/anumby-source/developpement-voiture/blob/main/bois.JPG)
 
@@ -46,11 +47,7 @@ Nous pouvons réaliser un socle en carton solide avec plusieurs épaisseurs de c
 
 ![affiche](https://github.com/anumby-source/developpement-voiture/blob/main/carton.JPG)
 
-Nous pouvons aussi ajouter des capteurs avec un socle en bois avec un perçage de 16 mm sur un bout de lame de parquet
-
-![affiche](https://github.com/anumby-source/developpement-voiture/blob/main/esp-ultrason/decoupe.png)
-
-puis découpe de chaque élément
+Nous pouvons aussi ajouter des capteurs avec un socle en bois
 
 ![affiche](https://github.com/anumby-source/developpement-voiture/blob/main/esp-ultrason-simple/socle_bois.png)
 
