@@ -4,7 +4,7 @@ anumby : [developpement-voiture](https://github.com/anumby-source/developpement-
 
 Sommaire:
 
-1. [Projet](#developpement-voiture)
+1. [Projet Anumby](#developpement-voiture)
 1. [Robot Service Jeunesse 2022](https://github.com/anumby-source/RobotServiceJeunesse2022/wiki)
 1. [Electronique du kit](https://github.com/anumby-source/developpement-voiture/wiki/3-Modeles-d'%C3%A9lectronique-de-voiture)
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
