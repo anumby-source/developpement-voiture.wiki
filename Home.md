@@ -13,7 +13,7 @@ Sommaire:
 1. [Archives](https://github.com/arnaudrco/exemples/wiki/Archives)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 1. [Mode d'emploi pour ajouter des animations](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-animations)
-1. [Mode d'emploi pour utiliser ULP](https://github.com/anumby-source/developpement-voiture/wiki/D%C3%A9veloppement-sur-le-coeur-faible-consommation-ULP-d'un-esp32)
+1. [Mode d'emploi pour utiliser le processeur ULP](https://github.com/anumby-source/developpement-voiture/wiki/D%C3%A9veloppement-sur-le-coeur-faible-consommation-ULP-d'un-esp32)
 ***
 
 # developpement-voiture
