@@ -16,6 +16,14 @@ Le support est très pratique
 
 ![support pour l'électronique des moteurs L293 ](https://github.com/anumby-source/developpement-voiture/blob/main/voiture-camera/pinout.png)
 
+Nous avons branché 2 cellules solaires avec un connecteur horizontal
+
+![solaire](https://github.com/anumby-source/RobotServiceJeunesse2022/blob/main/connecteur-solaire.png)
+
+Nous avons branché un capteur à ultrason avec un connecteur vertical
+
+![ultrason](https://github.com/anumby-source/RobotServiceJeunesse2022/blob/main/connecteur-ultrason.png)
+
 Sur le support nous pouvons brancher des servo-moteurs pour commander le mouvement d'une caméra
 
 ![pan-tilt](https://github.com/anumby-source/developpement-voiture/blob/main/pan-tilt.png)
