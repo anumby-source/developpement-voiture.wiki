@@ -16,7 +16,7 @@ Le support est très pratique
 
 ![support pour l'électronique des moteurs L293 ](https://github.com/anumby-source/developpement-voiture/blob/main/voiture-camera/pinout.png)
 
-Le module esp en détail :
+Le module esp avec les entrées/sorties D1 à D8 que nous utilisons :
 
 ![esp8266](https://github.com/anumby-source/developpement-voiture/blob/main/esp-ultrason/esp8266.png)
 
