@@ -11,6 +11,7 @@ Sommaire:
 1. [Atelier Bois](https://github.com/anumby-source/developpement-voiture/wiki/Atelier-Bois)
 1. [Développement Python sur K210](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
 1. [Derniers projets](https://github.com/arnaudrco/exemples/wiki/Derniers-projets)
+1. [Robot éclairé Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/voiture-%C3%A9clair%C3%A9e)
 1. [Archives](https://github.com/arnaudrco/exemples/wiki/Archives)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 1. [Mode d'emploi pour ajouter des animations](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-animations)
