@@ -1,6 +1,10 @@
 [code](https://github.com/anumby-source/developpement-voiture/tree/main/K210_python) du développement en python pour une voiture multifonction d'algorithmes de vision
 
-![affiche](https://github.com/anumby-source/developpement-voiture/blob/main/K210_python/K210.png)
+![K210](https://github.com/anumby-source/developpement-voiture/blob/main/K210_python/K210.png)
+
+Nous utilisons également les modules M5stack 
+
+![M5](https://github.com/anumby-source/developpement-voiture/blob/main/K210_python/M5.png)
 
 [yolo](https://github.com/anumby-source/developpement-voiture/blob/main/K210_python/yolo.py) “You Only Look Once” : reconnaissance automatique d’images en machine learning, avec Yolo, Python et Tensorflow
 
