@@ -22,7 +22,7 @@ Amusez vous à remplir la boucle :
 
 ![M5](https://github.com/anumby-source/developpement-voiture/blob/main/voiture-camera/M5.png)
 
-Le logiciel est disponible sur [m5stack](https://flow.m5stack.com/)
+Le logiciel est utilisable en ligne sur [m5stack](https://flow.m5stack.com/)
 
 # références
 
