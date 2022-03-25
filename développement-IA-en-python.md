@@ -2,9 +2,15 @@
 
 # hardware
 
+## module MAIX
+
+les modules MAIX BIT ont des capacités de traitement de signal vidéo et audio avec un micro MEMS intégré
+
 ![K210](https://github.com/anumby-source/developpement-voiture/blob/main/K210_python/K210.png)
 
-Nous utilisons également les modules M5stack 
+## module M5
+
+les modules M5stack spnt très intégrés
 
 ![M5](https://github.com/anumby-source/developpement-voiture/blob/main/K210_python/M5.png)
 
