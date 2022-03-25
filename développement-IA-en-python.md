@@ -10,7 +10,7 @@ les modules MAIX BIT ont des capacités de traitement de signal vidéo et audio 
 
 ## module M5
 
-les modules M5stack spnt très intégrés
+les modules M5stack très intégrés tiennent dans notre robot
 
 ![M5](https://github.com/anumby-source/developpement-voiture/blob/main/K210_python/M5.png)
 
