@@ -1,5 +1,3 @@
-[code](https://github.com/anumby-source/developpement-voiture/tree/main/K210_python) du développement en python pour une voiture multifonction d'algorithmes de vision
-
 # hardware
 
 ## module MAIX
@@ -25,6 +23,8 @@ Amusez vous à remplir la boucle :
 Le logiciel est utilisable en ligne sur [m5stack](https://flow.m5stack.com/)
 
 # références
+
+ici le [code](https://github.com/anumby-source/developpement-voiture/tree/main/K210_python) du développement en python pour une voiture multifonction d'algorithmes de vision
 
 [yolo](https://github.com/anumby-source/developpement-voiture/blob/main/K210_python/yolo.py) “You Only Look Once” : reconnaissance automatique d’images en machine learning, avec Yolo, Python et Tensorflow
 
