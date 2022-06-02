@@ -1,4 +1,4 @@
-Le développement sur le coeur faible consommation ULP d'un esp32 
+Le développement sur le coeur faible consommation (Ultra Low Power) ULP d'un esp32 
 
 ![ulp](https://github.com/anumby-source/developpement-voiture/blob/main/ULP/ulp.png)
 
