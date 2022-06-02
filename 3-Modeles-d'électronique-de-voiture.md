@@ -59,3 +59,5 @@ il permet de faire de l'identification + reconnaissance IA
 shield L293D + esp8266 + esp 32 + K210 + raspberry PI  ...  : de plus en plus de puissance de calcul 
 
 ![multifonction ](https://github.com/anumby-source/developpement-voiture/blob/main/multifonction.png)
+
+Guide pour [servomoteurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
