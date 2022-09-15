@@ -2,7 +2,7 @@
 
 ## logiciel en python sous Linux
 
-prendre la dernière version de maixpy chez le fabricant ; j'ai installé pour le mode d'emploi maixpy-ide-linux-x86_64-0.2.5-installer-archive.7z
+prendre la dernière version de maixpy chez le fabricant ; j'ai installé pour le mode d'emploi maixpy-ide-linux-x86_64-0.2.5-installer-archive.7z sur le site https://wiki.sipeed.com/soft/maixpy/en/get_started/env_maixpyide.html
 
 ![image](https://user-images.githubusercontent.com/90700891/190367371-a77ab401-1be9-469c-b82f-d171cdda664e.png)
 
