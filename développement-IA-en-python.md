@@ -1,3 +1,32 @@
+# logiciel 
+
+## logiciel en python sous Linux
+
+prendre la dernière version de maixpy chez le fabricant ; j'ai installé pour le mode d'emploi maixpy-ide-linux-x86_64-0.2.5-installer-archive.7z
+
+![image](https://user-images.githubusercontent.com/90700891/190367371-a77ab401-1be9-469c-b82f-d171cdda664e.png)
+
+La fenêtre s'ouvre 
+
+![image](https://user-images.githubusercontent.com/90700891/190368208-fc8c6b04-4750-423a-9b7e-2161a350dfd5.png)
+
+l faut lancer la connexion : icône verte
+
+![image](https://user-images.githubusercontent.com/90700891/190368525-ef162ebf-8840-432b-8a32-d5bf3ffc8812.png)
+
+puis lancer le logiciel : icône verte
+
+![image](https://user-images.githubusercontent.com/90700891/190368626-3774787b-6d47-4160-95cf-ec0bf737b3d4.png)
+
+## interface logicielle en scratch
+
+Amusez vous à remplir la boucle :
+
+![M5](https://github.com/anumby-source/developpement-voiture/blob/main/voiture-camera/M5.png)
+
+Le logiciel est utilisable en ligne sur [m5stack](https://flow.m5stack.com/)
+
+
 # hardware
 
 ## module MAIX
@@ -13,14 +42,6 @@ les modules M5stack très intégrés tiennent dans notre robot : en bleu la cam�
 ![M5](https://github.com/anumby-source/developpement-voiture/blob/main/K210_python/M5.png)
 
 Le dépôt github contient des exemples de [détection de mouvement](https://github.com/m5stack/M5-ProductExampleCodes/tree/master/V_Function/Motion_Detect)
-
-# interface logicielle en scratch
-
-Amusez vous à remplir la boucle :
-
-![M5](https://github.com/anumby-source/developpement-voiture/blob/main/voiture-camera/M5.png)
-
-Le logiciel est utilisable en ligne sur [m5stack](https://flow.m5stack.com/)
 
 # références
 
