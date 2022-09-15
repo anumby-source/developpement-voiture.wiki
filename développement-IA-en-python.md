@@ -10,13 +10,18 @@ La fenêtre s'ouvre
 
 ![image](https://user-images.githubusercontent.com/90700891/190368208-fc8c6b04-4750-423a-9b7e-2161a350dfd5.png)
 
-l faut lancer la connexion : icône verte
+Brancher votre camera et lancer la connexion : icône verte
 
 ![image](https://user-images.githubusercontent.com/90700891/190368525-ef162ebf-8840-432b-8a32-d5bf3ffc8812.png)
 
 puis lancer le logiciel : icône verte
 
 ![image](https://user-images.githubusercontent.com/90700891/190368626-3774787b-6d47-4160-95cf-ec0bf737b3d4.png)
+
+Vous pouvez maintenant vous voir !
+
+![image](https://user-images.githubusercontent.com/90700891/190368944-634063aa-3e19-4cb0-9124-e4dd36489e1b.png)
+
 
 ## interface logicielle en scratch
 
