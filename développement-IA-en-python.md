@@ -1,10 +1,40 @@
+
+# hardware
+
+## module MAIX
+
+les modules MAIX BIT ont des capacités de traitement de signal vidéo et audio avec un micro MEMS intégré
+
+![K210](https://github.com/anumby-source/developpement-voiture/blob/main/K210_python/K210.png)
+
+## module M5
+
+les modules M5stack très intégrés tiennent dans notre robot : en bleu la caméra K210 , en orange le module de communication esp32 avec l'interface logicielle.
+
+![M5](https://github.com/anumby-source/developpement-voiture/blob/main/K210_python/M5.png)
+
+Le dépôt github contient des exemples de [détection de mouvement](https://github.com/m5stack/M5-ProductExampleCodes/tree/master/V_Function/Motion_Detect)
+
 # logiciel 
+
+## interface arduino en Python
+
+![image](https://user-images.githubusercontent.com/90700891/190582440-c442aa0c-981f-42a7-84ff-cd68ed4934c3.png)
+
+brancher la caméra directement sur arduino pour avoir aussitôt l'interface python
+
+![image](https://user-images.githubusercontent.com/90700891/190583219-5eb6eaba-645f-4499-b5e2-bd43c88059a8.png)
+
 
 ## logiciel en python sous Linux
 
 prendre la dernière version de maixpy chez le fabricant ; j'ai installé pour le mode d'emploi maixpy-ide-linux-x86_64-0.2.5-installer-archive.7z sur le site https://wiki.sipeed.com/soft/maixpy/en/get_started/env_maixpyide.html
 
 ![image](https://user-images.githubusercontent.com/90700891/190367371-a77ab401-1be9-469c-b82f-d171cdda664e.png)
+
+l'installation sous Linux peut demander d'installer l'utilitaire pip
+
+sudo apt-get install pip
 
 La fenêtre s'ouvre 
 
@@ -32,21 +62,6 @@ Amusez vous à remplir la boucle :
 Le logiciel est utilisable en ligne sur [m5stack](https://flow.m5stack.com/)
 
 
-# hardware
-
-## module MAIX
-
-les modules MAIX BIT ont des capacités de traitement de signal vidéo et audio avec un micro MEMS intégré
-
-![K210](https://github.com/anumby-source/developpement-voiture/blob/main/K210_python/K210.png)
-
-## module M5
-
-les modules M5stack très intégrés tiennent dans notre robot : en bleu la caméra K210 , en orange le module de communication esp32 avec l'interface logicielle.
-
-![M5](https://github.com/anumby-source/developpement-voiture/blob/main/K210_python/M5.png)
-
-Le dépôt github contient des exemples de [détection de mouvement](https://github.com/m5stack/M5-ProductExampleCodes/tree/master/V_Function/Motion_Detect)
 
 # références
 
