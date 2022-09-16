@@ -4,6 +4,7 @@
 ## module esp32
 
 ![image](https://user-images.githubusercontent.com/90700891/190605607-14589568-0c4c-4f78-8645-00108dbf0b6d.png)
+
 Un simple module esp suffit pour faire du traitement d'images comme pour un système de reconnaissance de visage https://github.com/arnaudrco/exemples/blob/main/read-me-camera.pdf dans le [wiki des jouets](https://github.com/anumby-source/jouets/wiki#%C3%A9tape-4--automates)
 
 ## module MAIX
