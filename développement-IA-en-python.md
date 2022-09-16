@@ -27,7 +27,7 @@ Le dépôt github contient des exemples de [détection de mouvement](https://git
 
 ![image](https://user-images.githubusercontent.com/90700891/190582440-c442aa0c-981f-42a7-84ff-cd68ed4934c3.png)
 
-brancher la caméra directement sur arduino pour avoir aussitôt l'interface python
+La caméra ou le module MAIX BIT avec caméra sont utilisés : brancher la caméra directement sur arduino pour avoir aussitôt l'interface python
 
 ![image](https://user-images.githubusercontent.com/90700891/190583219-5eb6eaba-645f-4499-b5e2-bd43c88059a8.png)
 
