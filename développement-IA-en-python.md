@@ -51,11 +51,11 @@ La fenêtre s'ouvre
 
 ![image](https://user-images.githubusercontent.com/90700891/190368208-fc8c6b04-4750-423a-9b7e-2161a350dfd5.png)
 
-Brancher votre camera et lancer la connexion : icône verte
+Brancher votre camera et lancer la connexion : icône verte avec la chaîne brisée
 
 ![image](https://user-images.githubusercontent.com/90700891/190368525-ef162ebf-8840-432b-8a32-d5bf3ffc8812.png)
 
-puis lancer le logiciel : icône verte
+puis lancer le logiciel : icône verte en triangle
 
 ![image](https://user-images.githubusercontent.com/90700891/190368626-3774787b-6d47-4160-95cf-ec0bf737b3d4.png)
 
