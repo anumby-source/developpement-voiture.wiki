@@ -1,6 +1,8 @@
 
 # le matériel
 
+Il nous faut une caméra et un processeur comme un "esp" ou un "K210" plus puissant 
+
 ## module esp32
 
 ![image](https://user-images.githubusercontent.com/90700891/190605607-14589568-0c4c-4f78-8645-00108dbf0b6d.png)
