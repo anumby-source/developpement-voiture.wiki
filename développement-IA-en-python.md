@@ -1,13 +1,13 @@
 
 # le matériel
 
-Il nous faut une caméra et un processeur comme un "esp" ou un "K210" plus puissant 
+Il nous faut une caméra et un processeur comme un "esp", un "K210" plus puissant, un processeur INTEL dédié pour l'embarqué 
 
 ## module esp32
 
 ![image](https://user-images.githubusercontent.com/90700891/190605607-14589568-0c4c-4f78-8645-00108dbf0b6d.png)
 
-Un simple module esp suffit pour faire du traitement d'images comme pour un système de reconnaissance de visage https://github.com/arnaudrco/exemples/blob/main/read-me-camera.pdf dans le [wiki des jouets](https://github.com/anumby-source/jouets/wiki#%C3%A9tape-4--automates)
+C'est le plus économique. Un simple module esp suffit pour faire du traitement d'images comme un système de reconnaissance de visage https://github.com/arnaudrco/exemples/blob/main/read-me-camera.pdf dans le [wiki des jouets](https://github.com/anumby-source/jouets/wiki#%C3%A9tape-4--automates)
 
 ## module MAIX
 
@@ -22,6 +22,13 @@ les modules M5stack très intégrés tiennent dans notre robot : en bleu la cam�
 ![M5](https://github.com/anumby-source/developpement-voiture/blob/main/K210_python/M5.png)
 
 Le dépôt github contient des exemples de [détection de mouvement](https://github.com/m5stack/M5-ProductExampleCodes/tree/master/V_Function/Motion_Detect)
+
+## autres modules 
+
+Je peux aussi monter une camera sur un esp standard, prendre un MAIXPY qui intègre un écran, un esp, un K210 
+
+![image](https://user-images.githubusercontent.com/90700891/190608274-bee8ae6c-d55b-4f88-acfa-a0ad2ae656e2.png)
+
 
 # logiciel 
 
