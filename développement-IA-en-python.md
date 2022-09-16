@@ -25,7 +25,9 @@ Le dépôt github contient des exemples de [détection de mouvement](https://git
 
 ## autres modules 
 
-Je peux aussi monter une camera sur un esp standard, prendre un MAIXPY qui intègre un écran, un esp, un K210 
+D'autres solutions sont possibles comme une camera indépendante reliée en mode SPI sur un esp standard
+
+Ici, un MAIXPY qui intègre un écran, un esp, un K210 
 
 ![image](https://user-images.githubusercontent.com/90700891/190608274-bee8ae6c-d55b-4f88-acfa-a0ad2ae656e2.png)
 
