@@ -1,5 +1,5 @@
 
-# hardware
+# le matériel
 
 ## module MAIX
 
