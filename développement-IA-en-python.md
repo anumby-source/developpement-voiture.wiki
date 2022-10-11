@@ -1,4 +1,6 @@
 
+Amusez vous à faire de l'IA simplement! Pour programmer en micro-python une initiation existe [ici](https://github.com/arnaudrco/CROUS-micro-python/wiki)
+
 # le matériel
 
 Il nous faut une caméra et un processeur comme un "esp", un "K210" plus puissant, un processeur INTEL dédié pour l'embarqué 
@@ -33,8 +35,6 @@ Ici, un MAIXPY qui intègre un écran, un esp, un K210
 
 
 # logiciel 
-
-Programmer en micro-python [ici](https://github.com/arnaudrco/CROUS-micro-python/wiki)
 
 ## interface en Python sous arduino
 
