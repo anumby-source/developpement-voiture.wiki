@@ -34,6 +34,8 @@ Ici, un MAIXPY qui intègre un écran, un esp, un K210
 
 # logiciel 
 
+Programmer en micro-python [ici](https://github.com/arnaudrco/CROUS-micro-python/wiki)
+
 ## interface en Python sous arduino
 
 ![image](https://user-images.githubusercontent.com/90700891/190582440-c442aa0c-981f-42a7-84ff-cd68ed4934c3.png)
