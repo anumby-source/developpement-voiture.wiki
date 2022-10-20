@@ -1,4 +1,4 @@
-3 modes de fonctionnement ; les développements logiciels ont été simplifiés pour travailler ensemble en équipe, le développements pouvant être en C ou en Python ; suivant les 3 modes de fonctionnement nous avons des cas d'utilisation différents
+3 modes de fonctionnement ; les développements logiciels ont été simplifiés pour travailler en équipe, le développements pouvant être en C ou en Python ; suivant les 3 modes de fonctionnement nous avons des cas d'utilisation différents
 
 # Auto-test
 chaque partie matérielle est testée
