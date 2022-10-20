@@ -13,7 +13,8 @@ le robot peut ensuite exécuter une séquence sur un cas d'utilisation simple
 le robot travaille avec ou sans retour d'information
 ### web caméra avec capteur de distance ultrason 
 ### web caméra avec commande wifi
-
+### web caméra avec guidage sur la lumière : il est attiré ou repoussé par un rayon de soleil ou une lampe
+### web caméra avec guidage par les couleurs 
 # Intelligence déportée
 le robot travaille avec retour d'information d'un calculateur distant ( ordinateur, smartphone, raspberry ..)
 ### conduite automatique
