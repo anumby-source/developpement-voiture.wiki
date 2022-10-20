@@ -19,4 +19,12 @@ le robot travaille avec retour d'information d'un calculateur distant ( ordinate
 ### reconnaissance d'un trajet
 ### reconnaissance de panneaux
 
+detection identification
+
+https://how2electronics.com/esp32-cam-based-object-detection-identification-with-opencv/
+
+poursuite par détection de couleurs
+
+https://how2electronics.com/color-detection-tracking-with-esp32-cam-opencv/
+
 
