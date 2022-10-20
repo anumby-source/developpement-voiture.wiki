@@ -5,10 +5,10 @@ chaque partie matérielle est testée
 le logiciel détecte le matériel défaillant ou mal connecté
 le robot peut ensuite exécuter une séquence sur un cas d'utilisation simple
 
-bip sur la LED espcam
-bip moteurs avec les moteurs du robot
-Le robot avance tout droit. Le capteur de distance ultrason  détecte les obstacles pour le faire tourner, reculer ou s'arrêter automatiquement 
-il est capable d'évoluer dans son environnement sans retour d'information
+### bip sur la LED espcam
+### bip moteurs avec les moteurs du robot
+### Le robot avance tout droit. Le capteur de distance ultrason  détecte les obstacles pour le faire tourner, reculer ou s'arrêter automatiquement 
+### il est capable d'évoluer dans son environnement sans retour d'information
 
 # Autonome
 le robot travaille avec ou sans retour d'information
