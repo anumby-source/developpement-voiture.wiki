@@ -27,4 +27,8 @@ poursuite par détection de couleurs
 
 https://how2electronics.com/color-detection-tracking-with-esp32-cam-opencv/
 
+Pour aller plus loin
+
+https://github.com/anumby-source/developpement-voiture/wiki
+
 
