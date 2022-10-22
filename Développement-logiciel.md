@@ -7,6 +7,7 @@ premier bip valide le branchement
 2° bip connexion distante
 ### bip moteurs avec les moteurs du robot
 ### Le robot avance tout droit. Le capteur de distance ultrason  détecte les obstacles pour le faire tourner, reculer ou s'arrêter automatiquement 
+une LED multicolore néopixel indique la distance suivant sa couleur
 
 
 # Autonome
