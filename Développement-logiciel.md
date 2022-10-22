@@ -1,4 +1,4 @@
-3 modes de fonctionnement ; les développements logiciels ont été simplifiés pour travailler en équipe, le développements pouvant être en C ou en Python ; suivant les 3 modes de fonctionnement nous avons des cas d'utilisation proposés 
+3 modes de fonctionnement ; les développements logiciels ont été simplifiés pour travailler en équipe, le développement pouvant être en C ou en Python ; suivant les 3 modes de fonctionnement nous avons des cas d'utilisation proposés 
 
 # Auto-test
 chaque partie matérielle est testée ; le logiciel détecte le matériel défaillant ou mal connecté ; le robot peut ensuite exécuter une séquence sur un cas d'utilisation simple ; le robot est capable d'évoluer dans son environnement sans retour d'information
