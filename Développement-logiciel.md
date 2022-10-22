@@ -2,7 +2,9 @@
 
 # Auto-test
 chaque partie matérielle est testée ; le logiciel détecte le matériel défaillant ou mal connecté ; le robot peut ensuite exécuter une séquence sur un cas d'utilisation simple ; le robot est capable d'évoluer dans son environnement sans retour d'information
-### bip sur la LED espcam
+### bips sur la LED espcam
+premier bip valide le branchement
+2° bip connexion distante
 ### bip moteurs avec les moteurs du robot
 ### Le robot avance tout droit. Le capteur de distance ultrason  détecte les obstacles pour le faire tourner, reculer ou s'arrêter automatiquement 
 
