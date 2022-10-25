@@ -4,6 +4,13 @@ Welcome to the developpement-voiture wiki!
 
 https://www.anumby.org/lanumby-anime-une-seance-robotik-a-lespace-jeunesse/
 
+Environnement IA 
+https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python
+TP sur esp
+https://github.com/arnaudrco/CROUS-micro-python/wiki
+TP sur RASPERRYPICO
+https://github.com/anumby-source/raspberry-pico/wiki
+
 Sommaire:
 
 1. [Projet Anumby](#developpement-voiture)
