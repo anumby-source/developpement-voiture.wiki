@@ -7,7 +7,7 @@ Environnement IA
 https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python
 TP sur esp
 https://github.com/arnaudrco/CROUS-micro-python/wiki
-TP sur RASPERRYPICO
+TP sur Raspberry PICO
 https://github.com/anumby-source/raspberry-pico/wiki
 
 Sommaire:
