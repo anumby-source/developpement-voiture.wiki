@@ -3,8 +3,6 @@
 
 
 Sommaire:
-
-1. [Exemples](#Exemples)
 * [ Photovoltaïque](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
 * [ Eolienne](https://github.com/arnaudrco/exemples/wiki/Eolienne)
 * [ Tournesol : Commande de cellule solaire](https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire)
