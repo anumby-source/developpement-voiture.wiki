@@ -15,8 +15,7 @@ Panneau solaire de Jean-Luc L.
 
 Installation sous Domoticz de Fred
 
-![image](https://user-images.githubusercontent.com/90700891/206900128-6aa4d2eb-0dbf-4b93-b477-a80a98c6c0b8.png)
-
+![image](https://user-images.githubusercontent.com/90700891/206900359-d1856857-139c-4ae0-8815-8eac698bb99f.png)
 
 Francis
 
