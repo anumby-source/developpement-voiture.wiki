@@ -8,7 +8,7 @@ Sommaire:
 * [ MPPT](https://github.com/arnaudrco/exemples/wiki/PWM-et-MPPT)
 ***
 
-Nous avons réalisé un achat groupé de 16 panneaux de seconde main avec Philippe, Pascale, Francis, Nicolas, Hervé, Francis, Jean-Louis. 
+Nous avons réalisé un achat groupé de 16 panneaux de seconde main avec Philippe, Pascale, Francis, Nicolas, Hervé, Francis, Jean-Louis en suivant l'annonce d'un site d'achat
 
 ![image](https://user-images.githubusercontent.com/90700891/206903070-b3477be6-4a3b-48b2-a58e-aac682779926.png)
 
