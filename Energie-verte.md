@@ -9,8 +9,7 @@ Sommaire:
 ***
 
 Nous avons réalisé un achat groupé de 16 panneaux de seconde main avec Philippe, Pascale, Francis, Nicolas, Hervé, Francis, Jean-Louis en suivant l'annonce d'un site d'achat
-
-![image](https://user-images.githubusercontent.com/90700891/206903070-b3477be6-4a3b-48b2-a58e-aac682779926.png)
+![image](https://user-images.githubusercontent.com/90700891/206903186-9fd4320c-d418-4b81-83df-f4eed37f6c38.png)
 
 # Énergie verte installée
 
