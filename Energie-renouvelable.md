@@ -31,3 +31,5 @@ Installation de Arnaud B. à Orsay avec une station de stockage d'énergie comme
 ![image](https://user-images.githubusercontent.com/90700891/206900049-3ad296d8-3765-42a5-b838-f1f692a0ce10.png)
 
 Aller plus loin avec l'article https://www.anumby.org/panneaux-solaires-verts/
+
+Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
