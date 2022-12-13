@@ -28,7 +28,7 @@ Installation sous Domoticz de Fred
 
 Installation de Arnaud B. à Orsay avec une station de stockage d'énergie commerciale. Pour l'installation d'Arnaud, la station dispose de 2 entrées dont une est reliée au panneau Sanyo.
 
-![image](https://user-images.githubusercontent.com/90700891/206900049-3ad296d8-3765-42a5-b838-f1f692a0ce10.png)
+![image](https://user-images.githubusercontent.com/90700891/207316535-16e2896e-4869-418e-9048-2c981667402f.png)
 
 Aller plus loin avec l'article https://www.anumby.org/panneaux-solaires-verts/
 
