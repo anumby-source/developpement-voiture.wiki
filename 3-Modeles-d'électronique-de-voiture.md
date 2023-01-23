@@ -1,5 +1,8 @@
 Nous avons regardé différents modeles d'électronique pour la voiture-robot
 
+les branchements sont disponibles  [ici](https://github.com/anumby-source/RobotServiceJeunesse2022/wiki/Connectique-des-capteurs#capteur-ultrason-avec-led-multicolore)
+
+
 # kit de base 
 
 Nous utilisons le support "shield L293D" avec un esp 8266
