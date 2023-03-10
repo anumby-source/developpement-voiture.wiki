@@ -23,3 +23,12 @@ Deep Learning Speech Commands Recognition on ESP32
 Train a neural network model in 10 minutes, and use it on ESP32 with MicroPython to control a light switch. Everything done in browser.
 
 # Robot à commande vocale K210
+
+Nous utilisons la bibliothèque
+
+https://github.com/anumby-source/developpement-voiture/blob/main/K210_python/Maix-SpeechRecognizer-master.zip
+
+https://github.com/anumby-source/RobotServiceJeunesse2023/blob/main/MasterMind/formes.py
+
+
+Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
