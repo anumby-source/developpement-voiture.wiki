@@ -28,7 +28,8 @@ Nous utilisons la bibliothèque
 
 https://github.com/anumby-source/developpement-voiture/blob/main/K210_python/Maix-SpeechRecognizer-master.zip
 
-https://github.com/anumby-source/RobotServiceJeunesse2023/blob/main/MasterMind/formes.py
+Pour aller plus loin : programme de reconnaissance de formes du Robot Service Jeunesse 2023
 
+https://github.com/anumby-source/RobotServiceJeunesse2023/blob/main/MasterMind/formes.py
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
