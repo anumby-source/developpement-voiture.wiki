@@ -14,7 +14,7 @@ Mirza dans la chanson de Nino Ferrer ne r√©pondait pas toujours ; amusons nous √
 
 https://github.com/espressif/esp-sr
 
-avec les modules esp32 Maix 
+avec les modules esp32 M5 
 
 https://www.hackster.io/tinkerdoodle/deep-learning-speech-commands-recognition-on-esp32-b85c28
 
