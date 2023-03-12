@@ -66,7 +66,7 @@ Nous pouvons aussi ajouter des capteurs avec un socle en bois
 
 # utilisation de l'intelligence artificielle (IA) 
 
-Ceci va demander de l'apprentissage de notre part. J'attends la livraison d'un kit Réseau de Neurones associé au kit logiciel OpenVino et une caméra + PI pour me former à cet outillage:
+Ceci va demander de l'apprentissage de notre part. Chris utilise un kit Réseau de Neurones associé au kit logiciel OpenVino et une caméra + PI pour se former à cet outillage:
 - conduite automatique
 - reconnaissance d'un trajet
 - reconnaissance de panneaux
