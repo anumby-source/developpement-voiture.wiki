@@ -14,6 +14,10 @@ Mirza dans la chanson de Nino Ferrer ne répondait pas toujours ; amusons nous �
 
 https://github.com/espressif/esp-sr
 
+Avec un ESP32 ou un ESP32-S3, le mot clé "Hi Lexin" est reconnu pour réveiller l'automate
+
+![image](https://user-images.githubusercontent.com/90700891/224538308-7c90bd39-564d-4a01-ad53-2533cc00f194.png)
+
 avec les modules esp32 M5 
 
 https://www.hackster.io/tinkerdoodle/deep-learning-speech-commands-recognition-on-esp32-b85c28
