@@ -28,9 +28,8 @@ Sommaire:
 1. [Mode d'emploi pour utiliser le processeur ULP](https://github.com/anumby-source/developpement-voiture/wiki/D%C3%A9veloppement-sur-le-coeur-faible-consommation-ULP-d'un-esp32)
 ***
 
-
 # developpement-voiture
-developpement autour d'une voiture multicapteur : nous regardons ensemble les évolutions possibles du modèle en partant de cette base simple à fabriquer : construire soi-même le support, ajouter des capteurs, préparer un habitacle avec des éclairages, installer une caméra pour faire de l'IA..
+developpement autou# robots à commandesr d'une voiture multicapteur : nous regardons ensemble les évolutions possibles du modèle en partant de cette base simple à fabriquer : construire soi-même le support, ajouter des capteurs, préparer un habitacle avec des éclairages, installer une caméra pour faire de l'IA..
 
 # le kit anumby voiture-robot
 Anumby propose aux nouveaux adhérents de monter soi-même sa voiture-robot. 10 nouveaux kits seront disponibles en avril 2022 pour les nouveaux membres. La voiture-robot obéit à des ordres simples pour avancer, reculer ou tourner
@@ -64,6 +63,32 @@ Nous pouvons aussi ajouter des capteurs avec un socle en bois
 
 ![affiche](https://github.com/anumby-source/developpement-voiture/blob/main/esp-ultrason-simple/socle_bois.png)
 
+# robots à commandes simples
+
+## par wifi
+
+## par la lumière
+
+suiveur de lumière avec le Robot Service Jeunesse [2022](https://github.com/anumby-source/RobotServiceJeunesse2022/wiki)
+suiveur de ligne avec le Robot éclairé Festisol [2021](https://github.com/anumby-source/developpement-voiture/wiki/voiture-%C3%A9clair%C3%A9e)
+robot de la ludothèque 
+
+## par couleur 
+
+voir dans la  [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
+
+le robot change de direction suivant la couleur de la pastille
+
+![image](https://user-images.githubusercontent.com/90700891/224647963-9a6b77c1-8ccd-4634-ad5a-9069b56bc731.png)
+
+## par formes
+
+![image](https://user-images.githubusercontent.com/90700891/224642167-5e51ed94-de50-4e25-a6cf-eb43ca06a3b2.png
+
+ des méthodes statistiques utilisent le nombre d'intersection des figures avec des droites suivant des orientations aléatoires pour distinguer des formes : ainsi avec les lettres nous avons en horizontal respectivement en sortie 2 2 et 4 et en vertical 2 1 et 1
+
+les réseaux de neurones pour faire de la reconnaissance de forme sont très efficaces actuellement
+
 # utilisation de l'intelligence artificielle (IA) 
 
 Ceci va demander de l'apprentissage de notre part. Chris utilise un kit Réseau de Neurones associé au kit logiciel OpenVino et une caméra + PI pour se former à cet outillage:
@@ -74,3 +99,4 @@ Ceci va demander de l'apprentissage de notre part. Chris utilise un kit Réseau 
 références
 - OpenVino: https://docs.openvino.ai/latest/index.html
 - Kit Réseau neurones: https://docs.rs-online.com/aa5a/A700000007838951.pdf
+
