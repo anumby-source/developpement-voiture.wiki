@@ -97,7 +97,8 @@ Ceci va demander de l'apprentissage de notre part. Chris utilise un kit Réseau 
 - reconnaissance d'un trajet
 - reconnaissance de panneaux
 
-références
+références1. [Robot coloré à ultrason Festisol 2022](https://github.com/arnaudrco/festisol/wiki/Festisol-2022)
 - OpenVino: https://docs.openvino.ai/latest/index.html
 - Kit Réseau neurones: https://docs.rs-online.com/aa5a/A700000007838951.pdf
 
+https://github.com/arnaudrco/exemples/wiki/Proto-204
