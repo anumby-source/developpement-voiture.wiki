@@ -32,6 +32,13 @@ Nous utilisons la bibliothèque
 
 https://github.com/anumby-source/developpement-voiture/blob/main/K210_python/Maix-SpeechRecognizer-master.zip
 
+# Robot à réseau de neurones
+
+![image](https://user-images.githubusercontent.com/90700891/225354602-321ee792-e8e4-466e-bd4d-c00241e9d30f.png)
+
+
+https://qengineering.eu/deep-learning-with-raspberry-pi-and-alternatives.html
+
 Pour aller plus loin : programme de reconnaissance de formes du Robot Service Jeunesse 2023
 
 https://github.com/anumby-source/RobotServiceJeunesse2023/blob/main/MasterMind/formes.py
