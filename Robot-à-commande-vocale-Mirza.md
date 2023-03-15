@@ -50,6 +50,9 @@ Raspberry Pi 4 B 4x Cortex-A72 CPU VideoCore VI GPU
 Sipeed Maix Go 2x RISC-V 64-bit CPU 800 MHz - 8 MB 
 **0,5 TOPS**
 
+Intel Neural Stick 2 Intel Movidius Myriad X 16 SHAVE cores
+**1 TOPS**
+
 Orange Pi AI Stick Lite Lightspeeur NPU
 **2.8 TOPS**
 
