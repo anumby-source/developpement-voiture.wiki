@@ -28,7 +28,7 @@ Deep Learning Speech Commands Recognition avec un ESP32
 
 # Robot à commande vocale K210
 
-Nous utilisons la bibliothèque
+J'ai utilisé la bibliothèque et testé les exemples avec succès
 
 https://github.com/anumby-source/developpement-voiture/blob/main/K210_python/Maix-SpeechRecognizer-master.zip
 
