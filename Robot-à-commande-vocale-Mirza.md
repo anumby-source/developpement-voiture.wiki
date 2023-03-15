@@ -34,13 +34,28 @@ https://github.com/anumby-source/developpement-voiture/blob/main/K210_python/Mai
 
 # Robot à réseau de neurones
 
+## réseau de neurones
+
+Le code du programme de reconnaissance de formes du Robot Service Jeunesse 2023 est [ici](https://github.com/anumby-source/RobotServiceJeunesse2023/blob/main/MasterMind/formes.py)
+
 ![image](https://user-images.githubusercontent.com/90700891/225354602-321ee792-e8e4-466e-bd4d-c00241e9d30f.png)
 
+## performances
 
-https://qengineering.eu/deep-learning-with-raspberry-pi-and-alternatives.html
+Extraite du site https://qengineering.eu/deep-learning-with-raspberry-pi-and-alternatives.html
 
-Pour aller plus loin : programme de reconnaissance de formes du Robot Service Jeunesse 2023
+Raspberry Pi 4 B
+4x Cortex-A72 CPU
+VideoCore VI GPU
+32 GFLOPS
 
-https://github.com/anumby-source/RobotServiceJeunesse2023/blob/main/MasterMind/formes.py
+Sipeed Maix Go
+2x RISC-V 64-bit CPU
+0,5 TOPS
+800 MHz - 8 MB
+
+Orange Pi AI Stick Lite
+Lightspeeur NPU
+2.8 TOPS
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
