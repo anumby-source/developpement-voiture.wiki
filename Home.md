@@ -84,7 +84,7 @@ le robot change de direction suivant la couleur de la pastille
 
 ## par formes
 
-![image](https://user-images.githubusercontent.com/90700891/224642167-5e51ed94-de50-4e25-a6cf-eb43ca06a3b2.png
+![image](https://user-images.githubusercontent.com/90700891/224642167-5e51ed94-de50-4e25-a6cf-eb43ca06a3b2.png)
 
  des méthodes statistiques utilisent le nombre d'intersection des figures avec des droites suivant des orientations aléatoires pour distinguer des formes : ainsi avec les lettres nous avons en horizontal respectivement en sortie 2 2 et 4 et en vertical 2 1 et 1
 
