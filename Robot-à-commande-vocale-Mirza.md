@@ -43,6 +43,8 @@ Le code du programme de reconnaissance de formes du Robot Service Jeunesse 2023 
 
 ![image](https://user-images.githubusercontent.com/90700891/225354602-321ee792-e8e4-466e-bd4d-c00241e9d30f.png)
 
+Présentation de Chris [ici](https://github.com/anumby-source/RobotServiceJeunesse2023/blob/main/Pr%C3%A9senations/Apprentissage%20neuronal.pdf)
+
 ## performances
 
 Extraite du site https://qengineering.eu/deep-learning-with-raspberry-pi-and-alternatives.html
