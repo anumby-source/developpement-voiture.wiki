@@ -62,4 +62,9 @@ Intel Neural Stick 2 Intel Movidius Myriad X 16 SHAVE cores
 Orange Pi AI Stick Lite Lightspeeur NPU
 **2.8 TOPS**
 
+
+Documentation M1s https://wiki.sipeed.com/hardware/en/maix/m1s/other/start.html
+![image](https://user-images.githubusercontent.com/90700891/225840590-3b1a0640-b95a-4407-8eb1-91449aa9591a.png)
+
+
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
