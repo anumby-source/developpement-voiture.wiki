@@ -28,6 +28,10 @@ les modules MAIX BIT ont des capacités de traitement de signal vidéo et audio 
 
 ![K210](https://github.com/anumby-source/developpement-voiture/blob/main/K210_python/K210.png)
 
+module M1s
+
+![image](https://user-images.githubusercontent.com/90700891/226158739-ced74c29-5d62-42f2-8c10-368f131814df.png)
+
 ## module M5
 
 les modules M5stack très intégrés tiennent dans notre robot : en bleu la caméra K210 , en orange le module de communication esp32 avec l'interface logicielle et un écran de contrôle.
