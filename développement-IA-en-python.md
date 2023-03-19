@@ -28,9 +28,10 @@ les modules MAIX BIT ont des capacités de traitement de signal vidéo et audio 
 
 ![K210](https://github.com/anumby-source/developpement-voiture/blob/main/K210_python/K210.png)
 
-module M1s
+module M1s utilisé dans le [Robot-à-commande-vocale-Mirza](https://github.com/anumby-source/developpement-voiture/wiki/Robot-%C3%A0-commande-vocale-Mirza)
 
-![image](https://user-images.githubusercontent.com/90700891/226158739-ced74c29-5d62-42f2-8c10-368f131814df.png)
+![image](https://user-images.githubusercontent.com/90700891/226158864-c385d2a5-7d46-4134-8ce6-95d5bbf913c9.png)
+
 
 ## module M5
 
