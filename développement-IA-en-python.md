@@ -32,6 +32,8 @@ module M1s utilisé dans le [Robot-à-commande-vocale-Mirza](https://github.com/
 
 ![image](https://user-images.githubusercontent.com/90700891/227720083-b52fa390-45f4-46af-b2ef-dcd1d8f87603.png)
 
+Réf : Utiliser un module économique et MicroPython pour créer rapidement des appareils auditifs et de vision basés sur l'IA [ici](https://www.digikey.ch/fr/articles/use-a-low-cost-module-micropython-ai-based-vision-hearing-devices)
+
 ## module M5
 
 les modules M5stack très intégrés tiennent dans notre robot : en bleu la caméra K210 , en orange le module de communication esp32 avec l'interface logicielle et un écran de contrôle.
