@@ -53,6 +53,10 @@ Ici, un MAIXPY qui intègre un écran, un esp, un K210
 
 # logiciel 
 
+![image](https://user-images.githubusercontent.com/90700891/229034119-e6f2f454-1f51-4ab7-95a9-de18038ce6c6.png)
+
+Le traitement des images est maintenant bien avancé [Mathworks](https://www.digikey.ch/fr/articles/get-started-machine-learning-hardware-and-software)
+
 ## interface en Python sous arduino
 
 ![image](https://user-images.githubusercontent.com/90700891/190582440-c442aa0c-981f-42a7-84ff-cd68ed4934c3.png)
