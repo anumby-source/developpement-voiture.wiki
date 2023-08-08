@@ -3,7 +3,11 @@
 Site Anumby [ici](https://www.anumby.org/micropython-sur-esp/) Environnement IA [ici](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python) TP sur esp [ici](https://github.com/arnaudrco/CROUS-micro-python/wiki) TP sur Raspberry PICO [ici](https://github.com/anumby-source/raspberry-pico/wiki) cours micro python de Chris [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/microPython-2.pptx)
 
 # developpement-voiture
-developpement autou# robots à commandesr d'une voiture multicapteur : nous regardons ensemble les évolutions possibles du modèle en partant de cette base simple à fabriquer : construire soi-même le support, ajouter des capteurs, préparer un habitacle avec des éclairages, installer une caméra pour faire de l'IA..
+developpement de robots : une voiture multicapteur ; nous regardons ensemble les évolutions possibles du modèle en partant de cette base simple à fabriquer : construire soi-même le support, ajouter des capteurs, préparer un habitacle avec des éclairages, installer une caméra pour faire de l'IA.. [Qwirkle](https://github.com/anumby-source/RobotServiceJeunesse2023)
+
+est un jeu de placement et de logique de type dominos dans lequel les joueurs essaient de marquer des points en plaçant leurs pièces. Le robot peut même jouer avec nous 
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/d012abb2-deb8-4c0f-9e86-535ffbe82385)
 
 # le kit anumby voiture-robot
 Anumby propose aux nouveaux adhérents de monter soi-même sa voiture-robot. 10 nouveaux kits ont été disponibles en avril 2022 pour les nouveaux membres. La voiture-robot obéit à des ordres simples pour avancer, reculer ou tourner
