@@ -8,7 +8,7 @@ Installation sur le toit à Bures
 
 Le système de fixation est fait à partir de pièces de récupération
 
-![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/79292a43-c4ea-4cc0-99b9-36c825ea36f2)
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/64357dfa-fe9f-4d8b-81f4-8581d0fc5233)
 
 dossier complet [ici](https://github.com/anumby-source/developpement-voiture/blob/main/2023-08-19_Pose%20panneau%20photovolta%C3%AFque.pdf)
 
