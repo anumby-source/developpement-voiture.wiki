@@ -3,6 +3,20 @@
 Nous avons réalisé un achat groupé de 16 panneaux de seconde main avec Philippe, Pascale, Francis, Nicolas, Hervé, Francis, Jean-Louis en suivant l'annonce d'un site d'achat
 ![image](https://user-images.githubusercontent.com/90700891/206903186-9fd4320c-d418-4b81-83df-f4eed37f6c38.png)
 
+# Installation sur le toit
+
+Installation sur le toit à Bures
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/468878ea-79e2-4032-b97f-b20da680e878)
+
+Le système de fixation est fait à partir de pièces de récupération
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/79292a43-c4ea-4cc0-99b9-36c825ea36f2)
+
+dossier complet ici
+
+
+
 # Énergie renouvelable installée
 
 Panneau solaire de Michel R.
