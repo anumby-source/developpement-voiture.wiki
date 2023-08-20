@@ -1,8 +1,5 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-Nous avons réalisé un achat groupé de 16 panneaux de seconde main avec Philippe, Pascale, Francis, Nicolas, Hervé, Francis, Jean-Louis en suivant l'annonce d'un site d'achat
-![image](https://user-images.githubusercontent.com/90700891/206903186-9fd4320c-d418-4b81-83df-f4eed37f6c38.png)
-
 # Installation sur le toit
 
 Installation sur le toit à Bures
@@ -13,8 +10,14 @@ Le système de fixation est fait à partir de pièces de récupération
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/79292a43-c4ea-4cc0-99b9-36c825ea36f2)
 
-dossier complet ici
+dossier complet [ici](https://github.com/anumby-source/developpement-voiture/blob/main/2023-08-19_Pose%20panneau%20photovolta%C3%AFque.pdf)
 
+Michel a été le premier du groupe à mettre un panneau rigide sur le toit, et en plus avec des idées ingénieuses, DIY, et tout seul !
+
+# Achat de panneaux
+
+Nous avons réalisé un achat groupé de 16 panneaux de seconde main avec Philippe, Pascale, Francis, Nicolas, Hervé, Francis, Jean-Louis en suivant l'annonce d'un site d'achat
+![image](https://user-images.githubusercontent.com/90700891/206903186-9fd4320c-d418-4b81-83df-f4eed37f6c38.png)
 
 
 # Énergie renouvelable installée
