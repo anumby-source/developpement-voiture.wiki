@@ -12,7 +12,7 @@ Le système de fixation est fait à partir de pièces de récupération
 
 dossier complet [ici](https://github.com/anumby-source/developpement-voiture/blob/main/2023-08-19_Pose%20panneau%20photovolta%C3%AFque.pdf)
 
-Michel a été le premier du groupe à mettre un panneau rigide sur le toit, et en plus avec des idées ingénieuses, DIY, et tout seul !
+Michel a été le premier du groupe à mettre un panneau rigide sur le toit, et en plus avec des idées ingénieuses, à partir de pièces de récupération, et tout seul !
 
 # Achat de panneaux
 
