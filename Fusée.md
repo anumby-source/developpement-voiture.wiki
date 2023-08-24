@@ -43,3 +43,43 @@ Mardi 13 juin 2023 de 18 h à 21h
     Qui a des idées ?
     La "communication Anumby"  sera sur chaque fusée....et sur le pas de lancement d'Anumby-Kourou....😍  ! ! !
     Il faudra aussi des membres de l'Anumby le jour du Forum pour animer les jeux de lancement et expliquer le fonctionnement du dispositif numérique !
+
+L'univers [Arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino) est vaste ; découvrez des  [montages](https://github.com/anumby-source/jouets/wiki/Montages) en quelques clics pour faire des [jouets](https://github.com/anumby-source/jouets/wiki) avec des [arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino), les nouveaux modules [raspberry pico](https://github.com/anumby-source/raspberry-pico/wiki) ou avec du wifi les petits esp [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki)
+
+
+* [Math](https://github.com/anumby-source/jouets/wiki/Math)
+* [Rust](https://github.com/anumby-source/jouets/wiki/Rust)
+* [Montages](https://github.com/anumby-source/jouets/wiki/Montages)
+* [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+* [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
+* [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
+* [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
+
+
+* [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
+* [ Jouets pour petits](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
+* [ Jouets arduino](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
+* [ Réparation de jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
+* [ Réparation de smartphone](https://github.com/arnaudrco/exemples/wiki/Telephone-portable)
+* [ Photovoltaïque](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
+* [ Eolienne](https://github.com/arnaudrco/exemples/wiki/Eolienne)
+* [ Tournesol : Commande de cellule solaire](https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire)
+* [ Logiciels libres](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
+* [ Domotique / Énergie / Objets connectés](https://github.com/arnaudrco/exemples/wiki/Domotique)
+* [Piscine](https://github.com/arnaudrco/exemples/wiki/Piscine)
+* [Electroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
+* [Escape Game](https://github.com/arnaudrco/exemples/wiki/Escape-Game)
+* [Tour PC](https://github.com/arnaudrco/exemples/wiki/Tour-PC)
+* [Installation électrique](https://github.com/arnaudrco/exemples/wiki/Installation-%C3%A9lectrique)
+
+1. [Zéro déchet](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet)
+1. [Derniers projets](https://github.com/arnaudrco/exemples/wiki/Derniers-projets)
+1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
+1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
+1. [Archives](https://github.com/arnaudrco/exemples/wiki/Archives)
+* [ Robot Service Jeunesse 2023](https://github.com/anumby-source/RobotServiceJeunesse2023/wiki)
+* [ Robot Service Jeunesse 2022](https://github.com/anumby-source/RobotServiceJeunesse2022/wiki)
+* [ Robot tournesol Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/Robot-voiture-tournesol-Festisol-2021)
+* [ Robot éclairé Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/voiture-%C3%A9clair%C3%A9e)
+
+[Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
