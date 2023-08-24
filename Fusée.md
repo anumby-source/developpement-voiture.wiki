@@ -2,7 +2,9 @@
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/c58d7210-4ac1-4ed9-b0b3-e529657a02cd)
 
-# animation "Fusées" pour le prochain Forum des associations en septembre 2023.
+# animation "Fusées
+
+animation "Fusées" pour le prochain Forum des associations en septembre 2023.
 
 ## Tirs de fusées pour 60 jeunes à la Base de Loisirs de Buthiers (77)
 
