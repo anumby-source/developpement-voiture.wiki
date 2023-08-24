@@ -65,7 +65,7 @@ Mardi 13 juin 2023 de 18 h à 21h
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/4bad4a8f-f24d-4d44-ad5a-7a575ea44bb7)
 
-A lire sur [Simple-3D-Printed-Water-Rocket-Launcher](https://www.instructables.com/Simple-3D-Printed-Water-Rocket-Launcher/)
+Fusée à eau avec une impression 3d et une vidéo à la fin avec parachute de 3s ! ça donne des idées à lire sur [Simple-3D-Printed-Water-Rocket-Launcher](https://www.instructables.com/Simple-3D-Printed-Water-Rocket-Launcher/)
 
 L'univers [Arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino) est vaste ; découvrez des  [montages](https://github.com/anumby-source/jouets/wiki/Montages) en quelques clics pour faire des [jouets](https://github.com/anumby-source/jouets/wiki) avec des [arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino), les nouveaux modules [raspberry pico](https://github.com/anumby-source/raspberry-pico/wiki) ou avec du wifi les petits esp [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki)
 
@@ -77,8 +77,7 @@ L'univers [Arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino
 * [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
 * [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
 * [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
-
-
+Montages :
 * [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
 * [ Jouets pour petits](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
 * [ Jouets arduino](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
@@ -94,7 +93,7 @@ L'univers [Arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino
 * [Escape Game](https://github.com/arnaudrco/exemples/wiki/Escape-Game)
 * [Tour PC](https://github.com/arnaudrco/exemples/wiki/Tour-PC)
 * [Installation électrique](https://github.com/arnaudrco/exemples/wiki/Installation-%C3%A9lectrique)
-
+Robots :
 * [ Robot Service Jeunesse 2023](https://github.com/anumby-source/RobotServiceJeunesse2023/wiki)
 * [ Robot Service Jeunesse 2022](https://github.com/anumby-source/RobotServiceJeunesse2022/wiki)
 * [ Robot tournesol Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/Robot-voiture-tournesol-Festisol-2021)
