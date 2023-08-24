@@ -6,6 +6,8 @@ Site Anumby [ici](https://www.anumby.org/micropython-sur-esp/) Environnement IA 
 
 # developpement-fusée
 
+https://github.com/anumby-source/developpement-voiture/assets/90700891/f345b688-687d-4fde-9351-c557d0be1087
+
 Future base aéronavale de anumby/polytechnique [ici](https://github.com/anumby-source/developpement-voiture/wiki/Fus%C3%A9e)
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/4b839729-c771-494b-af31-53ed70fc9e31)
