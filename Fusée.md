@@ -4,6 +4,15 @@
 
 # animation "Fusées" pour le prochain Forum des associations en septembre 2023.
 
+## Tirs de fusées pour 60 jeunes à la Base de Loisirs de Buthiers (77)
+
+Martin anime avec d'autres "Animateurs scientifiques" de Planète Sciences, des jeux de tirs de fusées pour 60 jeunes à la Base de Loisirs de Buthiers (77).  73, rue des Roches - Buthiers – Seine-et-Marne
+
+Préparation des 3 coiffes pour la séance du 30 juillet 2023
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/9084d495-365c-4464-862a-8fb507fa15eb)
+
+
 ## préparatifs de la coiffe de la fusée
 
 la fusée montée pèse 111 g
