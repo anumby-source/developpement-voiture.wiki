@@ -12,10 +12,6 @@ https://www.bures-sur-yvette.fr/forum-des-associations/
 
 ## Tirs de mardi 22 août
 
-
-https://github.com/anumby-source/developpement-voiture/assets/90700891/b3ebe026-5ca9-4b56-bc4f-bc8b699db760
-
-
 ## Tirs de fusées pour 60 jeunes à la Base de Loisirs de Buthiers (77)
 
 Martin anime avec d'autres "Animateurs scientifiques" de Planète Sciences, des jeux de tirs de fusées pour 60 jeunes à la Base de Loisirs de Buthiers (77).  73, rue des Roches - Buthiers – Seine-et-Marne
@@ -93,11 +89,6 @@ L'univers [Arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino
 * [Tour PC](https://github.com/arnaudrco/exemples/wiki/Tour-PC)
 * [Installation électrique](https://github.com/arnaudrco/exemples/wiki/Installation-%C3%A9lectrique)
 
-1. [Zéro déchet](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet)
-1. [Derniers projets](https://github.com/arnaudrco/exemples/wiki/Derniers-projets)
-1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
-1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
-1. [Archives](https://github.com/arnaudrco/exemples/wiki/Archives)
 * [ Robot Service Jeunesse 2023](https://github.com/anumby-source/RobotServiceJeunesse2023/wiki)
 * [ Robot Service Jeunesse 2022](https://github.com/anumby-source/RobotServiceJeunesse2022/wiki)
 * [ Robot tournesol Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/Robot-voiture-tournesol-Festisol-2021)
