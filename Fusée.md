@@ -6,6 +6,11 @@
 
 animation "Fusées" pour le prochain Forum des associations en septembre 2023.
 
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/4370e384-5393-4a91-841e-be59a2c8c68e)
+
+
+https://www.bures-sur-yvette.fr/forum-des-associations/
+
 ## Tirs de fusées pour 60 jeunes à la Base de Loisirs de Buthiers (77)
 
 Martin anime avec d'autres "Animateurs scientifiques" de Planète Sciences, des jeux de tirs de fusées pour 60 jeunes à la Base de Loisirs de Buthiers (77).  73, rue des Roches - Buthiers – Seine-et-Marne
