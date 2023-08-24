@@ -2,6 +2,8 @@
 
 # Coiffe de la fusée
 
+## préparatifs de la coiffe de la fusée
+
 la fusée montée pèse 111 g
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/207afb20-07c0-4b36-bb1a-adb9d14430b0)
