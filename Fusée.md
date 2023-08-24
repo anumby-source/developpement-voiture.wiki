@@ -61,6 +61,12 @@ Mardi 13 juin 2023 de 18 h à 21h
     La "communication Anumby"  sera sur chaque fusée....et sur le pas de lancement d'Anumby-Kourou....😍  ! ! !
     Il faudra aussi des membres de l'Anumby le jour du Forum pour animer les jeux de lancement et expliquer le fonctionnement du dispositif numérique !
 
+# références
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/4bad4a8f-f24d-4d44-ad5a-7a575ea44bb7)
+
+A lire sur [Simple-3D-Printed-Water-Rocket-Launcher](https://www.instructables.com/Simple-3D-Printed-Water-Rocket-Launcher/)
+
 L'univers [Arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino) est vaste ; découvrez des  [montages](https://github.com/anumby-source/jouets/wiki/Montages) en quelques clics pour faire des [jouets](https://github.com/anumby-source/jouets/wiki) avec des [arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino), les nouveaux modules [raspberry pico](https://github.com/anumby-source/raspberry-pico/wiki) ou avec du wifi les petits esp [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki)
 
 
