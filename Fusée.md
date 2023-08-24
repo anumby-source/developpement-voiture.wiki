@@ -8,8 +8,12 @@ animation "Fusées" pour le prochain Forum des associations en septembre 2023.
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/4370e384-5393-4a91-841e-be59a2c8c68e)
 
-
 https://www.bures-sur-yvette.fr/forum-des-associations/
+
+## Tirs de mardi 22 aout
+
+https://github.com/anumby-source/developpement-voiture/assets/90700891/3bd975c7-b26e-41c6-8a76-211b7495b75c
+
 
 ## Tirs de fusées pour 60 jeunes à la Base de Loisirs de Buthiers (77)
 
