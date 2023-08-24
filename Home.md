@@ -4,6 +4,13 @@
 
 Site Anumby [ici](https://www.anumby.org/micropython-sur-esp/) Environnement IA [ici](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python) TP sur esp [ici](https://github.com/arnaudrco/CROUS-micro-python/wiki) TP sur Raspberry PICO [ici](https://github.com/anumby-source/raspberry-pico/wiki) cours micro python de Chris [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/microPython-2.pptx)
 
+# developpement-fusée
+
+Future base aéronavale de anumby/polytechnique [ici](https://github.com/anumby-source/developpement-voiture/wiki/Fus%C3%A9e)
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/4b839729-c771-494b-af31-53ed70fc9e31)
+
+
 # developpement-voiture
 developpement de robots : une voiture multicapteur ; nous regardons ensemble les évolutions possibles du modèle en partant de cette base simple à fabriquer : construire soi-même le support, ajouter des capteurs, préparer un habitacle avec des éclairages, installer une caméra pour faire de l'IA.. [Qwirkle](https://github.com/anumby-source/RobotServiceJeunesse2023)
 
