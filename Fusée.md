@@ -16,15 +16,6 @@ https://www.bures-sur-yvette.fr/forum-des-associations/
 
 ## Tirs de mardi 22 août
 
-## Tirs de fusées pour 60 jeunes à la Base de Loisirs de Buthiers (77)
-
-Martin anime avec d'autres "Animateurs scientifiques" de Planète Sciences, des jeux de tirs de fusées pour 60 jeunes à la Base de Loisirs de Buthiers (77).  73, rue des Roches - Buthiers – Seine-et-Marne
-
-Préparation des 3 coiffes pour la séance du 30 juillet 2023
-
-![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/9084d495-365c-4464-862a-8fb507fa15eb)
-
-
 ## préparatifs de la coiffe de la fusée
 
 la fusée montée pèse 111 g
@@ -64,6 +55,14 @@ Mardi 13 juin 2023 de 18 h à 21h
     Qui a des idées ?
     La "communication Anumby"  sera sur chaque fusée....et sur le pas de lancement d'Anumby-Kourou....😍  ! ! !
     Il faudra aussi des membres de l'Anumby le jour du Forum pour animer les jeux de lancement et expliquer le fonctionnement du dispositif numérique !
+
+## Tirs de fusées pour 60 jeunes à la Base de Loisirs de Buthiers (77)
+
+Martin anime avec d'autres "Animateurs scientifiques" de Planète Sciences, des jeux de tirs de fusées pour 60 jeunes à la Base de Loisirs de Buthiers (77).  73, rue des Roches - Buthiers – Seine-et-Marne
+
+Préparation des 3 coiffes pour la séance du 30 juillet 2023
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/9084d495-365c-4464-862a-8fb507fa15eb)
 
 # références
 
