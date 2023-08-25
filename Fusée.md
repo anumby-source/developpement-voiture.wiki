@@ -4,6 +4,10 @@
 
 # animation "Fusées
 
+Essai de parachute 
+
+https://github.com/anumby-source/developpement-voiture/assets/90700891/422549b0-c9ef-4695-9751-d911b85773a7
+
 animation "Fusées" pour le prochain Forum des associations en septembre 2023.
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/4370e384-5393-4a91-841e-be59a2c8c68e)
