@@ -38,7 +38,7 @@ Vue de l'intérieur
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/83a25cd2-ef23-4193-8153-2e20be90f1ae)
 
-# séance de préparation 
+# séance de préparation 13 juin 2023
 
 Mardi 13 juin 2023 de 18 h à 21h
 
