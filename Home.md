@@ -4,6 +4,9 @@
 
 Site Anumby [ici](https://www.anumby.org/micropython-sur-esp/) Environnement IA [ici](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python) TP sur esp [ici](https://github.com/arnaudrco/CROUS-micro-python/wiki) TP sur Raspberry PICO [ici](https://github.com/anumby-source/raspberry-pico/wiki) cours micro python de Chris [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/microPython-2.pptx)
 
+
+https://github.com/anumby-source/developpement-voiture/blob/main/2023%20Forum%20Fus%C3%A9e%20Anumby%201%2013%20Mo.mp4
+
 # developpement-fusée
 
 https://github.com/anumby-source/developpement-voiture/assets/90700891/f345b688-687d-4fde-9351-c557d0be1087
