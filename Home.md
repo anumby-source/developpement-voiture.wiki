@@ -4,7 +4,9 @@
 
 Site Anumby [ici](https://www.anumby.org/micropython-sur-esp/) Environnement IA [ici](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python) TP sur esp [ici](https://github.com/arnaudrco/CROUS-micro-python/wiki) TP sur Raspberry PICO [ici](https://github.com/anumby-source/raspberry-pico/wiki) cours micro python de Chris [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/microPython-2.pptx)
 
-# tourelle laser pour pointer des étoiles
+# robot pendule
+
+Pendule inversé réalisé par Gilles D en version moteur DC et moteur pas à pas
 
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/6045b667-459b-44fa-9b4f-e7e6fedfad06)
