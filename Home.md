@@ -4,6 +4,25 @@
 
 Site Anumby [ici](https://www.anumby.org/micropython-sur-esp/) Environnement IA [ici](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python) TP sur esp [ici](https://github.com/arnaudrco/CROUS-micro-python/wiki) TP sur Raspberry PICO [ici](https://github.com/anumby-source/raspberry-pico/wiki) cours micro python de Chris [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/microPython-2.pptx)
 
+# Nouveaux projets 
+
+Robot anumby
+
+*     réseau de neurones ( réaliser un robot avec intelligence embarquée )
+*     code Python embarqué
+*     voiture simple ( ultrason , IR )
+*     voiture avec moteur d'imprimante
+*     pendule inversé
+
+
+Fusée
+
+    avec centrale inertielle
+    enregistrement sur carte SD à améliorer
+
+
+
+
 # robot pendule
 
 Peut-on tenir en équilibre sur 2 roues ? oui avec un peu d'électronique !
