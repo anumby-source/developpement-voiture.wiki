@@ -8,19 +8,18 @@ Site Anumby [ici](https://www.anumby.org/micropython-sur-esp/) Environnement IA 
 
 Robot anumby
 
-*     réseau de neurones ( réaliser un robot avec intelligence embarquée )
-*     code Python embarqué
-*     voiture simple ( ultrason , IR )
-*     voiture avec moteur d'imprimante
-*     pendule inversé
+* réseau de neurones ( réaliser un robot avec intelligence embarquée )
+* code Python embarqué 
+* voiture rustique ( ultrason , IR )
+* voiture avec moteur d'imprimante
+* pendule inversé ( Self Balancing Robot en micropython )
 
 
 Fusée
 
-    avec centrale inertielle
-    enregistrement sur carte SD à améliorer
-
-
+avec centrale inertielle ( dont un boomerang instrumenté avec une centrale inertielle  )
+enregistrement sur carte SD 
+adaptation d'une hélice sur un moteur brushless de récupération (HDD ou lecteur CD/DVD ).
 
 
 # robot pendule
