@@ -123,9 +123,10 @@ Ceci va demander de l'apprentissage de notre part. Chris utilise un kit Réseau 
 
 # références
 
-[références robots]https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences#robots
 - OpenVino: https://docs.openvino.ai/latest/index.html
 - Kit Réseau neurones: https://docs.rs-online.com/aa5a/A700000007838951.pdf
+
+[références robots](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences#robots)
 
 pages connexes :
 
