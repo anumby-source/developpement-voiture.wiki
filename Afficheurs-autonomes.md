@@ -2,9 +2,11 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/8075128c-4afc-41cb-9e03-9cc61efee443)
 
-Utilisation de modules autonomes avec afficheur  pour réaliser des console de jeux ou des écrans de contrôle 
+Les afficheurs ne sont pas simples à utiliser "tel quel" avec une multitude de fils à relier sur le contrôleur ; il faut ensuite trouver le bon programme ; les kits avec un afficheur et un controleur intégré sont très pratiques
 
 # Afficheurs couleurs TFT
+
+ Utilisation de modules autonomes T DISPLAY ( marque LILYGO TTGO ) avec afficheur  pour réaliser des console de jeux ou des écrans de contrôle 
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/0574ae96-7498-4ca0-b473-b163c2967b2b)
 
@@ -22,3 +24,28 @@ code pour l'afficheur T-display [ici](https://github.com/anumby-source/developpe
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/0655001e-e886-4efd-932e-892dfd9e14d7)
 
+https://github.com/arnaudrco/exemples/wiki/Afficheur-papier-%C3%A9lectronique
+
+
+Encore une fois les constructeurs chinois ont des documentations difficiles  ; la difficulté est de trouver le nom du bon afficheur dans la bibliothèque  ; GxEPD2 ( avec la dernière mise à jour ) est une très bonne bibliothèque, particulièrement efficace et riche en modèles 
+
+1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
+1. [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
+1. [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
+1. [Processeur](https://github.com/anumby-source/raspberry-pico/wiki#s%C3%A9ances-crous)
+1. [servomoteurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
+
+
+* [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
+* [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
+* [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
+* [Atelier numérique](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique)
+* [Atelier soudure brasure](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
+* [Atelier textile](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)
+* [Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
+* [Poulailler](https://github.com/arnaudrco/exemples/wiki/Poulailler)
+* [Eolienne](    https://github.com/arnaudrco/exemples/wiki/Eolienne)
+* [Plusieurs-panneaux-solaires](    https://github.com/arnaudrco/exemples/wiki/Plusieurs-panneaux-solaires)
+
+[Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
