@@ -2,7 +2,10 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/8075128c-4afc-41cb-9e03-9cc61efee443)
 
-Les afficheurs ne sont pas simples à utiliser "tel quel" avec une multitude de fils à relier sur le contrôleur ; il faut ensuite trouver le bon programme ; les kits "tout en un" avec un afficheur et un contrôleur intégré sont très pratiques
+Les afficheurs ne sont pas simples à utiliser "tel quel" avec une multitude de fils à relier sur le contrôleur ; il faut ensuite trouver le bon programme et faire marcher quelques démos ; les kits "tout en un" avec un afficheur et un contrôleur intégré sont très pratiques et économiques 
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/e8efa448-9c5b-4859-95f2-cf92cb69e4ac)
+
 
 # Afficheurs couleurs TFT
 
