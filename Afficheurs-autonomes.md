@@ -27,13 +27,13 @@ code pour l'afficheur T-display [ici](https://github.com/anumby-source/developpe
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/0655001e-e886-4efd-932e-892dfd9e14d7)
 
-https://github.com/arnaudrco/exemples/wiki/Afficheur-papier-%C3%A9lectronique
 
 
 Encore une fois les constructeurs chinois ont des documentations difficiles  ; la difficulté est de trouver le nom du bon afficheur dans la bibliothèque  ; GxEPD2 ( avec la dernière mise à jour ) est une très bonne bibliothèque, particulièrement efficace et riche en modèles 
 
-1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+1. [Afficheur-papier-électronique](https://github.com/arnaudrco/exemples/wiki/Afficheur-papier-%C3%A9lectronique)
 1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
+1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 1. [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
 1. [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
 1. [Processeur](https://github.com/anumby-source/raspberry-pico/wiki#s%C3%A9ances-crous)
