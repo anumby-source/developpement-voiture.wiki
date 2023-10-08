@@ -20,7 +20,7 @@ Pas facile à utiliser la première fois ; le site du constructeur n'est pas bav
 
     TFT_eSPI tft = TFT_eSPI(135, 240); 
 
-code pour l'afficheur T-display [ici](https://github.com/anumby-source/developpement-voiture/blob/main/T-display/T-display.ino)
+code de test du constructeur pour l'afficheur T-display [ici](https://github.com/anumby-source/developpement-voiture/blob/main/T-display/T-display.ino)
 
 # Encre électronique
 
