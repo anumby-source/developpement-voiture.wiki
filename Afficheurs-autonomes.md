@@ -41,9 +41,9 @@ Les écrans TFT ont besoin d'une alimentation permanente pour rester allumer ; l
 
 Code pour [e-paper-thermometer](https://www.hackster.io/nickthegreek82/esp32-e-paper-thermometer-b444b3#toc-step-6--the-code-of-the-project-5)
 
-![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/0655001e-e886-4efd-932e-892dfd9e14d7)
+Encore une fois les constructeurs chinois ont des documentations difficiles  ; la difficulté est de trouver le nom du bon afficheur dans la bibliothèque  ; GxEPD2 ( avec la dernière mise à jour ) est une très bonne bibliothèque, particulièrement efficace et riche en modèles : avec un écran et un module esp32 intégré plus de fils ni de soudure !
 
-Encore une fois les constructeurs chinois ont des documentations difficiles  ; la difficulté est de trouver le nom du bon afficheur dans la bibliothèque  ; GxEPD2 ( avec la dernière mise à jour ) est une très bonne bibliothèque, particulièrement efficace et riche en modèles 
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/ddf20973-cdd8-47ee-8cba-dfd92962d53a)
 
 1. [Afficheur-papier-électronique](https://github.com/arnaudrco/exemples/wiki/Afficheur-papier-%C3%A9lectronique)
 1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
