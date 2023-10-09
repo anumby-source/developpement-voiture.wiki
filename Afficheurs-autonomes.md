@@ -26,12 +26,18 @@ Pas facile à utiliser la première fois ; le site du constructeur n'est pas bav
 
 code de test du constructeur pour l'afficheur T-display [ici](https://github.com/anumby-source/developpement-voiture/blob/main/T-display/T-display.ino) avec test des 2 boutons, voltage batterie, wifi
 
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/c596591f-cecc-47de-b8db-128ad37fb5ab)
+
+
 # Encre électronique
 
+Les écrans TFT ont besoin d'une alimentation permanente pour rester allumer ; lorsque l'information à lire ne change pas souvent c'est une perte d’énergie ; avec l'encre électronique il n'y a plus besoin de consommer sauf pour régénérer l'affichage !
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/c35cf298-f00b-4968-ac7e-692d472dbbff)
+
+Code pour [e-paper-thermometer](https://www.hackster.io/nickthegreek82/esp32-e-paper-thermometer-b444b3#toc-step-6--the-code-of-the-project-5)
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/0655001e-e886-4efd-932e-892dfd9e14d7)
-
-
 
 Encore une fois les constructeurs chinois ont des documentations difficiles  ; la difficulté est de trouver le nom du bon afficheur dans la bibliothèque  ; GxEPD2 ( avec la dernière mise à jour ) est une très bonne bibliothèque, particulièrement efficace et riche en modèles 
 
