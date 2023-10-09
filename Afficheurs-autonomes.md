@@ -35,6 +35,10 @@ En cours : une radio internet [ici](https://duino4projects.com/esp32-internet-ra
 
 # Encre électronique
 
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/81dd5c7a-1de9-48d7-85bc-06d0f1e0bfc7)
+
+Affichage horloge [ici](https://wiki.dfrobot.com/e-Ink_Display_Module_for_ESP32_SKU_DFR0676)
+
 Les écrans TFT ont besoin d'une alimentation permanente pour rester allumer ; lorsque l'information à lire ne change pas souvent c'est une perte d’énergie ; avec l'encre électronique il n'y a plus besoin de consommer sauf pour régénérer l'affichage !
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/c35cf298-f00b-4968-ac7e-692d472dbbff)
