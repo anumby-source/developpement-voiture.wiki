@@ -15,7 +15,19 @@ Nous sommes nombreux à tester "en perruque" chacun dans son coin des modules é
 ## thématiques ouvertes 
 
 ### appareils de mesure
+
+prise pour debug processeur RISC
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/e34184f5-d9cf-4157-8ff8-3ce060662f49)
+
 ### géo-ingénierie
+
+montre avec écran TFT ou encre papier
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/3a520fca-da1b-4984-94a8-a1e32fd7d276)
+
+
+
 ### nouvelles technologies 
 LVGL
 
