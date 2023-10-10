@@ -6,7 +6,7 @@ Site Anumby [ici](https://www.anumby.org/micropython-sur-esp/) Environnement IA 
 
 # Veille technologique
 
-Veille technologique, innovation, préparation de nouveaux projets
+Veille technologique, innovation, préparation de nouveaux projets, disposer de maquettes demo/prêt pour les nouveaux ou des expositions
 
 ## partager
 
