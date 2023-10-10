@@ -32,10 +32,9 @@ montre avec écran TFT ou encre papier
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/3a520fca-da1b-4984-94a8-a1e32fd7d276)
 
-
-
 ### nouvelles technologies 
-LVGL
+
+interface LVGL pour écrans de toutes sortes ( tactile résistif, capacitif, papier ..) 
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/caec8305-4692-4135-a17c-3e713b0ae1f7)
 
