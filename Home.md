@@ -12,7 +12,9 @@ Veille technologique, innovation, préparation de nouveaux projets
 
 Nous sommes nombreux à tester "en perruque" chacun dans son coin des modules électroniques nouveaux. Déjà nous avons lancé des achats groupés  
 
-## thématiques ouvertes 
+## quelques thématiques
+
+je ne sais pas à l'avance quels produits ou technologies seront lancés ; le domaine est largement ouvert 
 
 ### appareils de mesure
 
@@ -24,8 +26,7 @@ valise de test pour prise OBD2
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/b6531d3d-15c7-469f-96f1-b99c240c2e52)
 
-
-### géo-ingénierie
+### rétro-ingénierie
 
 montre avec écran TFT ou encre papier
 
