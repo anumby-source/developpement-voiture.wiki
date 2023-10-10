@@ -20,6 +20,11 @@ prise pour debug processeur RISC
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/e34184f5-d9cf-4157-8ff8-3ce060662f49)
 
+valise de test pour prise OBD2
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/b6531d3d-15c7-469f-96f1-b99c240c2e52)
+
+
 ### géo-ingénierie
 
 montre avec écran TFT ou encre papier
