@@ -14,7 +14,7 @@ Nous sommes nombreux à tester "en perruque" chacun dans son coin des modules é
 
 ## quelques thématiques
 
-je ne sais pas à l'avance quels produits ou technologies seront lancés ; le domaine est largement ouvert 
+je ne sais pas à l'avance quels produits ou technologies seront lancés ; l'objectif est d'anticiper les changements ; le domaine est largement ouvert 
 
 ### appareils de mesure
 
