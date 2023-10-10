@@ -4,6 +4,24 @@
 
 Site Anumby [ici](https://www.anumby.org/micropython-sur-esp/) Environnement IA [ici](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python) TP sur esp [ici](https://github.com/arnaudrco/CROUS-micro-python/wiki) TP sur Raspberry PICO [ici](https://github.com/anumby-source/raspberry-pico/wiki) cours micro python de Chris [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/microPython-2.pptx)
 
+# Veille technologique
+
+Veille technologique, innovation, préparation de nouveaux projets
+
+## partager
+
+Nous sommes nombreux à tester "en perruque" chacun dans son coin des modules électroniques nouveaux. Déjà nous avons lancé des achats groupés  
+
+## thématiques ouvertes 
+
+### appareils de mesure
+### géo-ingénierie
+### nouvelles technologies 
+LVGL
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/caec8305-4692-4135-a17c-3e713b0ae1f7)
+
+
 # Nouveaux projets 
 
 Robot anumby
