@@ -10,7 +10,7 @@ Veille technologique, innovation, préparation de nouveaux projets, disposer de 
 
 ## partager
 
-Nous sommes nombreux à tester "en perruque" chacun dans son coin des modules électroniques nouveaux. Déjà nous avons lancé des achats groupés  
+Nous sommes nombreux à tester "en perruque" chacun dans son coin des modules électroniques nouveaux. Déjà nous avons lancé des achats groupés. Nous voulons aller plus loin en partageant des innovations ou des nouvelles briques technologiques  
 
 ## quelques thématiques
 
