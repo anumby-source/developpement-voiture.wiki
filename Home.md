@@ -56,6 +56,13 @@ avec centrale inertielle ( dont un boomerang instrumenté avec une centrale iner
 enregistrement sur carte SD 
 adaptation d'une hélice sur un moteur brushless de récupération (HDD ou lecteur CD/DVD ).
 
+# maquettes
+
+Un ancien lecteur est jeté ; nous pouvons recycler certaines pièces ; pourquoi pas une voiture à hélice avec moteur de lecteur de CD audio
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/5f5fd095-e770-4313-b5f5-325061bbd704)
+
+
 
 # robot pendule
 
