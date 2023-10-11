@@ -8,11 +8,11 @@ Site Anumby [ici](https://www.anumby.org/micropython-sur-esp/) Environnement IA 
 
 Veille technologique, innovation, préparation de nouveaux projets, disposer de maquettes demo/prêt pour les nouveaux ou des expositions
 
-## partager
+## partager des innovations ou des briques technologiques
 
-Nous sommes nombreux à tester "en perruque" chacun dans son coin des modules électroniques nouveaux. Déjà nous avons lancé des achats groupés. Nous voulons aller plus loin en partageant des innovations ou des nouvelles briques technologiques  
+Une veille informationnelle est déjà réalisée par Fred et de nombreux participants. Nous sommes nombreux à tester "en perruque" chacun dans son coin des modules électroniques nouveaux. Déjà nous avons lancé des achats groupés. Nous voulons aller plus loin en partageant des innovations ou des nouvelles briques technologiques  
 
-## quelques thématiques
+## thématiques
 
 je ne sais pas à l'avance quels produits ou technologies seront lancés ; l'objectif est d'anticiper les changements ; le domaine est largement ouvert 
 
