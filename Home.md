@@ -155,6 +155,7 @@ Ceci va demander de l'apprentissage de notre part. Chris utilise un kit Réseau 
 
 pages connexes :
 
+1. [robot-à-deux-roues-motorisées](https://github.com/arnaudrco/exemples/wiki/robot-%C3%A0-deux-roues-motoris%C3%A9es)
 1. [Robot coloré à ultrason Festisol 2022](https://github.com/arnaudrco/festisol/wiki/Festisol-2022)
 1. [Projet Anumby](#developpement-voiture)
 1. [Cas d'utilisation pour le développement logiciel](https://github.com/anumby-source/developpement-voiture/wiki/D%C3%A9veloppement-logiciel)
