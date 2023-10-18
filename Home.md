@@ -14,7 +14,7 @@ Une veille informationnelle est déjà réalisée par Fred et de nombreux partic
 
 ## thématiques
 
-je ne sais pas à l'avance quels produits ou technologies seront lancés ; l'objectif est d'anticiper les changements ; le domaine est largement ouvert 
+je ne sais pas à l'avance quels produits/technologies seront lancés ; l'objectif est d'anticiper les changements ; le domaine est largement ouvert 
 
 ### appareils de mesure
 
