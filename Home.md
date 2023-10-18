@@ -63,23 +63,6 @@ Un ancien lecteur est jeté ; nous pouvons recycler certaines pièces ; pourquoi
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/5f5fd095-e770-4313-b5f5-325061bbd704)
 
 
-
-# robot pendule
-
-Peut-on tenir en équilibre sur 2 roues ? oui avec un peu d'électronique !
-
-![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/63dfe6d9-d17a-4837-a77d-9f4f711e3915)
-
-
-Le robot équilibriste se maintient droit avec seulement 2 roues : c'est un "pendule inversé" réalisé par Gilles D en version moteur DC 
-
-
-![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/6045b667-459b-44fa-9b4f-e7e6fedfad06)
-
-Version avec moteur pas à pas
-
-![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/44f1b367-aa6f-43fa-ae70-1c46e540bde7)
-
 # developpement-fusée
 
 [video](https://github.com/anumby-source/developpement-voiture/blob/main/2023%20Forum%20Fus%C3%A9e%20Anumby%201%2013%20Mo.mp4)
