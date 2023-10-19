@@ -6,7 +6,9 @@ Site Anumby [ici](https://www.anumby.org/micropython-sur-esp/) Environnement IA 
 
 # Veille technologique
 
-Veille technologique, innovation, préparation de nouveaux projets, disposer de maquettes demo/prêt pour les nouveaux ou des expositions
+Veille technologique, innovation, préparation de nouveaux projets, disposer de maquettes demo/prêt pour les nouveaux ou des expositions comme le [robot-à-deux-roues-motorisées](https://github.com/arnaudrco/exemples/wiki/robot-%C3%A0-deux-roues-motoris%C3%A9es) de Francis
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/41256c84-a3d3-40d9-b588-3924e0a180a1)
 
 ## partager des innovations ou des briques technologiques
 
@@ -14,7 +16,7 @@ Une veille informationnelle est déjà réalisée par Fred et de nombreux partic
 
 ## thématiques
 
-je ne sais pas à l'avance quels produits/technologies seront lancés ; l'objectif est d'anticiper les changements ; le domaine est largement ouvert 
+je ne sais pas à l'avance quels produits ou technologies seront lancés ; l'objectif est d'anticiper les changements ; le domaine est largement ouvert 
 
 ### appareils de mesure
 
@@ -155,7 +157,6 @@ Ceci va demander de l'apprentissage de notre part. Chris utilise un kit Réseau 
 
 pages connexes :
 
-1. [robot-à-deux-roues-motorisées](https://github.com/arnaudrco/exemples/wiki/robot-%C3%A0-deux-roues-motoris%C3%A9es)
 1. [Robot coloré à ultrason Festisol 2022](https://github.com/arnaudrco/festisol/wiki/Festisol-2022)
 1. [Projet Anumby](#developpement-voiture)
 1. [Cas d'utilisation pour le développement logiciel](https://github.com/anumby-source/developpement-voiture/wiki/D%C3%A9veloppement-logiciel)
