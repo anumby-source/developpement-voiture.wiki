@@ -4,6 +4,8 @@
 
 Site Anumby [ici](https://www.anumby.org/micropython-sur-esp/) Environnement IA [ici](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python) TP sur esp [ici](https://github.com/arnaudrco/CROUS-micro-python/wiki) TP sur Raspberry PICO [ici](https://github.com/anumby-source/raspberry-pico/wiki) cours micro python de Chris [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/microPython-2.pptx)
 
+Souvent les adolescents se plaignent de ne pouvoir rien faire pour la planète et un sentiment de fatalité les envahit. Pourtant le travail ne manque pas ! Comment décrire tous les projets menés par les membres de l’association ? C’est un travail de Titan mais quelle inventivité et que d’actions concrètes entreprises !
+
 # Veille technologique
 
 Veille technologique, innovation, préparation de nouveaux projets, disposer de maquettes demo/prêt pour les nouveaux ou des expositions comme le [robot-à-deux-roues-motorisées](https://github.com/arnaudrco/exemples/wiki/robot-%C3%A0-deux-roues-motoris%C3%A9es) de Francis
