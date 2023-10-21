@@ -8,8 +8,17 @@ je suis perdu dans la multitude des interfaces des affichages ; pour chaque nouv
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/011140aa-2d89-434e-a61b-03507b9ad231)
 
+# des maquettes
+
+Michel utilise des dongles OBD2 pour lire les infos de consommation de la voiture : un écran LVGL sans smartphone allumé en permanence donne le même résultat
+
+https://github.com/arnaudrco/exemples/wiki/Voiture#sonde-esp32-obd2
 
 # un simulateur sous micropython
+
+j'ai mis micropython avec Thonny 
+
+pour le tester je peux même l'essayer avec le simulateur 
 
 https://github.com/lvgl/lv_micropython
 
