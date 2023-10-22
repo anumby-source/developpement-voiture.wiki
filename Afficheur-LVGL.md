@@ -26,12 +26,13 @@ https://github.com/lvgl/lv_micropython
 
 # test de l'écran sous arduino
 
-Souvent des écrans sont complexes à programmer ; la bibliothèque LovyanGFX est bien pratique avec l'environnement arduino ; code ici TFT_graphicstest_LGFX
-
-https://wiki.makerfabs.com/Sunton_ESP32_2.8_inch_240x320_TFT_with_Touch.html
+Souvent des écrans sont complexes à programmer ; la bibliothèque LovyanGFX est bien pratique avec l'environnement arduino ; code pour TTGO [ici](https://github.com/anumby-source/developpement-voiture/blob/main/T-display/TFT_graphicstest_LGFX/TFT_graphicstest_LGFX.ino)
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/a70c7ff7-805c-4841-b6e5-6c3859cfc598)
 
+# références
+
+[ESP32_2.8_inch_240x320](https://wiki.makerfabs.com/Sunton_ESP32_2.8_inch_240x320_TFT_with_Touch.html) 
 
 pages connexes :
 
