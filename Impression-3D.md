@@ -2,7 +2,7 @@
 
 # Monture pour un appareil photo
 
-Le pilote Arduino fait réaliser 1 tour/jour. C’est très lent et demande une forte démultiplication ; les testes sont encours en focntion de la météo ; il reste à monter l’arduino Nano et le driver moteur pas à pas dans un petit boîtier autonome.
+Commentaire de Jean-Pierre (Anumby) : Le pilote Arduino fait réaliser 1 tour/jour. C’est très lent et demande une forte démultiplication ; les testes sont encours en focntion de la météo ; il reste à monter l’arduino Nano et le driver moteur pas à pas dans un petit boîtier autonome.
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/3281099c-edd8-4fe3-991e-e78c917e6f56)
 
