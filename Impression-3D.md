@@ -19,9 +19,9 @@ Le descriptif complet 3D Adventurer by Simon Rob : Fabriquez votre monture équa
 
 ## logiciels
 
-* modeleur 3D opensource BLENDER
-* [openscad](https://openscad.org/)
+* [FreeCAD](https://fr.wikipedia.org/wiki/FreeCAD)
 * [fusion-360](https://www.autodesk.com/ca-fr/products/fusion-360/personal)
+* modeleur 3D opensource BLENDER
 
 Lire aussi https://www.repaircafe-orsay.org/impression-en-3d/
 
