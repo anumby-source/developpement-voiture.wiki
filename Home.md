@@ -6,6 +6,14 @@ Site Anumby [ici](https://www.anumby.org/micropython-sur-esp/) Environnement IA 
 
 Souvent les adolescents se plaignent de ne pouvoir rien faire pour la planète et un sentiment de fatalité les envahit. Pourtant le travail ne manque pas ! Comment décrire tous les projets menés par les membres de l’association ? C’est un travail de Titan mais quelle inventivité et que d’actions concrètes entreprises !
 
+# Robot simple à ultrason
+
+Jérôme a besoin d'un robot simple à ultrason à construire pour son neveu
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/56ef91e8-4075-4af9-8ec9-a246ddbfef24)
+
+Description [ICI](https://github.com/anumby-source/RobotServiceJeunesse2022/wiki/Connectique-des-capteurs#capteur-ultrason-avec-led-multicolore)
+
 # Veille technologique
 
 Veille technologique, innovation, préparation de nouveaux projets, disposer de maquettes demo/prêt pour les nouveaux ou des expositions comme le [robot-à-deux-roues-motorisées](https://github.com/arnaudrco/exemples/wiki/robot-%C3%A0-deux-roues-motoris%C3%A9es) de Francis
