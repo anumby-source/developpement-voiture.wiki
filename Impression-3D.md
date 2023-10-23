@@ -10,11 +10,11 @@ socle monté
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/2cb4454b-76d1-48cf-8612-3399de708c17)
 
-
 # références
 
-![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/d2732065-78ef-40bf-977c-067ae175a333)
+Le descriptif complet 3D Adventurer by Simon Rob : Fabriquez votre monture équatoriale! [ICI](https://www.youtube.com/watch?v=Se09PreN2KU&t=1655s)
 
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/d2732065-78ef-40bf-977c-067ae175a333)
 
 Pages connexes :
 * [ Réparation à l'aide de pièces imprimées](https://github.com/arnaudrco/exemples/wiki/Impression-3D)
