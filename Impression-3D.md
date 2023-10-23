@@ -1,5 +1,11 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# crémaillère 
+
+Pas facile de retrouver la pièce cassée. Avec une imprimante 3D c'est possible. Réalisation de Thierry à Verrières
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/7e98238b-b856-4e8a-a892-cb17a0b983c6)
+
 # Monture pour un appareil photo
 
 Commentaire de Jean-Pierre (Anumby) : Le pilote Arduino fait réaliser 1 tour/jour. C’est très lent et demande une forte démultiplication ; les testes sont encours en focntion de la météo ; il reste à monter l’arduino Nano et le driver moteur pas à pas dans un petit boîtier autonome.
