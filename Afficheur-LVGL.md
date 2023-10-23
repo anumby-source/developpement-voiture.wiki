@@ -4,7 +4,9 @@
 
 # une interface standardisée
 
-je suis perdu dans la multitude des interfaces des affichages ; pour chaque nouvel écran il faudrait pratiquement trouver un nouveau programme ; l'avantage d'avoir un écran avec une interface standardisée LVGL est de séparer l'interface visuelle/tactile du projet proprement dit
+je suis perdu dans la multitude des interfaces des affichages ; pour chaque nouvel écran il faudrait pratiquement trouver un nouveau programme pour [Les-afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
+; l'avantage d'avoir un écran avec une interface standardisée LVGL est de séparer l'interface visuelle/tactile du projet proprement dit
+
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/011140aa-2d89-434e-a61b-03507b9ad231)
 
@@ -30,7 +32,8 @@ https://github.com/lvgl/lv_micropython
 [ESP32_2.8_inch_240x320](https://wiki.makerfabs.com/Sunton_ESP32_2.8_inch_240x320_TFT_with_Touch.html) 
 
 pages connexes :
-
+1. [Afficheurs-autonomes](https://github.com/anumby-source/developpement-voiture/wiki/Afficheurs-autonomes)
+1. [Les-afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
 1. [Robot coloré à ultrason Festisol 2022](https://github.com/arnaudrco/festisol/wiki/Festisol-2022)
 1. [Projet Anumby](#developpement-voiture)
 1. [développement logiciel voiture](https://github.com/anumby-source/developpement-voiture/wiki/D%C3%A9veloppement-logiciel)
