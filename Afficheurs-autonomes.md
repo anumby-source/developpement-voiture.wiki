@@ -52,6 +52,13 @@ Encore une fois les constructeurs chinois ont des documentations difficiles  ; l
 Code de test pour module [T5-epaper](https://github.com/anumby-source/developpement-voiture/blob/main/T5-epaper/T5-epaper.ino)
 
 1. [Afficheur-papier-électronique](https://github.com/arnaudrco/exemples/wiki/Afficheur-papier-%C3%A9lectronique)
+
+
+# test de l'écran sous arduino
+
+Souvent des écrans sont complexes à programmer ; la bibliothèque LovyanGFX est bien pratique avec l'environnement arduino ; code pour TTGO [ici](https://github.com/anumby-source/developpement-voiture/blob/main/T-display/TFT_graphicstest_LGFX/TFT_graphicstest_LGFX.ino)
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/a70c7ff7-805c-4841-b6e5-6c3859cfc598)
 1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 1. [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
