@@ -21,9 +21,11 @@ Le descriptif complet 3D Adventurer by Simon Rob : Fabriquez votre monture équa
 
 * modeleur 3D opensource BLENDER
 * [openscad](https://openscad.org/)
+* [fusion-360](https://www.autodesk.com/ca-fr/products/fusion-360/personal)
+
+Lire aussi https://www.repaircafe-orsay.org/impression-en-3d/
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/52b14e38-ad29-4ddd-8e9a-c70ef99a92a0)
-
 
 Pages connexes :
 * [ Réparation à l'aide de pièces imprimées](https://github.com/arnaudrco/exemples/wiki/Impression-3D)
