@@ -24,11 +24,6 @@ https://github.com/lvgl/lv_micropython
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/cbf3daf0-8c7b-4182-ab1d-dcbeab1fd53f)
 
-# test de l'écran sous arduino
-
-Souvent des écrans sont complexes à programmer ; la bibliothèque LovyanGFX est bien pratique avec l'environnement arduino ; code pour TTGO [ici](https://github.com/anumby-source/developpement-voiture/blob/main/T-display/TFT_graphicstest_LGFX/TFT_graphicstest_LGFX.ino)
-
-![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/a70c7ff7-805c-4841-b6e5-6c3859cfc598)
 
 # références
 
