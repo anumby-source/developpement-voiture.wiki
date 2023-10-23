@@ -22,6 +22,9 @@ Le descriptif complet 3D Adventurer by Simon Rob : Fabriquez votre monture équa
 * modeleur 3D opensource BLENDER
 * [openscad](https://openscad.org/)
 
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/52b14e38-ad29-4ddd-8e9a-c70ef99a92a0)
+
+
 Pages connexes :
 * [ Réparation à l'aide de pièces imprimées](https://github.com/arnaudrco/exemples/wiki/Impression-3D)
 * [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
