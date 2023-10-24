@@ -2,13 +2,13 @@
 
 # crémaillère 
 
-Pas facile de retrouver la pièce cassée. Avec une imprimante 3D c'est possible. Réalisation de Thierry à Verrières
+Pas facile de retrouver la pièce cassée. Avec une imprimante 3D c'est possible. Réalisation de Thierry à Verrières : la crémaillère sert pour comme pièce de serrurerie pour une fermeture de porte
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/7e98238b-b856-4e8a-a892-cb17a0b983c6)
 
 # Monture pour un appareil photo
 
-Commentaire de Jean-Pierre (Anumby) : Le pilote Arduino fait réaliser 1 tour/jour. C’est très lent et demande une forte démultiplication ; les testes sont encours en focntion de la météo ; il reste à monter l’arduino Nano et le driver moteur pas à pas dans un petit boîtier autonome.
+Monture équatoriale très utile en astronomie pour suivre les astres. Commentaire de Jean-Pierre (Anumby) : Le pilote Arduino fait réaliser 1 tour/jour. C’est très lent et demande une forte démultiplication ; les testes sont encours en fonction de la météo ; il reste à monter l’arduino Nano et le driver moteur pas à pas dans un petit boîtier autonome.
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/3281099c-edd8-4fe3-991e-e78c917e6f56)
 
