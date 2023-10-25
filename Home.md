@@ -6,6 +6,18 @@ Site Anumby [ici](https://www.anumby.org/micropython-sur-esp/) Environnement IA 
 
 Souvent les adolescents se plaignent de ne pouvoir rien faire pour la planète et un sentiment de fatalité les envahit. Pourtant le travail ne manque pas ! Comment décrire tous les projets menés par les membres de l’association ? C’est un travail de Titan mais quelle inventivité et que d’actions concrètes entreprises !
 
+
+# maquettes
+
+Un ancien lecteur est jeté ; nous pouvons recycler certaines pièces ; pourquoi pas une voiture à hélice avec moteur de lecteur de CD audio
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/5f5fd095-e770-4313-b5f5-325061bbd704)
+
+## référence
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/ecdb858b-b29e-42c0-8507-cc82e522239e)
+
+
 # Robot simple à ultrason
 
 Jérôme a besoin d'un robot simple à ultrason à construire pour son neveu
@@ -67,12 +79,6 @@ Fusée
 avec centrale inertielle ( dont un boomerang instrumenté avec une centrale inertielle  )
 enregistrement sur carte SD 
 adaptation d'une hélice sur un moteur brushless de récupération (HDD ou lecteur CD/DVD ).
-
-# maquettes
-
-Un ancien lecteur est jeté ; nous pouvons recycler certaines pièces ; pourquoi pas une voiture à hélice avec moteur de lecteur de CD audio
-
-![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/5f5fd095-e770-4313-b5f5-325061bbd704)
 
 
 # developpement-fusée
