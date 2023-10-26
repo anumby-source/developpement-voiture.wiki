@@ -9,6 +9,18 @@ Souvent les adolescents se plaignent de ne pouvoir rien faire pour la planète e
 
 # maquettes
 
+## alimentation de laboratoire
+
+projet de conception d’alim stabilisée de labo, avec de vieilles alims de PC recyclées à partir d'un composant (alimentation 35 volts 80 W XYS3580) avec Gilles et Jérôme 
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/1ee2c7ba-3018-489f-9eef-3b47fd13ee00)
+
+nous avons au Proto une petite alimentation de 2 A
+
+https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures#courant
+
+## voiture et bateau à hélice
+
 Un ancien lecteur est jeté ; nous pouvons recycler certaines pièces ; pourquoi pas une voiture à hélice avec moteur de lecteur de CD audio
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/5f5fd095-e770-4313-b5f5-325061bbd704)
@@ -18,7 +30,7 @@ Un ancien lecteur est jeté ; nous pouvons recycler certaines pièces ; pourquoi
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/ecdb858b-b29e-42c0-8507-cc82e522239e)
 
 
-# Robot simple à ultrason
+## Robot simple à ultrason
 
 Jérôme a besoin d'un robot simple à ultrason à construire pour son neveu
 
