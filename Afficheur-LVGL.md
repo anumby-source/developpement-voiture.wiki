@@ -20,9 +20,9 @@ Tous les afficheurs ne sont pas encore installé ; j'ai essayé avec T Display
 
 ## références
 
-https://github.com/arnaudrco/exemples/wiki/Domotique#tasmota
+1. https://github.com/arnaudrco/exemples/wiki/Domotique#tasmota
 
-tuto Tasmota [try-a-lvgl-demo-app](https://tasmota.github.io/docs/LVGL_in_10_minutes/#try-a-lvgl-demo-app)
+1. tuto Tasmota [try-a-lvgl-demo-app](https://tasmota.github.io/docs/LVGL_in_10_minutes/#try-a-lvgl-demo-app)
 
 # une interface standardisée
 
