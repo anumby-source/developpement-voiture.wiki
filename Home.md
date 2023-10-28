@@ -28,15 +28,15 @@ le moteur 1 s'arrête complètement, et le moteur 2 part en sens inverse à faib
 
 le moteur 1 s'arrête complètement, et le moteur 1 part en sens inverse à faible vitesse
 
-https://github.com/anumby-source/developpement-voiture/blob/main/test-l9110/test-l9110.ino
+code [ICI](https://github.com/anumby-source/developpement-voiture/blob/main/test-l9110/test-l9110.ino)
 
 ### avec télécommande IR
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/2ac99423-889e-4ca6-b714-d1bc790199cc)
 
-référence https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR#ajout-dune-t%C3%A9l%C3%A9commande-sur-un-jouet-ancien
+référence [ICI](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR#ajout-dune-t%C3%A9l%C3%A9commande-sur-un-jouet-ancien)
 
-code https://github.com/arnaudrco/exemples/blob/main/Telecommande-IR-servomoteur/IR-esp-mp3-board-sleep/IR-esp-mp3-board-sleep.ino
+code [ICI](https://github.com/arnaudrco/exemples/blob/main/Telecommande-IR-servomoteur/IR-esp-mp3-board-sleep/IR-esp-mp3-board-sleep.ino)
 
 ## alimentation de laboratoire
 
