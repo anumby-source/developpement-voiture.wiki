@@ -61,7 +61,7 @@ le modèle a été corrigé pour une puce ST7789
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/e5fad321-3c84-4a4d-8756-8839a29299b5)
 
-[ESP32_2.8_inch_240x320](https://wiki.makerfabs.com/Sunton_ESP32_2.8_inch_240x320_TFT_with_Touch.html) 
+document constructeur [ESP32_2.8_inch_240x320](https://wiki.makerfabs.com/Sunton_ESP32_2.8_inch_240x320_TFT_with_Touch.html) 
 
 pages connexes :
 1. [Afficheurs-autonomes](https://github.com/anumby-source/developpement-voiture/wiki/Afficheurs-autonomes)
