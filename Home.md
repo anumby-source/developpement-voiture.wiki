@@ -11,6 +11,18 @@ Souvent les adolescents se plaignent de ne pouvoir rien faire pour la planète e
 
 ## voiture robot IR
 
+### programme de test 
+
+https://github.com/anumby-source/developpement-voiture/assets/90700891/a370b253-355f-4edf-8c19-82e633a09f32
+
+les deux moteurs tournent en marche avant, à haute vitesse
+
+le moteur 1 s'arrête complètement, et le moteur 2 part en sens inverse à faible vitesse
+
+le moteur 1 s'arrête complètement, et le moteur 1 part en sens inverse à faible vitesse
+
+### avec télécommande IR
+
 https://github.com/arnaudrco/exemples/blob/main/Telecommande-IR-servomoteur/IR-esp-mp3-board-sleep/IR-esp-mp3-board-sleep.ino
 
 ## alimentation de laboratoire
