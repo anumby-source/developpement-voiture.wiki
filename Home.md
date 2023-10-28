@@ -9,6 +9,10 @@ Souvent les adolescents se plaignent de ne pouvoir rien faire pour la planète e
 
 # maquettes
 
+## voiture robot IR
+
+https://github.com/arnaudrco/exemples/blob/main/Telecommande-IR-servomoteur/IR-esp-mp3-board-sleep/IR-esp-mp3-board-sleep.ino
+
 ## alimentation de laboratoire
 
 projet de conception d’alim stabilisée de labo, avec de vieilles alims de PC recyclées à partir d'un composant (alimentation 35 volts 80 W XYS3580) avec Gilles et Jérôme 
