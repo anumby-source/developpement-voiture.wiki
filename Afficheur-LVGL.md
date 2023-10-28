@@ -2,6 +2,14 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
+# LVGL avec Tasmota
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/4a67edc0-b98e-4b9d-8f60-1d845713702d)
+
+Tous les afficheurs ne sont pas encore installé ; j'ai essayé avec T Display et Tasmota [try-a-lvgl-demo-app](https://tasmota.github.io/docs/LVGL_in_10_minutes/#try-a-lvgl-demo-app)
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/efe81822-5879-427f-8f65-bffe38589f89)
+
 # une interface standardisée
 
 je suis perdu dans la multitude des interfaces des affichages ; pour chaque nouvel écran il faudrait pratiquement trouver un nouveau programme pour [Les-afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
