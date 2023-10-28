@@ -53,7 +53,7 @@ https://github.com/lvgl/lv_micropython
 
 # références
 
-![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/a8fec170-4642-4aa4-a00b-69d7c0953c9c)
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/5dca9cfa-3c8d-45a7-a7d7-2258aeb1cd78)
 
 code de test https://github.com/anumby-source/developpement-voiture/blob/main/sunton/sunton.ino
 
