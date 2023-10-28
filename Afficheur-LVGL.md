@@ -4,7 +4,11 @@
 
 # LVGL avec Tasmota
 
-sur un explorateur type chromium, j'ai rentré 
+Essai lvgl ; Tasmota est un outil de domotique très pratique ; avec un écran TTGO
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/acb60d8c-6f21-4acd-8516-7cce4f16a82e)
+
+C'est magique ; je connecte un module esp sur la prise USB ; sur un explorateur type chromium, j'ai enregistré le logiciel TASMOTA avec l'adresse 
 
     https://arendst.github.io/Tasmota-firmware/
 
@@ -14,9 +18,11 @@ Tous les afficheurs ne sont pas encore installé ; j'ai essayé avec T Display
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/efe81822-5879-427f-8f65-bffe38589f89)
 
-## tuto 
+## références
 
-Tasmota [try-a-lvgl-demo-app](https://tasmota.github.io/docs/LVGL_in_10_minutes/#try-a-lvgl-demo-app)
+https://github.com/arnaudrco/exemples/wiki/Domotique#tasmota
+
+tuto Tasmota [try-a-lvgl-demo-app](https://tasmota.github.io/docs/LVGL_in_10_minutes/#try-a-lvgl-demo-app)
 
 # une interface standardisée
 
