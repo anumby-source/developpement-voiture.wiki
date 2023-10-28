@@ -24,6 +24,8 @@ Tous les afficheurs ne sont pas encore installé ; j'ai essayé avec T Display
 
 1. tuto Tasmota [try-a-lvgl-demo-app](https://tasmota.github.io/docs/LVGL_in_10_minutes/#try-a-lvgl-demo-app)
 
+code [autoexec.bep](https://github.com/anumby-source/developpement-voiture/blob/main/T-display/autoexec.be)
+
 # une interface standardisée
 
 je suis perdu dans la multitude des interfaces des affichages ; pour chaque nouvel écran il faudrait pratiquement trouver un nouveau programme pour [Les-afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
