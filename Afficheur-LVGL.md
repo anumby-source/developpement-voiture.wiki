@@ -53,6 +53,8 @@ https://github.com/lvgl/lv_micropython
 
 # références
 
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/a8fec170-4642-4aa4-a00b-69d7c0953c9c)
+
 code de test https://github.com/anumby-source/developpement-voiture/blob/main/sunton/sunton.ino
 
 le modèle a été corrigé pour une puce ST7789
