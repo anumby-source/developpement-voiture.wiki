@@ -4,6 +4,10 @@
 
 # LVGL avec Tasmota
 
+sur un explorateur type chromium, j'ai rentré 
+
+    https://arendst.github.io/Tasmota-firmware/
+
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/4a67edc0-b98e-4b9d-8f60-1d845713702d)
 
 Tous les afficheurs ne sont pas encore installé ; j'ai essayé avec T Display 
