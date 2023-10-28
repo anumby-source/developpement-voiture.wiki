@@ -6,9 +6,13 @@
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/4a67edc0-b98e-4b9d-8f60-1d845713702d)
 
-Tous les afficheurs ne sont pas encore installé ; j'ai essayé avec T Display et Tasmota [try-a-lvgl-demo-app](https://tasmota.github.io/docs/LVGL_in_10_minutes/#try-a-lvgl-demo-app)
+Tous les afficheurs ne sont pas encore installé ; j'ai essayé avec T Display 
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/efe81822-5879-427f-8f65-bffe38589f89)
+
+## tuto 
+
+Tasmota [try-a-lvgl-demo-app](https://tasmota.github.io/docs/LVGL_in_10_minutes/#try-a-lvgl-demo-app)
 
 # une interface standardisée
 
