@@ -42,10 +42,14 @@ code [ICI](https://github.com/arnaudrco/exemples/blob/main/Telecommande-IR-servo
 
 suivant les jouets à réparer, j'ai réalise une 
 
-* commande pour un moteur et une commande tout-ou-rien
 * commande avec 2 moteurs indépendants
 
+https://github.com/anumby-source/developpement-voiture/blob/main/test-l9110/IR/IR.ino
+
+* commande pour un moteur et une commande tout-ou-rien
+
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/24f593ae-572d-4e1e-9b56-779c42565c11)
+
 
 ### références
 
