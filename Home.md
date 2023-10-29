@@ -13,7 +13,7 @@ Souvent les adolescents se plaignent de ne pouvoir rien faire pour la planète e
 
 ### programme de test 
 
-Il n'y a pas souvent beaucoup de place ; pour réparer des jouets avec des moteurs, un ampli type l9110 et un esp suffisent pour les télécommander :  pour le programme de test je relie :
+Il y a souvent pas beaucoup de place ; pour réparer des jouets avec des moteurs, un ampli type l9110 et un esp suffisent pour les télécommander ;  pour le programme de test je relie :
 
 moteur1A D1
 moteur1B D2
