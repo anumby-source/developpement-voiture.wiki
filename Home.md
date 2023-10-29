@@ -66,6 +66,10 @@ code télécommande IR avec 2 moteurs [ICI](https://github.com/anumby-source/dev
 
 code télécommande IR avec moteur et commande tout-ou-rien [ICI](https://github.com/arnaudrco/exemples/blob/main/Telecommande-IR-servomoteur/IR-esp-mp3-board-sleep/IR-esp-mp3-board-sleep.ino)
 
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/0fd354e0-b8f7-439f-a4f1-7d9edc6812dd)
+
+projet par WIFI [Make-Very-Easy-Robot-Car-That-Is-Smartphone-Contro](https://www.instructables.com/Make-Very-Easy-Robot-Car-That-Is-Smartphone-Contro/)
+
 ## alimentation de laboratoire
 
 projet de conception d’alim stabilisée de labo, avec de vieilles alims de PC recyclées à partir d'un composant (alimentation 35 volts 80 W XYS3580) avec Gilles et Jérôme 
