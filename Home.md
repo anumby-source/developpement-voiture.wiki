@@ -38,6 +38,16 @@ référence [ICI](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9comma
 
 code [ICI](https://github.com/arnaudrco/exemples/blob/main/Telecommande-IR-servomoteur/IR-esp-mp3-board-sleep/IR-esp-mp3-board-sleep.ino)
 
+### avec télécommande IR et programmation logo-tortue
+
+https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger
+
+### références
+
+code test [ICI](https://github.com/anumby-source/developpement-voiture/blob/main/test-l9110/test-l9110.ino)
+
+code télécommande IR [ICI](https://github.com/arnaudrco/exemples/blob/main/Telecommande-IR-servomoteur/IR-esp-mp3-board-sleep/IR-esp-mp3-board-sleep.ino)
+
 ## alimentation de laboratoire
 
 projet de conception d’alim stabilisée de labo, avec de vieilles alims de PC recyclées à partir d'un composant (alimentation 35 volts 80 W XYS3580) avec Gilles et Jérôme 
