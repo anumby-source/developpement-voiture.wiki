@@ -40,6 +40,8 @@ code [ICI](https://github.com/arnaudrco/exemples/blob/main/Telecommande-IR-servo
 
 ### avec télécommande IR et programmation logo-tortue
 
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/24f593ae-572d-4e1e-9b56-779c42565c11)
+
 https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger
 
 ### références
