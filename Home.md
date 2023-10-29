@@ -40,12 +40,16 @@ code [ICI](https://github.com/arnaudrco/exemples/blob/main/Telecommande-IR-servo
 
 ### avec télécommande IR et programmation logo-tortue
 
+suivant les jouets à réparer, j'ai réalise une 
+
+* commande pour un moteur et une commande tout-ou-rien
+* commande avec 2 moteurs indépendants
+
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/24f593ae-572d-4e1e-9b56-779c42565c11)
-
-
 
 ### références
 
+réalisation avec moteur et commande tout-ou-rien [ICI](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger)
 
 logo-tortue [télécommande-pour-faire-avancer-une-tortue](https://github.com/anumby-source/jouets/wiki/Math#une-t%C3%A9l%C3%A9commande-pour-faire-avancer-une-tortue)
 
