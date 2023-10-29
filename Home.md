@@ -61,7 +61,7 @@ code test [ICI](https://github.com/anumby-source/developpement-voiture/blob/main
 
 logo-tortue [télécommande-pour-faire-avancer-une-tortue](https://github.com/anumby-source/jouets/wiki/Math#une-t%C3%A9l%C3%A9commande-pour-faire-avancer-une-tortue)
 
-code télécommande IR avec 2 moteurs [ICI](https://github.com/anumby-source/developpement-voiture/blob/main/test-l9110/IR/IR.ino)
+code télécommande IR avec 2 moteurs et mémorisation des touches [ICI](https://github.com/anumby-source/developpement-voiture/blob/main/test-l9110/IR-memo/IR-memo.ino)
 
 code télécommande IR avec moteur et commande tout-ou-rien [ICI](https://github.com/arnaudrco/exemples/blob/main/Telecommande-IR-servomoteur/IR-esp-mp3-board-sleep/IR-esp-mp3-board-sleep.ino)
 
