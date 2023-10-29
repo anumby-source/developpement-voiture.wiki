@@ -59,7 +59,9 @@ logo-tortue [télécommande-pour-faire-avancer-une-tortue](https://github.com/an
 
 code test [ICI](https://github.com/anumby-source/developpement-voiture/blob/main/test-l9110/test-l9110.ino)
 
-code télécommande IR [ICI](https://github.com/arnaudrco/exemples/blob/main/Telecommande-IR-servomoteur/IR-esp-mp3-board-sleep/IR-esp-mp3-board-sleep.ino)
+code télécommande IR avec 2 moteurs [ICI](https://github.com/anumby-source/developpement-voiture/blob/main/test-l9110/IR/IR.ino)
+
+code télécommande IR avec moteur et commande tout-ou-rien [ICI](https://github.com/arnaudrco/exemples/blob/main/Telecommande-IR-servomoteur/IR-esp-mp3-board-sleep/IR-esp-mp3-board-sleep.ino)
 
 ## alimentation de laboratoire
 
