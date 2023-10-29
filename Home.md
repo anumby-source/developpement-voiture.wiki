@@ -53,14 +53,13 @@ https://github.com/anumby-source/developpement-voiture/blob/main/test-l9110/IR/I
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/24f593ae-572d-4e1e-9b56-779c42565c11)
 
-
-### références
-
 réalisation avec moteur et commande tout-ou-rien [ICI](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger)
 
-logo-tortue [télécommande-pour-faire-avancer-une-tortue](https://github.com/anumby-source/jouets/wiki/Math#une-t%C3%A9l%C3%A9commande-pour-faire-avancer-une-tortue)
+### références et code 
 
 code test [ICI](https://github.com/anumby-source/developpement-voiture/blob/main/test-l9110/test-l9110.ino)
+
+logo-tortue [télécommande-pour-faire-avancer-une-tortue](https://github.com/anumby-source/jouets/wiki/Math#une-t%C3%A9l%C3%A9commande-pour-faire-avancer-une-tortue)
 
 code télécommande IR avec 2 moteurs [ICI](https://github.com/anumby-source/developpement-voiture/blob/main/test-l9110/IR/IR.ino)
 
