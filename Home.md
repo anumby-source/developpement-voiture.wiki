@@ -44,6 +44,9 @@ suivant les jouets à réparer, j'ai réalise une
 
 * commande avec 2 moteurs indépendants
 
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/32200c45-f2d6-44b4-b2fa-0f8ff85a2edf)
+
+
 https://github.com/anumby-source/developpement-voiture/blob/main/test-l9110/IR/IR.ino
 
 * commande pour un moteur et une commande tout-ou-rien
@@ -111,6 +114,11 @@ je ne sais pas à l'avance quels produits ou technologies seront lancés ; l'obj
 prise pour debug processeur RISC
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/e34184f5-d9cf-4157-8ff8-3ce060662f49)
+
+la sonde est branchée sur un PICO
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/87f5e962-cf23-4fc1-bad7-dfa6e61b513d)
+
 
 valise de test pour prise OBD2
 
