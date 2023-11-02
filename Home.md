@@ -17,7 +17,9 @@ voiture robot avec télécommande radio fréquence à 433MHz : ce type de télé
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/e09a05bb-9c78-4c6b-8cc1-3ea30d6d3a07)
 
-### recepteur
+### récepteur
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/f641f12f-3e20-4262-8ee3-25517b4108ab)
 
 montage sur esp
 
