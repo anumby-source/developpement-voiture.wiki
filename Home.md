@@ -9,6 +9,14 @@ Souvent les adolescents se plaignent de ne pouvoir rien faire pour la planète e
 
 # maquettes
 
+## voiture robot avec télécommande radio fréquence
+
+voiture robot avec télécommande radio fréquence à 433MHz : Garage, interrupteur commandé par radio 
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/6f6ab7fb-6bbd-4cd9-a3af-ddef1df89514)
+
+code RCswitch [ICI](https://github.com/anumby-source/developpement-voiture/blob/main/RCswitch/RCswitch.ino)
+
 ## voiture robot IR
 
 ### programme de test 
