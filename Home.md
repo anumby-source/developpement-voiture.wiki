@@ -11,7 +11,15 @@ Souvent les adolescents se plaignent de ne pouvoir rien faire pour la planète e
 
 ## voiture robot avec télécommande radio fréquence
 
-voiture robot avec télécommande radio fréquence à 433MHz : Garage, interrupteur commandé par radio 
+### émetteur 
+
+voiture robot avec télécommande radio fréquence à 433MHz : ce type de télécommande est utilisé pour ouvrir les portes de garage, un interrupteur commandé par radio, des volets roulants
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/e09a05bb-9c78-4c6b-8cc1-3ea30d6d3a07)
+
+### recepteur
+
+montage sur esp
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/6f6ab7fb-6bbd-4cd9-a3af-ddef1df89514)
 
