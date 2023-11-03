@@ -25,6 +25,11 @@ montage sur esp
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/6f6ab7fb-6bbd-4cd9-a3af-ddef1df89514)
 
+Transmission quelquefois bruitée. La maquette finie 
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/77f69ebb-56a6-4793-8aeb-6dc582068e2a)
+
+
 code RCswitch [ICI](https://github.com/anumby-source/developpement-voiture/blob/main/RCswitch/RCswitch.ino)
 
 ## voiture robot IR
