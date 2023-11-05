@@ -94,6 +94,11 @@ projet par WIFI [Make-Very-Easy-Robot-Car-That-Is-Smartphone-Contro](https://www
 
 ## alimentation de laboratoire
 
+Face avant pour l'alim de labo réalisée. Prises bananes et entretoises en cours de montage. Il ne reste plus qu'à assembler et tester avec une charge passive pour faire sortir un peu de courant
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/b4b7689a-6b87-4b8f-b9a5-a7315c71c5cd)
+
+
 projet de conception d’alim stabilisée de labo, avec de vieilles alims de PC recyclées à partir d'un composant (alimentation 35 volts 80 W XYS3580) avec Gilles et Jérôme 
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/1ee2c7ba-3018-489f-9eef-3b47fd13ee00)
