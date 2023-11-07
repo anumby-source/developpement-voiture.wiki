@@ -80,7 +80,7 @@ réalisation avec moteur et commande tout-ou-rien [ICI](https://github.com/arnau
 
 * avec gyroscope
 
-Pas facile d'avoir des angles droits avec une commande de moteur simple. Pour réaliser un robot qui tourne bien j'ai ajouté une centrale inertielle (MPU6050) avec un affichage des angles en degré.
+Pas facile d'avoir des angles droits avec une commande de moteur simple. Pour réaliser un robot qui tourne bien j'ai ajouté une centrale inertielle (MPU6050) avec un affichage des angles en degré. Projet en cours de maquettes de  robots qui trouvent la sortie d'un labyrinthe : cela devrait nous aider pour recycler des jouets !
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/34a3a0d2-026c-4899-86dc-cc7e774bcb72)
 
