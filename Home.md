@@ -78,7 +78,12 @@ https://github.com/anumby-source/developpement-voiture/blob/main/test-l9110/IR/I
 
 réalisation avec moteur et commande tout-ou-rien [ICI](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger)
 
-* calibration par un gyroscope
+* avec gyroscope
+
+Pas facile d'avoir des angles droits avec une commande de moteur simple. Pour réaliser un robot qui tourne bien j'ai ajouté une centrale inertielle (MPU6050) avec un affichage des angles en degré.
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/34a3a0d2-026c-4899-86dc-cc7e774bcb72)
+
 
 code télécommande IR avec moteur et calibration par gyro [ICI](https://github.com/anumby-source/developpement-voiture/blob/main/test-l9110/IR-memo-mpu-gyro/IR-memo-mpu-gyro.ino)
 
