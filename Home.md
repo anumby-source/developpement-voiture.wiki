@@ -78,6 +78,10 @@ https://github.com/anumby-source/developpement-voiture/blob/main/test-l9110/IR/I
 
 réalisation avec moteur et commande tout-ou-rien [ICI](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger)
 
+* calibration par un gyroscope
+
+code télécommande IR avec moteur et calibration par gyro [ICI](https://github.com/anumby-source/developpement-voiture/blob/main/test-l9110/IR-memo-mpu-gyro/IR-memo-mpu-gyro.ino)
+
 ### références et code 
 
 code test [ICI](https://github.com/anumby-source/developpement-voiture/blob/main/test-l9110/test-l9110.ino)
