@@ -9,6 +9,12 @@ Souvent les adolescents se plaignent de ne pouvoir rien faire pour la planète e
 
 # maquettes
 
+## voiture robot avec comptage des pas
+
+avec une roue codeuse, je compte les rotations pour avoir la distance
+
+https://github.com/anumby-source/developpement-voiture/tree/main/odometre
+
 ## voiture robot avec télécommande radio fréquence
 
 ### émetteur 
