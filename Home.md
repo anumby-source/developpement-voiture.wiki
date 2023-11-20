@@ -15,6 +15,10 @@ avec une roue codeuse, je compte les rotations pour avoir la distance
 
 https://github.com/anumby-source/developpement-voiture/tree/main/odometre
 
+### référence
+
+https://github.com/arnaudrco/exemples/wiki/robot-%C3%A0-deux-roues-motoris%C3%A9es#odom%C3%A9trie### 
+
 ## voiture robot avec télécommande radio fréquence
 
 ### émetteur 
