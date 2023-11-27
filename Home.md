@@ -11,9 +11,7 @@ Souvent les adolescents se plaignent de ne pouvoir rien faire pour la planète e
 
 Jouet cassé ou télécommande perdue ? Pas de problème. Pour des jouets abandonnées à réparer, c'est bien d'avoir une solution pour moderniser ou refaire une télécommande perdue
 
-
-![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/1390014e-26ee-4bef-b166-be76008234d5)
-
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/55dccb0c-8cbc-4023-946a-379fb95e017f)
 
 ## voiture robot avec comptage des pas
 
