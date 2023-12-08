@@ -19,6 +19,12 @@ avec une roue codeuse, je compte les rotations pour avoir la distance
 
 https://github.com/anumby-source/developpement-voiture/tree/main/odometre
 
+Le prototype est décrit dans https://github.com/ProjetLUDOMAT/Prototypes/tree/main/Electronique/prototype_1
+
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/7c738fa3-00e4-4ec1-b62e-82169b13f12a)
+
+
 ### référence
 
 https://github.com/arnaudrco/exemples/wiki/robot-%C3%A0-deux-roues-motoris%C3%A9es#odom%C3%A9trie### 
