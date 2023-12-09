@@ -306,8 +306,8 @@ Ceci va demander de l'apprentissage de notre part. Chris utilise un kit Réseau 
 - Kit Réseau neurones: https://docs.rs-online.com/aa5a/A700000007838951.pdf
 
 [références robots](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences#robots)
-
-pages connexes :
+[Code robot SJ2022](https://github.com/anumby-source/RobotServiceJeunesse2022/blob/main/code/auto-test-multicouleur/READ-ME.md)
+[Code robot SJ2022 avec télécommande IR](https://github.com/gildeb/Voitures/blob/main/Robot%20Jerome/README.md)
 
 1. [socle en bois](https://github.com/anumby-source/developpement-voiture/wiki/Atelier-Bois)
 1. [Robot coloré à ultrason Festisol 2022](https://github.com/arnaudrco/festisol/wiki/Festisol-2022)
