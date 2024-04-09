@@ -2,6 +2,7 @@
 
 Amusez vous à faire de l'IA simplement! Pour programmer en micro-python une initiation existe [ici](https://github.com/arnaudrco/CROUS-micro-python/wiki)
 
+
 # le matériel
 
 Il nous faut une caméra et un processeur comme un "esp", un "K210" plus puissant, un processeur INTEL dédié pour l'embarqué 
