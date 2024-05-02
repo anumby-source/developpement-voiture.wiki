@@ -42,6 +42,8 @@ https://github.com/anumby-source/developpement-voiture/blob/main/K210_python/Mai
 
 # Robot à commande vocale à base esp
 
+il existe des nouvelles versions espcam avec des instructions neuronales et un microphone avec la version esp32 s3 : pour un robot "mirza" qui répond à des commandes vocales : cela devient possible avec une puissance de calcul réduite et les instructions neuronales
+
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/ea1a030f-0bb5-46be-aa66-d6cc5673c77d)
 
 
