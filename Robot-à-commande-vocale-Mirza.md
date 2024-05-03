@@ -16,7 +16,7 @@ Robot à commande vocale Mirza [exemples-de-montages](https://github.com/arnaudr
 
 # Robot à commande vocale 
 
-Mirza dans la chanson de Nino Ferrer ne répondait pas toujours ; amusons nous à ajouter une commande vocale à notre robot 
+Les documentations des modules sont souvent indigentes ; j'ai commencé à réaliser les exemples fournis par les constructeurs ; Mirza dans la chanson de Nino Ferrer ne répondait pas toujours : amusons nous à ajouter une commande vocale à notre robot 
 
 https://github.com/espressif/esp-sr avec un exemple de code [ICI](https://github.com/anumby-source/developpement-voiture/blob/main/esp-sr/esp-sr.ino) le tableau contenant les commandes est sr_commands :
 
@@ -59,6 +59,14 @@ il existe des nouvelles versions espcam avec des instructions neuronales et un m
 Il faut maîtriser platformio mais je peux allumer une lampe en rouge, bleu ou vert avec le micro en langue anglaise avec les modules M1 dock (BL808) et Maixduino (K210) ou enregistrer mes propres commandes en français
 
 https://github.com/Technica-Corporation/Speech_Recognition-Maixduino
+
+* Clearing your Throat: Nothing
+* Red:     Change LCD display RED
+* Green:   Change LCD display GREEN
+* Blue:    Change LCD display BLUE
+* Cyan:    Change LCD display CYAN
+* Magenta: Change LCD display MAGENTA
+* Yellow:  Change LCD display YELLOW
 
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
