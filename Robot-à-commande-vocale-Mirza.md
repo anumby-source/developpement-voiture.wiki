@@ -20,13 +20,13 @@ Mirza dans la chanson de Nino Ferrer ne répondait pas toujours ; amusons nous �
 
 https://github.com/espressif/esp-sr avec un exemple de code [ICI](https://github.com/anumby-source/developpement-voiture/blob/main/esp-sr/esp-sr.ino) le tableau contenant les commandes est sr_commands :
 
-   { 0, "Turn on the light", "TkN nN jc LiT"},
-   { 0, "Switch on the light", "SWgp nN jc LiT"},
-   { 1, "Turn off the light", "TkN eF jc LiT"},
-   { 1, "Switch off the light", "SWgp eF jc LiT"},
-   { 1, "Go dark", "Gb DnRK"},
-   { 2, "Start fan", "STnRT FaN"},
-   { 3, "Stop fan", "STnP FaN"},
+    { 0, "Turn on the light", "TkN nN jc LiT"},
+    { 0, "Switch on the light", "SWgp nN jc LiT"},
+    { 1, "Turn off the light", "TkN eF jc LiT"},
+    { 1, "Switch off the light", "SWgp eF jc LiT"},
+    { 1, "Go dark", "Gb DnRK"},
+    { 2, "Start fan", "STnRT FaN"},
+    { 3, "Stop fan", "STnP FaN"},
 
 Avec un ESP32 ou un ESP32-S3, le mot clé "Hi Lexin" est reconnu pour réveiller l'automate
 
