@@ -18,7 +18,7 @@ Robot à commande vocale Mirza [exemples-de-montages](https://github.com/arnaudr
 
 Mirza dans la chanson de Nino Ferrer ne répondait pas toujours ; amusons nous à ajouter une commande vocale à notre robot 
 
-https://github.com/espressif/esp-sr
+https://github.com/espressif/esp-sr avec un exemple de code [ICI](https://github.com/anumby-source/developpement-voiture/blob/main/esp-sr/esp-sr.ino)
 
 Avec un ESP32 ou un ESP32-S3, le mot clé "Hi Lexin" est reconnu pour réveiller l'automate
 
