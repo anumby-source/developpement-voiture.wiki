@@ -40,7 +40,7 @@ https://www.hackster.io/tinkerdoodle/deep-learning-speech-commands-recognition-o
 
 Deep Learning Speech Commands Recognition avec un ESP32
 
-# Robot à commande vocale K210
+# Robot à commande vocale K210 sous environnement arduino
 
 J'ai utilisé la bibliothèque Maix-SpeechRecognizer et testé les exemples 
 
@@ -53,6 +53,12 @@ https://github.com/anumby-source/developpement-voiture/blob/main/K210_python/Mai
 il existe des nouvelles versions espcam avec des instructions neuronales et un microphone avec la version esp32 s3 : pour un robot "mirza" qui répond à des commandes vocales : cela devient possible avec une puissance de calcul réduite et les instructions neuronales
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/ea1a030f-0bb5-46be-aa66-d6cc5673c77d)
+
+# Robot à commande vocale à base Maixduino
+
+Il faut maîtriser platformio mais je peux allumer une lampe en rouge, bleu ou vert avec le micro en langue anglaise avec les modules M1 dock (BL808) et Maixduino (K210) ou enregistrer mes propres commandes en français
+
+https://github.com/Technica-Corporation/Speech_Recognition-Maixduino
 
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
