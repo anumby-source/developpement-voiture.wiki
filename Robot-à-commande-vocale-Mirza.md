@@ -79,13 +79,11 @@ Maix Bit ; la documentation est chinoise ; vidéo impressionnante
 
 https://www.bilibili.com/video/BV1oz4y1C7yE/?spm_id_from=autoNext
 
-pour reconnaître des mots isolés
-
-https://github.com/sipeed/sipeed_wiki/blob/main/docs/soft/maixpy/en/course/speech/recognizer_cnn.md
-
-pour reconnaître avec un réseau neuronal
+### pour reconnaître des mots isolés
 
 https://github.com/sipeed/sipeed_wiki/blob/main/docs/soft/maixpy/en/course/speech/recognizer_mfcc.md
+
+###  reconnaître avec un réseau neuronal
 
 modèle acoustique [ICI](https://github.com/anumby-source/developpement-voiture/blob/main/maix_asr_2900k_0x500000.kmodel)
 
@@ -96,6 +94,8 @@ Le modèle est enregistré avec l'utilitaire kflash
 une fois enregistré 
 
 ![Capture d’écran 2024-05-17 171530](https://github.com/anumby-source/developpement-voiture/assets/90700891/757926e1-5de4-4033-b0f4-3c8716b2fc5e)
+
+https://github.com/sipeed/sipeed_wiki/blob/main/docs/soft/maixpy/en/course/speech/recognizer_cnn.md
 
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
