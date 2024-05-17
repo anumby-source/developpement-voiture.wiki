@@ -68,5 +68,24 @@ https://github.com/Technica-Corporation/Speech_Recognition-Maixduino
 * Magenta: Change LCD display MAGENTA
 * Yellow:  Change LCD display YELLOW
 
+# Robot à commande vocale programmé en Python
+
+Alphabet : lettre A B C D 
+
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/03479799-e973-446d-a3b5-5592991612ea)
+
+
+Maix Bit ; la documentation est chinoise ; vidéo impressionnante
+
+https://www.bilibili.com/video/BV1oz4y1C7yE/?spm_id_from=autoNext
+
+pour reconnaître des mots isolés
+
+https://github.com/sipeed/sipeed_wiki/blob/main/docs/soft/maixpy/en/course/speech/recognizer_cnn.md
+
+pour reconnaître avec un réseau neuronal
+
+https://github.com/sipeed/sipeed_wiki/blob/main/docs/soft/maixpy/en/course/speech/recognizer_mfcc.md
+
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
