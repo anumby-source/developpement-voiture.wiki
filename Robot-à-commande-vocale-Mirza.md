@@ -87,5 +87,15 @@ pour reconnaître avec un réseau neuronal
 
 https://github.com/sipeed/sipeed_wiki/blob/main/docs/soft/maixpy/en/course/speech/recognizer_mfcc.md
 
+modèle acoustique [ICI](https://github.com/anumby-source/developpement-voiture/blob/main/maix_asr_2900k_0x500000.kmodel)
+
+Le modèle est enregistré avec l'utilitaire kflash 
+
+![Capture d’écran 2024-05-17 171701](https://github.com/anumby-source/developpement-voiture/assets/90700891/62eaf7d4-2a14-46a4-bd39-1efc0087f572)
+
+une fois enregistré 
+
+![Capture d’écran 2024-05-17 171530](https://github.com/anumby-source/developpement-voiture/assets/90700891/757926e1-5de4-4033-b0f4-3c8716b2fc5e)
+
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
