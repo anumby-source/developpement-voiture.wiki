@@ -87,9 +87,9 @@ https://github.com/sipeed/sipeed_wiki/blob/main/docs/soft/maixpy/en/course/speec
 
 modèle acoustique [ICI](https://github.com/anumby-source/developpement-voiture/blob/main/maix_asr_2900k_0x500000.kmodel)
 
-Le modèle est enregistré avec l'utilitaire kflash 
+Le modèle est enregistré avec l'utilitaire kflash. Il faut remplacer 0x000000 par 0x500000 pour le modèle neuronal
 
-![Capture d’écran 2024-05-17 171701](https://github.com/anumby-source/developpement-voiture/assets/90700891/62eaf7d4-2a14-46a4-bd39-1efc0087f572)
+![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/16b8c2f1-2552-4d5c-b8a5-9dfac58c05d4)
 
 une fois enregistré 
 
