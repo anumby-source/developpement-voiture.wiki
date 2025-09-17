@@ -39,15 +39,6 @@ Le descriptif complet 3D Adventurer by Simon Rob : Fabriquez votre monture équa
 
 Utilisation de [tutos](https://github.com/anumby-source/RobotServiceJeunesse2025) Fusion 360 pour l'impression 3D
 
-Autre série pour Fusion 360 (2 séries: débutants, confirmés)
-
-    [TUTORIELS FUSION 360](https://www.youtube.com/channel/UC1f3yfI3YFzhuoScarGSKwA)
-
-TinkerCAD
-
-    [TinkerCAD](https://www.youtube.com/watch?v=egNBQ0hXe2o)
-    [TinkerCAD2](https://www.youtube.com/watch?v=DtlmVaoMNMc)
-
 Lire aussi https://www.repaircafe-orsay.org/impression-en-3d/
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/52b14e38-ad29-4ddd-8e9a-c70ef99a92a0)
