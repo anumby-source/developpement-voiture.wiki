@@ -6,6 +6,11 @@ https://github.com/anumby-source/RobotServiceJeunesse2025/wiki
 
 Fichiers [stl](https://github.com/anumby-source/RobotServiceJeunesse2025/tree/main/Gilles/fichiers%20stl) du robot et de sa télécommande
 
+Les circuits imprimés PCB sont dans le github
+
+<img width="906" height="772" alt="image" src="https://github.com/user-attachments/assets/fe79fbf5-e512-4397-b5b9-4a2c83595ff2" />
+
+
 # crémaillère 
 
 Pas facile de retrouver la pièce cassée. Avec une imprimante 3D c'est possible. Réalisation de Thierry à Verrières : la crémaillère sert pour comme pièce de serrurerie pour une fermeture de porte
