@@ -2,6 +2,15 @@
 
 # Robot Service Jeunesse
 
+voiture avec camera IA
+
+<img width="675" height="513" alt="image" src="https://github.com/user-attachments/assets/c852a530-2b60-4c16-be87-c4dfecdd8422" />
+
+télécommande
+
+<img width="373" height="293" alt="image" src="https://github.com/user-attachments/assets/3ed94c45-b71f-4a85-8a00-0cbcea5e0b8c" />
+
+
 https://github.com/anumby-source/RobotServiceJeunesse2025/wiki
 
 Fichiers [stl](https://github.com/anumby-source/RobotServiceJeunesse2025/tree/main/Gilles/fichiers%20stl) du robot et de sa télécommande
