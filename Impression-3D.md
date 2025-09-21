@@ -2,6 +2,21 @@
 
 Ce n'est pas toujours possible d'avoir librement accés à la conception et aux fichiers de création [STL](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad). Il existe de nombreuses réalisations 3D pour de la réparation ; connaissez-vous des personnes qui ont réalisé et surtout mis à disposition leurs fichiers STL ? 
 
+# QABY
+
+<img width="272" height="381" alt="image" src="https://github.com/user-attachments/assets/53e69cc7-1883-4dbe-a3a2-f0e27086181d" />
+
+
+Pollution de l’air à l’école : 30 000 cas d’asthme évitables chaque année, affirme [Santé publique France](https://www.lemonde.fr/societe/article/2024/01/30/pollution-de-l-air-a-l-ecole-30-000-cas-d-asthme-evitables-chaque-annee-affirme-sante-publique-france_6213890_3224.html)
+
+A la journée des Associations 2025, le prototype QABY intégré a bien fonctionné toute la journée. Alimenté par un pack de 2 batteries 18650 et connecté en Wifi avec mon téléphone, il envoie les données toutes les 15 min sur un serveur qui publie une page WEB. 
+
+Le tableau de bord est ici : https://qaby.fr/,
+
+ les données journalières sont là : https://qaby.fr/data. 
+
+ Aujourd'hui, le capteur tient 2 jours sans alim extérieure. Le mode sleep entre 2 mesures pour l'économie de consommation devrait augmenter l'autonomie
+
 # Robot Service Jeunesse
 
 Le projet [RobotServiceJeunesse2025](https://github.com/anumby-source/RobotServiceJeunesse2025/wiki) a été un succès pour les enfants. Merci à Gilles de ANUMBY et du REPAIR CAFE pour les images 
