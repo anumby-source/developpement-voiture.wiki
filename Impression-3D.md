@@ -37,6 +37,12 @@ socle monté
 
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/2cb4454b-76d1-48cf-8612-3399de708c17)
 
+# imprimante
+
+<img width="215" height="235" alt="image" src="https://github.com/user-attachments/assets/e51c6e54-b2a0-4c01-ae68-219841a75510" />
+
+Commentaire d'Ambroise  : personnellement j'adore la Weedo Tina2 comme imprimante mini format.
+
 # références
 
 Le descriptif complet 3D Adventurer by Simon Rob : Fabriquez votre monture équatoriale [ICI](https://www.instructables.com/Equatorial-Mount-for-DSLR/) Fichier de données  [ICI](https://www.webastro.net/upload/images/123208-1593192926.jpg)
