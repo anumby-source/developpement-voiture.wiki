@@ -8,6 +8,11 @@ détecteur de CO2 ( Nicolas ) présenté à [festisol](https://www.anumby.org/an
 
 <img width="999" height="562" alt="image" src="https://github.com/user-attachments/assets/aa8298f9-2eac-415b-a09f-d785dd4059a8" />
 
+face avant
+
+<img width="1388" height="781" alt="image" src="https://github.com/user-attachments/assets/0e750e98-0d0b-44d4-9dd5-46254c5c2a38" />
+
+
 
 # QABY
 
