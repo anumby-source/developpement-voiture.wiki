@@ -2,6 +2,13 @@
 
 Ce n'est pas toujours possible d'avoir librement accés à la conception et aux fichiers de création [STL](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad). Il existe de nombreuses réalisations 3D pour de la réparation ; connaissez-vous des personnes qui ont réalisé et surtout mis à disposition leurs fichiers STL ? 
 
+# Détecteur de CO2
+
+détecteur de CO2 ( Nicolas ) présenté à [festisol](https://www.anumby.org/anumby-prepare-festisol-2022/)
+
+<img width="999" height="562" alt="image" src="https://github.com/user-attachments/assets/aa8298f9-2eac-415b-a09f-d785dd4059a8" />
+
+
 # QABY
 
 <img width="272" height="381" alt="image" src="https://github.com/user-attachments/assets/53e69cc7-1883-4dbe-a3a2-f0e27086181d" />
@@ -60,8 +67,6 @@ Le descriptif complet 3D Adventurer by Simon Rob : Fabriquez votre monture équa
 ![image](https://github.com/anumby-source/developpement-voiture/assets/90700891/d2732065-78ef-40bf-977c-067ae175a333)
 
 # autres projets
-
-détecteur de CO2 ( Nicolas ) présenté à [festisol](https://www.anumby.org/anumby-prepare-festisol-2022/)
 
 [regenpile](https://www.anumby.org/projet-regenpile/) fabrication à très bas coût d’une carte électronique universelle pour recharger les piles alcalines non rechargeables, tout format ! Eh oui ! elles se rechargent très bien une bonne poignée de fois. Le coût de revient de ce chargeur est de 4 € avec affichage et réglage de la tension voulue, et est compatible avec toutes les piles 1.5V rondes ou plates (genre LR44 ou CR2032), y compris les piles 9V et 12V.
 
