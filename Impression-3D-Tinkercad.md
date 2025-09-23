@@ -1,3 +1,6 @@
+8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog  
+
+
 L'impression 3D parait souvent inaccessible. Certains outils sont rapidement accessibles. J'ai essayé Tinkercad avec Fred
 
 <img width="298" height="169" alt="image" src="https://github.com/user-attachments/assets/bcfb47ed-e3d5-40f2-8fba-564504805e65" />
@@ -7,3 +10,25 @@ https://www.tinkercad.com/things
 
 <img width="663" height="480" alt="image" src="https://github.com/user-attachments/assets/8a87e29d-eb3e-4ff2-bd07-d7de8c155568" />
 
+
+https://github.com/arnaudrco/exemples/blob/main/presentation%20licence%20libre%20-%20v20190314.pdf
+
+* [sonic-pi](https://github.com/anumby-source/jouets/wiki/Musique#logiciel-sonic-pi)
+* [Math](https://github.com/anumby-source/jouets/wiki/Mathh#musique)
+* [Logiciels-libres-PC](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
+* [afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs#%C3%A9cran-nokia-5110)
+* [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+* [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
+* [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
+* [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
+* [Atelier numérique](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique)
+* [Atelier soudure brasure](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
+* [Atelier textile](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)
+* [Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
+* [Poulailler](https://github.com/arnaudrco/exemples/wiki/Poulailler)
+* [Éolienne](    https://github.com/arnaudrco/exemples/wiki/Eolienne)
+* [Plusieurs-panneaux-solaires](    https://github.com/arnaudrco/exemples/wiki/Plusieurs-panneaux-solaires)
+
+
+[Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
