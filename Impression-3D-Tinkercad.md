@@ -6,10 +6,9 @@ L'impression 3D parait souvent inaccessible. Certains outils sont rapidement acc
 <img width="633" height="699" alt="image" src="https://github.com/user-attachments/assets/d5f50fc7-d47b-46c8-b469-751371fc307c" />
 
 
+J'ai essayé Tinkercad avec Fred. On peut aussi programmer avec [Codeblocks](https://www.tinkercad.com/codeblocks)
 
-J'ai essayé Tinkercad avec Fred
-
-<img width="298" height="169" alt="image" src="https://github.com/user-attachments/assets/bcfb47ed-e3d5-40f2-8fba-564504805e65" />
+<img width="334" height="282" alt="image" src="https://github.com/user-attachments/assets/f27661eb-264c-4299-a89e-899e58523bf6" />
 
 
 https://www.tinkercad.com/things
