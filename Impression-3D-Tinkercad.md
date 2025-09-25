@@ -15,6 +15,10 @@ Et des [objets](https://www.tinkercad.com/things) tout faits
 
 <img width="663" height="480" alt="image" src="https://github.com/user-attachments/assets/8a87e29d-eb3e-4ff2-bd07-d7de8c155568" />
 
+Très vite je me retrouve à la tête de projets rapidement conçus 
+
+<img width="965" height="601" alt="image" src="https://github.com/user-attachments/assets/891b0e0b-ab56-40a6-9961-e7affee5ff62" />
+
 
 https://github.com/arnaudrco/exemples/blob/main/presentation%20licence%20libre%20-%20v20190314.pdf
 
