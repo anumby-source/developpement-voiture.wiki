@@ -6,6 +6,8 @@ Fred à Bures a réalisé de nombreux projets
 
 <img width="618" height="379" alt="image" src="https://github.com/user-attachments/assets/b4e2a3b0-9947-4529-a231-e988ed291066" />
 
+https://github.com/anumby-source/developpement-voiture/blob/main/Facade%20baie%20brassage%20RJ45.stl
+
 L'impression 3D parait souvent inaccessible. Certains outils sont rapidement accessibles. 
 
 <img width="633" height="699" alt="image" src="https://github.com/user-attachments/assets/d5f50fc7-d47b-46c8-b469-751371fc307c" />
