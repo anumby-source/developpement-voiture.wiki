@@ -1,13 +1,5 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog  
 
-# Réalisations rapides
-
-Fred à Bures a réalisé de nombreux projets
-
-<img width="618" height="379" alt="image" src="https://github.com/user-attachments/assets/b4e2a3b0-9947-4529-a231-e988ed291066" />
-
-https://github.com/anumby-source/developpement-voiture/blob/main/Facade%20baie%20brassage%20RJ45.stl
-
 L'impression 3D parait souvent inaccessible. Certains outils sont rapidement accessibles. 
 
 <img width="633" height="699" alt="image" src="https://github.com/user-attachments/assets/d5f50fc7-d47b-46c8-b469-751371fc307c" />
@@ -28,6 +20,16 @@ Très vite je me retrouve à la tête de projets rapidement conçus
 
 
 https://github.com/arnaudrco/exemples/blob/main/presentation%20licence%20libre%20-%20v20190314.pdf
+
+# Réalisations rapides
+
+Fred à Bures a réalisé de nombreux projets
+
+<img width="618" height="379" alt="image" src="https://github.com/user-attachments/assets/b4e2a3b0-9947-4529-a231-e988ed291066" />
+
+[Facade baie brassage RJ45](https://github.com/anumby-source/developpement-voiture/blob/main/Facade%20baie%20brassage%20RJ45.stl)
+
+
 
 * [sonic-pi](https://github.com/anumby-source/jouets/wiki/Musique#logiciel-sonic-pi)
 * [Math](https://github.com/anumby-source/jouets/wiki/Mathh#musique)
