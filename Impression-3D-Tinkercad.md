@@ -29,6 +29,9 @@ Fred à Bures a réalisé de nombreux projets
 
 [Facade baie brassage RJ45](https://github.com/anumby-source/developpement-voiture/blob/main/Facade%20baie%20brassage%20RJ45.stl)
 
+le fichier STL donne ceci
+
+<img width="380" height="291" alt="image" src="https://github.com/user-attachments/assets/25c55c3b-f490-4f35-bc5c-114a166752ae" />
 
 
 * [sonic-pi](https://github.com/anumby-source/jouets/wiki/Musique#logiciel-sonic-pi)
