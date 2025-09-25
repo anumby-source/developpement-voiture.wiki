@@ -33,6 +33,12 @@ le fichier STL donne ceci
 
 <img width="380" height="291" alt="image" src="https://github.com/user-attachments/assets/25c55c3b-f490-4f35-bc5c-114a166752ae" />
 
+[cyberdeck](https://github.com/anumby-source/developpement-voiture/blob/main/cyberdeck2partieDroite.stl)
+
+
+
+<img width="485" height="297" alt="image" src="https://github.com/user-attachments/assets/799a4d23-adcf-4a50-b651-d585a2e4f5d8" />
+
 
 * [sonic-pi](https://github.com/anumby-source/jouets/wiki/Musique#logiciel-sonic-pi)
 * [Math](https://github.com/anumby-source/jouets/wiki/Mathh#musique)
