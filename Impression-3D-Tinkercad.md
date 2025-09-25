@@ -11,7 +11,7 @@ J'ai essayé Tinkercad avec Fred. On peut aussi programmer avec [Codeblocks](htt
 <img width="334" height="282" alt="image" src="https://github.com/user-attachments/assets/f27661eb-264c-4299-a89e-899e58523bf6" />
 
 
-https://www.tinkercad.com/things
+Et des [objets](https://www.tinkercad.com/things) tout faits 
 
 <img width="663" height="480" alt="image" src="https://github.com/user-attachments/assets/8a87e29d-eb3e-4ff2-bd07-d7de8c155568" />
 
