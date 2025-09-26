@@ -29,6 +29,11 @@ https://github.com/arnaudrco/exemples/blob/main/presentation%20licence%20libre%2
 
 # Réalisations rapides
 
+## Logo "[Anumby](https://github.com/anumby-source/developpement-voiture/blob/main/Logo.stl)"
+
+<img width="662" height="271" alt="image" src="https://github.com/user-attachments/assets/1fa90d08-0276-456e-bb67-d35d5b62b898" />
+
+
 ## baie de brassage RJ45
 
 Fred à Bures a réalisé de nombreux projets
