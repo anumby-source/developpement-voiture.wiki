@@ -33,7 +33,11 @@ le fichier STL donne ceci
 
 <img width="380" height="291" alt="image" src="https://github.com/user-attachments/assets/25c55c3b-f490-4f35-bc5c-114a166752ae" />
 
-[cyberdeck](https://github.com/anumby-source/developpement-voiture/blob/main/cyberdeck2partieDroite.stl)
+STL [cyberdeck](https://github.com/anumby-source/developpement-voiture/blob/main/cyberdeck2partieDroite.stl)
+
+<img width="360" height="640" alt="image" src="https://github.com/user-attachments/assets/6ba1efa5-4b5a-4d95-a0b5-80ffec3a8a93" />
+
+[Description](https://www.anumby.org/wp-content/uploads/2021/05/Cyberdeck-26_05_2021-11_45_03.html) Cyberdeck
 
 
 
