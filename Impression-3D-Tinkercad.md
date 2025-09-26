@@ -29,6 +29,16 @@ https://github.com/arnaudrco/exemples/blob/main/presentation%20licence%20libre%2
 
 # Réalisations rapides
 
+<img width="261" height="750" alt="image" src="https://github.com/user-attachments/assets/637a1811-798c-401d-9976-535f15becdf3" />
+
+
+## Tracer des mots
+
+j'utilise l’outil "TEXT" pour tracer le mot [ORSAY](https://github.com/anumby-source/developpement-voiture/blob/main/Orsay.stl)
+
+<img width="499" height="182" alt="image" src="https://github.com/user-attachments/assets/0e7c9e9b-c9f8-49fc-b549-b72502447e5a" />
+
+
 ## Logo "[Anumby](https://github.com/anumby-source/developpement-voiture/blob/main/Logo.stl)"
 
 <img width="662" height="271" alt="image" src="https://github.com/user-attachments/assets/1fa90d08-0276-456e-bb67-d35d5b62b898" />
