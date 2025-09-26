@@ -6,7 +6,7 @@ Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impre
 
 [Sondage pour choisir la date](https://framadate.org/paGajQICk9F5tfXH)
 
-# Amusez-vous à concevoir un objet en ligne sans programmer
+# Amusez-vous à concevoir un objet en ligne
 
 L'impression 3D parait souvent inaccessible. Certains outils sont rapidement accessibles. 
 
