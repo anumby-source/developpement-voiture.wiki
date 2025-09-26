@@ -23,6 +23,8 @@ https://github.com/arnaudrco/exemples/blob/main/presentation%20licence%20libre%2
 
 # Réalisations rapides
 
+## baie de brassage RJ45
+
 Fred à Bures a réalisé de nombreux projets
 
 <img width="618" height="379" alt="image" src="https://github.com/user-attachments/assets/b4e2a3b0-9947-4529-a231-e988ed291066" />
@@ -33,15 +35,21 @@ le fichier STL donne ceci
 
 <img width="380" height="291" alt="image" src="https://github.com/user-attachments/assets/25c55c3b-f490-4f35-bc5c-114a166752ae" />
 
+## ordinateur cyberdeck
+
+Fred a trouvé un ordinateur portable mis au rebut. Il ne fonctionnait plus, et après avoir essayé de comprendre la panne que je n'ai pas trouvé, j'ai récupéré classiquement les batteries, disque dur et RAM mais aussi l'écran. Mais que faire de cet écran 15.6 pouces en parfait état (à priori) ? Il a été remis en fonctionnement avec un raspberry !
+
 STL [cyberdeck](https://github.com/anumby-source/developpement-voiture/blob/main/cyberdeck2partieDroite.stl)
 
 <img width="360" height="640" alt="image" src="https://github.com/user-attachments/assets/6ba1efa5-4b5a-4d95-a0b5-80ffec3a8a93" />
 
 [Description](https://www.anumby.org/wp-content/uploads/2021/05/Cyberdeck-26_05_2021-11_45_03.html) Cyberdeck
 
-
-
 <img width="485" height="297" alt="image" src="https://github.com/user-attachments/assets/799a4d23-adcf-4a50-b651-d585a2e4f5d8" />
+
+L'impression 3D permet de rigidifier et de mettre des supports dans cette sacoche souple. Et aussi de cacher les fils "spaghettis" derrière : ce sont tous les fils qui permettent de relier l'ensemble. Le schéma est donné en photo ci dessous.
+
+<img width="346" height="93" alt="image" src="https://github.com/user-attachments/assets/b454eee8-d17d-4dee-82fe-58b7af9a2d47" />
 
 
 * [sonic-pi](https://github.com/anumby-source/jouets/wiki/Musique#logiciel-sonic-pi)
