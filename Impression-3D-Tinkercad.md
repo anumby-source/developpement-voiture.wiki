@@ -45,6 +45,8 @@ j'utilise l’outil "TEXT" pour tracer le mot [ORSAY](https://github.com/anumby-
 
 Il est même possible de partager sur la base d'objet [ICI](https://www.thingiverse.com/thing:7155615)
 
+<img width="488" height="96" alt="image" src="https://github.com/user-attachments/assets/6d7026d4-d840-43ae-86e7-b0f94c883f61" />
+
 
 ## baie de brassage RJ45
 
