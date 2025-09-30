@@ -28,7 +28,15 @@ Le tableau de bord est ici : https://qaby.fr/,
 
  les données journalières sont là : https://qaby.fr/data. 
 
- Aujourd'hui, le capteur tient 2 jours sans alim extérieure. Le mode sleep entre 2 mesures pour l'économie de consommation devrait augmenter l'autonomie
+ Aujourd'hui, le capteur tient 2 jours sans alim extérieure. Le mode sleep entre 2 mesures pour l'économie de consommation devrait augmenter l'autonomie. Le dossier complet est [ici](https://github.com/anumby-source/developpement-voiture/blob/main/QABY_prototype.zip)
+
+<img width="562" height="657" alt="image" src="https://github.com/user-attachments/assets/e41ebe39-4d36-4a7c-a377-93b697c4e5ad" />
+
+STL du capteur [ici](https://github.com/anumby-source/developpement-voiture/tree/main/STL%20Capteur%20QABY)
+
+
+<img width="179" height="212" alt="image" src="https://github.com/user-attachments/assets/feeab0e1-822d-46ec-bdb7-7b237b9e62d1" />
+
 
 # Robot Service Jeunesse
 
