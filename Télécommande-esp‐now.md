@@ -9,7 +9,15 @@ https://docs.arduino.cc/tutorials/nano-esp32/esp-now/
 
 <img width="747" height="376" alt="image" src="https://github.com/user-attachments/assets/8cc1af71-5d2f-4b73-bf1e-84656c02aa7a" />
 
-# En Python
+# Télécommande de voiture
+
+<img width="373" height="293" alt="image" src="https://github.com/user-attachments/assets/e26e6714-132e-419e-aa29-515ea93fd977" />
+
+https://github.com/anumby-source/RobotServiceJeunesse2025/wiki
+
+https://github.com/anumby-source/RobotServiceJeunesse2025/tree/main/Gilles/telecommande
+
+# Télécommande de drone
 
 https://github.com/gildeb/Drone-Anumby/blob/main/Micropython/telecommande_drone.py
 
