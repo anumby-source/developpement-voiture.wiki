@@ -2,6 +2,13 @@
 
 Pour les enfants, j'évite les écrans. Souvent une application à télécharger sur smartphone sert de télécommande. Comment réaliser une télécommande simple ? Exemple en utilisant un micro contrôleur esp et un joystck de jeu
 
+# Test antenne 
+
+les antennes des modules esp sont souvent fragiles ; des antennes [alternatives](https://peterneufeld.wordpress.com/2025/03/04/esp32-c3-supermini-antenna-modification/) existent
+
+<img width="660" height="373" alt="image" src="https://github.com/user-attachments/assets/02518889-db83-4d02-a6f4-9f861859cfaa" />
+
+
 <img width="302" height="395" alt="image" src="https://github.com/user-attachments/assets/a38343ea-1293-4b9d-b55e-85f8baf9e831" />
 
 
