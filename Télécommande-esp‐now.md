@@ -184,3 +184,11 @@ void setup() {
 void loop() {
 
 }
+
+# Références
+
+[télécommande vocale](https://github.com/anumby-source/developpement-voiture/wiki/Robot-%C3%A0-commande-vocale-Mirza)
+
+[télécommande IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
+
+[diverses](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
