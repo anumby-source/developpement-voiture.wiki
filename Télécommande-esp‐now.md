@@ -2,6 +2,11 @@
 
 Pour les enfants, j'évite les écrans. Souvent une application à télécharger sur smartphone sert de télécommande. Comment réaliser une télécommande simple ? Exemple en utilisant un micro contrôleur esp et un joystck de jeu
 
+# Télécommande avec affichage
+
+<img width="325" height="304" alt="image" src="https://github.com/user-attachments/assets/eaaaf0fd-445d-430b-b042-384b2ed999cd" />
+
+
 # Télécommande de voiture
 
 <img width="373" height="293" alt="image" src="https://github.com/user-attachments/assets/e26e6714-132e-419e-aa29-515ea93fd977" />
