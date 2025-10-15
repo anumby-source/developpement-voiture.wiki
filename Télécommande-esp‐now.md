@@ -2,9 +2,13 @@
 
 Pour les enfants, j'évite les écrans. Souvent une application à télécharger sur smartphone sert de télécommande. Comment réaliser une télécommande simple ? Exemple en utilisant un micro contrôleur esp et un joystck de jeu
 
-# Télécommande avec affichage
+# Télécommande avec affichage OLED
 
 <img width="325" height="304" alt="image" src="https://github.com/user-attachments/assets/eaaaf0fd-445d-430b-b042-384b2ed999cd" />
+
+Le code en python utilisant OLED est [ici](https://github.com/anumby-source/developpement-voiture/blob/main/mac.py)
+
+<img width="699" height="644" alt="image" src="https://github.com/user-attachments/assets/0a7c3991-f689-42fc-9a55-40b1e5c60969" />
 
 
 # Télécommande de voiture
@@ -14,6 +18,8 @@ Pour les enfants, j'évite les écrans. Souvent une application à télécharger
 https://github.com/anumby-source/RobotServiceJeunesse2025/wiki
 
 https://github.com/anumby-source/RobotServiceJeunesse2025/tree/main/Gilles/telecommande
+
+photo [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki#affichage-sur-%C3%A9cran-oled)
 
 # Test antenne 
 
