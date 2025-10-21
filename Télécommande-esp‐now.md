@@ -4,11 +4,20 @@ Pour les enfants, j'évite les écrans. Souvent une application à télécharger
 
 # Télécommande avec affichage OLED
 
+## esp32 C3
+
 <img width="325" height="304" alt="image" src="https://github.com/user-attachments/assets/eaaaf0fd-445d-430b-b042-384b2ed999cd" />
 
 Le code en python utilisant OLED est [ici](https://github.com/anumby-source/developpement-voiture/blob/main/mac.py)
 
 <img width="699" height="644" alt="image" src="https://github.com/user-attachments/assets/0a7c3991-f689-42fc-9a55-40b1e5c60969" />
+
+pour un ecran OLED , j'ai installé la bibliothèque SSD1306
+
+<img width="516" height="260" alt="ssd" src="https://github.com/user-attachments/assets/6ab9a587-3775-4139-9801-f3610e22f1c2" />
+
+
+## esp32 S3
 
 
 # Télécommande de voiture
