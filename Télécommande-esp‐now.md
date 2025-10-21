@@ -19,6 +19,16 @@ pour un ecran OLED , j'ai installé la bibliothèque SSD1306
 
 ## esp32 S3
 
+La documentation n'est pas terrible ; j'ai trouvé une solution simple : aucun câble n'est nécessaire
+
+<img width="735" height="644" alt="image" src="https://github.com/user-attachments/assets/5b5a837c-4922-42a8-8e74-f5432f15fe0d" />
+
+
+les broches sont scl=1 et sda=2
+
+<img width="424" height="168" alt="mac" src="https://github.com/user-attachments/assets/abeea2fe-05f2-4092-9500-73e10d8537b4" />
+
+
 
 # Télécommande de voiture
 
