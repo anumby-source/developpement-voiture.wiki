@@ -2,6 +2,8 @@
 
 Pour les enfants, j'évite les écrans. Souvent une application à télécharger sur smartphone sert de télécommande. Comment réaliser une télécommande simple ? Exemple en utilisant un micro contrôleur esp et un joystck de jeu
 
+Pas toujours facile de trouver la bonne documentation. Je recommande de lire avant les cours [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) ; j'ai remis quelques explications sommaires 
+
 # Télécommande avec affichage OLED
 
 ## esp32 C3
