@@ -8,6 +8,15 @@ Pas toujours facile de trouver la bonne documentation. Je recommande de lire ava
 
 <img width="223" height="199" alt="image" src="https://github.com/user-attachments/assets/948b0982-5e38-4a46-a3e4-61f393a27bdb" />
 
+Montage de Gilles ; voici le montage de dessus
+
+<img width="501" height="511" alt="image" src="https://github.com/user-attachments/assets/15ea7932-e89b-436f-a4b5-aa4961b5ee55" />
+
+soudage PCB
+
+<img width="503" height="501" alt="image" src="https://github.com/user-attachments/assets/8e57fd5b-ac69-4c12-9ae2-0e3722980dfa" />
+
+
 
 # Télécommande avec affichage OLED
 
