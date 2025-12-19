@@ -4,6 +4,11 @@ Pour les enfants, j'évite les écrans. Souvent une application à télécharger
 
 Pas toujours facile de trouver la bonne documentation. Je recommande de lire avant les cours [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) ; j'ai remis quelques explications sommaires 
 
+# Télécommande par wifi ( esp S2 )
+
+<img width="223" height="199" alt="image" src="https://github.com/user-attachments/assets/948b0982-5e38-4a46-a3e4-61f393a27bdb" />
+
+
 # Télécommande avec affichage OLED
 
 ## esp32 C3
