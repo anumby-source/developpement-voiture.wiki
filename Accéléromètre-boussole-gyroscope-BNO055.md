@@ -1,0 +1,16 @@
+8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
+
+Module 9 DoF basé sur un circuit BNO055 accéléromètre boussole gyroscope 
+
+<img width="335" height="150" alt="image" src="https://github.com/user-attachments/assets/262ac52b-7228-41b1-8a98-2dd20d608efa" />
+
+le circuit
+
+<img width="495" height="398" alt="image" src="https://github.com/user-attachments/assets/29277ac1-2a9f-4f64-bf12-a1838a1e5bca" />
+
+
+programme de test
+
+https://github.com/arduino-libraries/BNO055/tree/master/examples/Basic
+
+
