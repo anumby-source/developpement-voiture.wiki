@@ -13,4 +13,9 @@ programme de test
 
 https://github.com/arduino-libraries/BNO055/tree/master/examples/Basic
 
+vue dessous
+
+<img width="419" height="382" alt="image" src="https://github.com/user-attachments/assets/8799739f-8640-4a5c-a01e-b63020f6b839" />
+
+
 
