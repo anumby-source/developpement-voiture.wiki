@@ -2,7 +2,7 @@
 
 Projet en cours (Chris)
 
-Réflexions préparatoires pour le projet Jeunesse 2026
+[Réflexions préparatoires pour le projet Jeunesse 2026](https://github.com/anumby-source/RobotServiceJeunesse2026https://github.com/anumby-source/RobotServiceJeunesse2026)
 
 Le projet Jeunesse aura lieu dans une 1/2 journée dans les vacances pâques 2026 à choisir. 
 Faire attention pour la durée: discuter avec les organisateurs pour obtenir réellement les 3 heures de le demie journée.
