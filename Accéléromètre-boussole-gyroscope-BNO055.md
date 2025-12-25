@@ -21,6 +21,12 @@ souder 1 et 2
 
 <img width="435" height="284" alt="image" src="https://github.com/user-attachments/assets/e30d0b70-8195-46ff-973b-7fc31fe2b887" />
 
+* PS1	PS0	Functionality
+* 0	0	Standard/Fast I2C Interface
+* 0	1	HID over I2C
+* 1	0	UART Interface
+* 1	1	Reserved
+
 
 
 
