@@ -27,6 +27,9 @@ PS1	PS0	Functionality
 * 1	0	UART Interface
 * 1	1	Reserved
 
+## test adressse
+
+https://github.com/arnaudrco/exemples/blob/main/scanner-i2c/scanner-i2c.ino
 
 
 
