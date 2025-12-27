@@ -31,5 +31,11 @@ PS1	PS0	Functionality
 
 https://github.com/arnaudrco/exemples/blob/main/scanner-i2c/scanner-i2c.ino
 
+# Banc de test 
+
+que faire si cela ne marche pas ? Comment fonctionne chacun des éléments ? la bibliothèque en C n'est pas toujours stable : voici un banc de test cette fois en micropython 
+
+
+
 
 
