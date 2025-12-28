@@ -1,10 +1,15 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
-Comment avoir une information fiable de l'orientation, des accélérations et une boussole ? J'ai réalisé un banc de test ; il donne même tous les périphériques I2C connectés !
+Comment avoir une information fiable de l'orientation, des accélérations et une boussole ? J'ai réalisé un banc de test [code BNO ICI](https://github.com/anumby-source/developpement-voiture/BNO) 
 
 <img width="844" height="617" alt="image" src="https://github.com/user-attachments/assets/3b725701-6ef7-4176-bcc3-ec1f6a0b3e53" />
 
-[code BNO ICI](https://github.com/anumby-source/developpement-voiture)
+il donne même tous les périphériques I2C connectés !
+
+<img width="311" height="160" alt="Capture d’écran du 2025-12-28 16-01-33" src="https://github.com/user-attachments/assets/4c496216-38b0-454f-93d7-5fed71beff6d" />
+
+
+
 
 
 Module 9 DoF basé sur un circuit BNO055 accéléromètre boussole gyroscope 
