@@ -37,6 +37,11 @@ que faire si cela ne marche pas ? Comment fonctionne chacun des éléments ? la 
 
 https://github.com/micropython-IMU/micropython-bno055/tree/master
 
+l'adresse par défaut est 0x28 ; pour le modèle testé (suivant broche ADD) j'ai remplacé par 0X29
+
+<img width="753" height="42" alt="image" src="https://github.com/user-attachments/assets/a42aa46f-d236-47ea-aec8-293611a27985" />
+
+
 
 
 
