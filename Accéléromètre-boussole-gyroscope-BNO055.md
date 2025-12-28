@@ -4,7 +4,7 @@ Comment avoir une information fiable de l'orientation, des accélérations et un
 
 <img width="844" height="617" alt="image" src="https://github.com/user-attachments/assets/3b725701-6ef7-4176-bcc3-ec1f6a0b3e53" />
 
-il donne même tous les périphériques I2C connectés !
+il donne même tous les périphériques I2C connectés : 029 pour l'afficheur et 03C pour l'accéléromètre !
 
 <img width="311" height="160" alt="Capture d’écran du 2025-12-28 16-01-33" src="https://github.com/user-attachments/assets/4c496216-38b0-454f-93d7-5fed71beff6d" />
 
