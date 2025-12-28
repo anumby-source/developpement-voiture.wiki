@@ -35,6 +35,10 @@ https://github.com/arnaudrco/exemples/blob/main/scanner-i2c/scanner-i2c.ino
 
 que faire si cela ne marche pas ? Comment fonctionne chacun des éléments ? la bibliothèque en C n'est pas toujours stable : voici un banc de test cette fois en micropython 
 
+https://github.com/micropython-IMU/micropython-bno055/tree/master
+
+
+
 
 
 
