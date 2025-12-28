@@ -17,7 +17,7 @@ vue dessous
 
 <img width="419" height="382" alt="image" src="https://github.com/user-attachments/assets/8799739f-8640-4a5c-a01e-b63020f6b839" />
 
-souder PS0 et PS1
+Le circuit ne marche pas ; il fauder souder avec une goutte d'étain PS0 et PS1
 
 <img width="435" height="284" alt="image" src="https://github.com/user-attachments/assets/e30d0b70-8195-46ff-973b-7fc31fe2b887" />
 
