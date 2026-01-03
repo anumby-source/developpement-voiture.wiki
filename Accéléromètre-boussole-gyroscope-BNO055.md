@@ -70,8 +70,9 @@ l'adresse par défaut est 0x28 ; pour le modèle testé (suivant broche ADD) j'a
 
 https://gps-pie.com/BNO055_config.htm
 
-<img width="540" height="304" alt="image" src="https://github.com/user-attachments/assets/f9957ce4-f47c-4bde-b091-ee3b3d4e7018" />
 
+
+![gps_pie](https://github.com/user-attachments/assets/7948bd8c-ffc0-485e-8f38-13108a8189f2)
 
 
 
