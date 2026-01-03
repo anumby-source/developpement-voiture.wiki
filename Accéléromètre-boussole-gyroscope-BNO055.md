@@ -66,6 +66,11 @@ l'adresse par défaut est 0x28 ; pour le modèle testé (suivant broche ADD) j'a
 *     Température (1Hz) température ambiante en degrés celsius
 
 
+## Calibration
+
+https://gps-pie.com/BNO055_config.htm
+
+<img width="540" height="304" alt="image" src="https://github.com/user-attachments/assets/f9957ce4-f47c-4bde-b091-ee3b3d4e7018" />
 
 
 
