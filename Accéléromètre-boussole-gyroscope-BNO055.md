@@ -56,14 +56,14 @@ l'adresse par défaut est 0x28 ; pour le modèle testé (suivant broche ADD) j'a
 ## données de sortie
 
 
-*     Orientation Absolue (Vecteur Euler, 100Hz). Données d'orientation trois axes basé sur une sphère de 360°. 
-*     Orientation Absolue (Quaternion, 100Hz) une sortie quaternion à 4 points. 
-*     Vecteur de vitesse angulaire - Angular Velocity Vector (100Hz) Trois axes de 'vitesse de rotation' en radian/seconde
-*     Vecteur d'accélération (100Hz). Trois axes de l'accélération (gravité + mouvement linéaire) en m/s^2
-*     Force du vecteur du champ magnétique (20Hz) Trois axes du champs magnétique relevé par le senseur, en micro Tesla (µT)
-*     Vecteur d'accélération linéaire (100Hz) Trois axes de données d'accélération linéaire (accélération moins la gravité) en m/s^2
-*     Vecteur de Gravité (100Hz) Le trois axes de l'accélération gravitationnelle (moins n'importe quel mouvement) en m/s^2
-*     Température (1Hz) température ambiante en degrés celsius
+     Orientation Absolue (Vecteur Euler, 100Hz). Données d'orientation trois axes basé sur une sphère de 360°. 
+    Orientation Absolue (Quaternion, 100Hz) une sortie quaternion à 4 points. 
+    Vecteur de vitesse angulaire - Angular Velocity Vector (100Hz) Trois axes de 'vitesse de rotation' en radian/seconde
+     Vecteur d'accélération (100Hz). Trois axes de l'accélération (gravité + mouvement linéaire) en m/s^2
+     Force du vecteur du champ magnétique (20Hz) Trois axes du champs magnétique relevé par le senseur, en micro Tesla (µT)
+     Vecteur d'accélération linéaire (100Hz) Trois axes de données d'accélération linéaire (accélération moins la gravité) en m/s^2
+     Vecteur de Gravité (100Hz) Le trois axes de l'accélération gravitationnelle (moins n'importe quel mouvement) en m/s^2
+     Température (1Hz) température ambiante en degrés celsius
 
 
 ## Calibration
