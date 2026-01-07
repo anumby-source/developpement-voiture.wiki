@@ -78,6 +78,13 @@ https://gps-pie.com/BNO055_config.htm
 
 ![gps_pie](https://github.com/user-attachments/assets/7948bd8c-ffc0-485e-8f38-13108a8189f2)
 
+# Comprendre le fonctionnement
+
+displayCalStatus affiche les 2 bits d'information des états 
+
+<img width="433" height="116" alt="image" src="https://github.com/user-attachments/assets/53f7d2ba-f29f-496a-aeac-d1535a01b8c6" />
+
+https://learn.adafruit.com/adafruit-bno055-absolute-orientation-sensor/bno055-sensor-calibration-circuitpython
 
 * [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech) dans le wiki  [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 * [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires) dans le wiki  [Festisol](https://github.com/arnaudrco/festisol/wiki)
