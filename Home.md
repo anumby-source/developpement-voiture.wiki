@@ -6,9 +6,32 @@ Site Anumby [ici](https://www.anumby.org/micropython-sur-esp/) Environnement IA 
 
 # Préparation des robots 2026
 
-entraînement des robots pour reconnaître des panneaux de signalisation
+La difficulté est d'apprendre à reconnaitre des panneaux 
+
+<img width="680" height="672" alt="image" src="https://github.com/user-attachments/assets/45dd7b9b-5ddc-4b17-9bcb-64ff97bf8e1f" />
+
+
+L'entraînement des robots pour reconnaître des panneaux de signalisation a été fait avec des images réelles. Le logiciel ajoute des images inversées (mirroir), des rotations et du flou. 
 
 <img width="677" height="665" alt="image" src="https://github.com/user-attachments/assets/f186af56-daaf-4d21-bd57-eed8b3cac6eb" />
+
+## Apprentissage 
+
+comment reconnaitre un chat ou un chien ?
+
+<img width="686" height="436" alt="image" src="https://github.com/user-attachments/assets/0975be29-e37d-4516-a4ea-0450b598209a" />
+
+nous utilisons le logiciel  sur PC 
+
+<img width="336" height="246" alt="image" src="https://github.com/user-attachments/assets/272080a4-bfdb-43f7-a63c-873842eb30c9" />
+
+https://github.com/sipeed/MaixPy
+
+### Reconnaissance
+
+L'apprentissage fournit un fichier (dpkg) enregistré dans la caméra embarquée.
+
+<img width="741" height="260" alt="image" src="https://github.com/user-attachments/assets/26326b5e-1d83-4eb9-8663-87f8c141082f" />
 
 # Préparation des robots 2025 
 
