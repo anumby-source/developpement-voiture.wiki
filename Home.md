@@ -4,6 +4,10 @@
 
 Site Anumby [ici](https://www.anumby.org/micropython-sur-esp/) Environnement IA [ici](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python) TP sur esp [ici](https://github.com/arnaudrco/CROUS-micro-python/wiki) TP sur Raspberry PICO [ici](https://github.com/anumby-source/raspberry-pico/wiki) cours micro python de Chris [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/microPython-2.pptx)
 
+# [webcam](https://github.com/arnaudrco/exemples/wiki/Webcam%C3%A9ra)
+
+Vous voulez commencer ? réalisez une caméra installée sur un robot télécommandé ; le projet est rapide
+
 # Préparation des robots 2026
 
 La difficulté est d'apprendre à reconnaitre des panneaux 
