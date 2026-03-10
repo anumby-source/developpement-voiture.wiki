@@ -10,6 +10,12 @@ Vous voulez commencer ? réalisez une caméra installée sur un robot télécomm
 
 # Préparation des robots 2026
 
+## scénario 2026
+
+un petit schéma vaut mieux qu'un discours ; le master va recevoir quelques infos en plus ; nous pourrons tester avec les nouvelles télécommandes de Gilles
+
+<img width="744" height="595" alt="image" src="https://github.com/user-attachments/assets/1c6e523a-bc8f-41ad-8b58-bc913060f7c0" />
+
 La difficulté est d'apprendre à reconnaitre des panneaux 
 
 <img width="680" height="672" alt="image" src="https://github.com/user-attachments/assets/45dd7b9b-5ddc-4b17-9bcb-64ff97bf8e1f" />
