@@ -12,7 +12,7 @@ Vous voulez commencer ? réalisez une caméra installée sur un robot télécomm
 
 ## apprentissage des panneaux
 
-mode d'emploi ici
+les fichiers d'apprentissage sont à enregistrer dans K210 ; tout est préparé ; mode d'emploi :
 
 https://github.com/anumby-source/RobotServiceJeunesse2025/tree/main/Gilles/M5Stack%20UnitV
 
