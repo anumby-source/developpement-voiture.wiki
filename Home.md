@@ -10,6 +10,19 @@ Vous voulez commencer ? réalisez une caméra installée sur un robot télécomm
 
 # Préparation des robots 2026
 
+## apprentissage des panneaux
+
+mode d'emploi ici
+
+https://github.com/anumby-source/RobotServiceJeunesse2025/tree/main/Gilles/M5Stack%20UnitV
+
+    git clone  --recursive https://github.com/sipeed/kflash_gui.git
+    cd kflash_gui
+    python3 kflash_gui.py
+
+<img width="520" height="787" alt="image" src="https://github.com/user-attachments/assets/a250f150-8409-4680-860c-25ca91885148" />
+
+
 ## scénario 2026
 
 un petit schéma vaut mieux qu'un discours ; le master va recevoir quelques infos en plus ; nous pourrons tester avec les nouvelles télécommandes de Gilles
