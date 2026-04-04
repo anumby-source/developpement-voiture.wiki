@@ -12,6 +12,8 @@ Vous voulez commencer ? réalisez une caméra installée sur un robot télécomm
 
 ## apprentissage des panneaux
 
+<img width="512" height="274" alt="image" src="https://github.com/user-attachments/assets/4a8443b4-cbc2-4cc5-a6b3-2df87fa6f42e" />
+
 les fichiers d'apprentissage sont à enregistrer dans K210 ; tout est préparé ; mode d'emploi :
 
 https://github.com/anumby-source/RobotServiceJeunesse2025/tree/main/Gilles/M5Stack%20UnitV
