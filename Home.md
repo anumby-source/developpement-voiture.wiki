@@ -14,8 +14,7 @@ Vous voulez commencer ? réalisez une caméra installée sur un robot télécomm
 
 <img width="517" height="189" alt="image" src="https://github.com/user-attachments/assets/306ee4dd-bfa0-4094-8e94-6621b739f9bc" />
 
-
-prendre une vitesse lente
+prendre une vitesse lente ; l'adresse à 0x00000 n'est pas correcte pour kmodel. Mettre 0x300000
 
 <img width="519" height="423" alt="image" src="https://github.com/user-attachments/assets/3886e2b4-594b-4ae9-b70c-40ec6c96a90e" />
 
