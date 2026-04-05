@@ -12,7 +12,12 @@ Vous voulez commencer ? réalisez une caméra installée sur un robot télécomm
 
 ## apprentissage des panneaux
 
-<img width="512" height="274" alt="image" src="https://github.com/user-attachments/assets/4a8443b4-cbc2-4cc5-a6b3-2df87fa6f42e" />
+<img width="517" height="189" alt="image" src="https://github.com/user-attachments/assets/306ee4dd-bfa0-4094-8e94-6621b739f9bc" />
+
+
+prendre une vitesse lente
+
+<img width="519" height="423" alt="image" src="https://github.com/user-attachments/assets/3886e2b4-594b-4ae9-b70c-40ec6c96a90e" />
 
 les fichiers d'apprentissage sont à enregistrer dans K210 ; tout est préparé ; mode d'emploi :
 
