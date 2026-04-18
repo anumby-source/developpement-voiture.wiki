@@ -10,6 +10,8 @@ Vous voulez commencer ? réalisez une caméra installée sur un robot télécomm
 
 # Préparation des robots 2026
 
+pour programmer M5Stack https://github.com/anumby-source/RobotServiceJeunesse2025/tree/main/Gilles/M5Stack%20UnitV
+
 ## apprentissage des panneaux
 
 <img width="517" height="189" alt="image" src="https://github.com/user-attachments/assets/306ee4dd-bfa0-4094-8e94-6621b739f9bc" />
