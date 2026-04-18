@@ -10,7 +10,25 @@ Vous voulez commencer ? réalisez une caméra installée sur un robot télécomm
 
 # Préparation des robots 2026
 
-pour programmer M5Stack https://github.com/anumby-source/RobotServiceJeunesse2025/tree/main/Gilles/M5Stack%20UnitV
+pour programmer 
+
+### 1) Créer un compte sur MaixHub : 
+    
+    https://maixhub.com
+
+### 2) Récupération du code machine du module M5Stack UnitV (nécessaire pour télécharger le modèle):
+   
+   voir https://maixhub.com/share/6
+   - se logger sur le site MaixHub
+   - télécharger key.gen.bin (https://dl.sipeed.com/shareURL/MaixHub_Tools) et le flasher avec 
+     kflash_gui sur la carte UnitV à l'adresse 0X000000
+   - lancer un terminal (screen, putty, …) et rebooter la carte. Le code apparait dans la fenêtre.
+
+### 3) Installer le firmware : 
+
+Flasher le firmrware (fichier _M5StickV_Firmware_v5.1.2.kfpkg_) avec kflash_gui
+
+M5Stack https://github.com/anumby-source/RobotServiceJeunesse2025/tree/main/Gilles/M5Stack%20UnitV
 
 ## apprentissage des panneaux
 
