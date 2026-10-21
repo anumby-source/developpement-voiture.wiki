@@ -106,10 +106,10 @@ ici le [code](https://github.com/anumby-source/developpement-voiture/tree/main/K
 
 [détection-de-visage](https://github.com/anumby-source/developpement-voiture/blob/main/K210_python/face.py) : pensez à télécharger le modèle face_model_at_0x300000.kfpkg avec l'utilitaire du constructeur (kflash_gui)
 
-[reconnaissance-automatique-dimages-en-machine-learning-avec-yolo-python-et-tensorflow](https://nxt-marketing.com/ia/reconnaissance-automatique-dimages-en-machine-learning-avec-yolo-python-et-tensorflow/)
 
 [Parking Space Detection in OpenCV](https://olgarose.github.io/ParkingLot/)
 
+# Liens
 
 1. [Projet Anumby](https://github.com/anumby-source/developpement-voiture/wiki)
 1. [Cas d'utilisation pour le développement logiciel](https://github.com/anumby-source/developpement-voiture/wiki/D%C3%A9veloppement-logiciel)
