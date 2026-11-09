@@ -7,6 +7,17 @@ Site Anumby [ici](https://www.anumby.org/micropython-sur-esp/) Environnement IA 
 
 Vous voulez commencer ? réalisez une caméra installée sur un robot télécommandé ; le projet est rapide
 
+# Robot 2027
+
+## traitement esp32s3
+
+Edge Impulse permet de faire de la reconnaissance vocale
+
+<img width="541" height="409" alt="image" src="https://github.com/user-attachments/assets/f9bc94a0-c023-454d-a7a2-64b12c271803" />
+
+
+https://www.makerguides.com/fr/voice-control-with-xiao-esp32-s3-sense-and-edge-impulse-fr/
+
 # Préparation des robots 2026
 
 pour programmer 
