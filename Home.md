@@ -11,7 +11,7 @@ Vous voulez commencer ? réalisez une caméra installée sur un robot télécomm
 
 ## traitement esp32s3
 
-Edge Impulse permet de faire de la reconnaissance vocale
+Edge Impulse permet de faire de la reconnaissance vocale : Edge Impulse utilise des modèles d'apprentissage automatique sur les puces ESP32 comme la reconnaissance d'images ou la détection d'objets directement sur l'appareil avec une latence réduite grâce à l'accélération ESP-DSP
 
 <img width="541" height="409" alt="image" src="https://github.com/user-attachments/assets/f9bc94a0-c023-454d-a7a2-64b12c271803" />
 
