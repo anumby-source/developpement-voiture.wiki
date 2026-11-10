@@ -9,6 +9,11 @@ Vous voulez commencer ? réalisez une caméra installée sur un robot télécomm
 
 # Robot 2027
 
+## reconnaissance d'objets
+
+<img width="728" height="410" alt="image" src="https://github.com/user-attachments/assets/64d96efe-75e6-46c1-852a-1b67e154a311" />
+
+
 ## traitement esp32s3
 
 Edge Impulse permet de faire de la reconnaissance vocale : Edge Impulse utilise des modèles d'apprentissage automatique sur les puces ESP32 comme la reconnaissance d'images ou la détection d'objets directement sur l'appareil avec une latence réduite grâce à l'accélération ESP-DSP
