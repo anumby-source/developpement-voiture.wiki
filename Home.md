@@ -401,8 +401,11 @@ Ceci va demander de l'apprentissage de notre part. Chris utilise un kit Réseau 
 - OpenVino: https://docs.openvino.ai/latest/index.html
 - Kit Réseau neurones: https://docs.rs-online.com/aa5a/A700000007838951.pdf
 
-# Liens
+# Liens et dépôts
 
+<img width="965" height="744" alt="image" src="https://github.com/user-attachments/assets/8ca847b4-a23d-4045-a631-8f06eafeb723" />
+
+* [RobotServiceJeunesse2027](https://github.com/anumby-source/RobotServiceJeunesse2026)
 * [RobotServiceJeunesse2027](https://github.com/anumby-source/RobotServiceJeunesse2027)
 * [réseau-de-neurones](https://github.com/arnaudrco/exemples/wiki/Robot-traitement-d'images-%C3%A0-r%C3%A9seau-de-neurones)
 * [webcam](https://github.com/arnaudrco/exemples/wiki/Webcam%C3%A9ra)
