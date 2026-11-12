@@ -403,6 +403,7 @@ Ceci va demander de l'apprentissage de notre part. Chris utilise un kit Réseau 
 
 # Liens
 
+* [RobotServiceJeunesse2027](https://github.com/anumby-source/RobotServiceJeunesse2027)
 * [réseau-de-neurones](https://github.com/arnaudrco/exemples/wiki/Robot-traitement-d'images-%C3%A0-r%C3%A9seau-de-neurones)
 * [webcam](https://github.com/arnaudrco/exemples/wiki/Webcam%C3%A9ra)
 * [IA](https://github.com/arnaudrco/exemples/wiki/Intelligence-artificielle)
