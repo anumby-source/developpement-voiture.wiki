@@ -13,6 +13,10 @@ Vous voulez commencer ? réalisez une caméra installée sur un robot télécomm
 
 <img width="728" height="410" alt="image" src="https://github.com/user-attachments/assets/64d96efe-75e6-46c1-852a-1b67e154a311" />
 
+avec edge impulse
+
+<img width="489" height="363" alt="image" src="https://github.com/user-attachments/assets/699b2343-1fd2-4a38-b68b-3cd4af6963d8" />
+
 
 ## traitement esp32s3
 
