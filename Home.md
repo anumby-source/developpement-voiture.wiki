@@ -32,7 +32,6 @@ Edge Impulse permet de faire de la reconnaissance vocale avec un modèle d'appre
     Ajoutez un bloc Classifier, générez les caractéristiques, puis entraînez le modèle.
     Évaluez-le avec des enregistrements qu’il n’a pas vus pendant l’entraînement. Examinez les erreurs par classe, pas seulement le score global.
     Dans Deployment, exportez le modèle pour votre cible (par exemple une carte embarquée), puis testez-le sur l’appareil.
-
     Pour de meilleurs résultats, utilisez des exemples équilibrés, incluant les conditions réelles de bruit et de distance. Ajoutez aussi une classe « bruit de fond » ou « inconnu » si le modèle doit gérer des sons non ciblés.
 
 https://www.makerguides.com/fr/voice-control-with-xiao-esp32-s3-sense-and-edge-impulse-fr/
