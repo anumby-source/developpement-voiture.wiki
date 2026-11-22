@@ -24,6 +24,16 @@ Edge Impulse permet de faire de la reconnaissance vocale avec un modèle d'appre
 
 <img width="541" height="409" alt="image" src="https://github.com/user-attachments/assets/f9bc94a0-c023-454d-a7a2-64b12c271803" />
 
+## classificateur audio avec Edge Impulse
+
+    Créer un projet et ajouter des exemples audio étiquetés pour chaque classe (par exemple « chien », « bruit », « silence »). Gardez des enregistrements variés et répartissez-les entre entraînement et test.
+    Dans Create impulse, choisissez la durée des fenêtres audio et ajoutez un bloc de traitement adapté, souvent MFCC pour la voix. MFCC transforme le signal audio en caractéristiques utilisables par le modèle.
+    [openstudio.fr](https://www.openstudio.fr/2022/05/25/retour-dexperience-nous-avons-teste-la-plateforme-edge-impulse/?utm_source=qwant&utm_medium=referral&utm_campaign=ai_chat)
+    Ajoutez un bloc Classifier, générez les caractéristiques, puis entraînez le modèle.
+    Évaluez-le avec des enregistrements qu’il n’a pas vus pendant l’entraînement. Examinez les erreurs par classe, pas seulement le score global.
+    Dans Deployment, exportez le modèle pour votre cible (par exemple une carte embarquée), puis testez-le sur l’appareil.
+
+Pour de meilleurs résultats, utilisez des exemples équilibrés, incluant les conditions réelles de bruit et de distance. Ajoutez aussi une classe « bruit de fond » ou « inconnu » si le modèle doit gérer des sons non ciblés.
 
 https://www.makerguides.com/fr/voice-control-with-xiao-esp32-s3-sense-and-edge-impulse-fr/
 
