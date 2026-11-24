@@ -17,6 +17,11 @@ avec edge impulse
 
 <img width="489" height="363" alt="image" src="https://github.com/user-attachments/assets/699b2343-1fd2-4a38-b68b-3cd4af6963d8" />
 
+il est possible de classifier des groupes de mots "rouge" "bleu" "vert"
+
+<img width="633" height="444" alt="image" src="https://github.com/user-attachments/assets/b0511970-550f-4eb2-941d-952b7acd8f0e" />
+
+
 
 ## traitement esp32s3
 
