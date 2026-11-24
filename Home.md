@@ -41,6 +41,20 @@ Edge Impulse permet de faire de la reconnaissance vocale avec un modèle d'appre
 
 https://www.makerguides.com/fr/voice-control-with-xiao-esp32-s3-sense-and-edge-impulse-fr/
 
+## applications
+
+### Avec une machine à états 
+
+Avec un mot d’activation comme « Jarvis », suivi d’un lieu « Desk », « Corner », « Shelf », suivi d’un appareil « Light » ou « Fan », puis d’une action « On » ou « Off » :
+
+[Jarvis] -> [Desk, Corner, Shelf] -> [Light, Fan] -> [On, Off]
+
+Avec huit mots différents, vous pouvez déjà contrôler 1x3x2x2 = 12 actions différentes comme « Jarvis Desk Light On »
+
+* classification des sons environnementaux
+* détection d’anomalies par vibration/son
+* classification des chants d’oiseaux
+
 # Préparation des robots 2026
 
 pour programmer 
