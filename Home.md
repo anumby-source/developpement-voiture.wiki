@@ -437,6 +437,7 @@ Ceci va demander de l'apprentissage de notre part. Chris utilise un kit Réseau 
 
 <img width="965" height="744" alt="image" src="https://github.com/user-attachments/assets/8ca847b4-a23d-4045-a631-8f06eafeb723" />
 
+* [sapin en Python](https://github.com/arnaudrco/CROUS-micro-python/blob/main/Python/README.md)
 * [RobotServiceJeunesse2027](https://github.com/anumby-source/RobotServiceJeunesse2026)
 * [RobotServiceJeunesse2027](https://github.com/anumby-source/RobotServiceJeunesse2027)
 * [réseau-de-neurones](https://github.com/arnaudrco/exemples/wiki/Robot-traitement-d'images-%C3%A0-r%C3%A9seau-de-neurones)
